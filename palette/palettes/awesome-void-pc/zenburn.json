@@ -1,0 +1,39 @@
+{
+ "nome": "Zenburn",
+ "slug": "zenburn",
+ "rice": "awesome-void-pc",
+ "origem": "Awesome Void PC",
+ "esquema": "dark",
+ "gtk": "ORCA-Zenburn-void-Dark",
+ "icones": "ORCA-Zenburn-void-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3f3f3f",
+  "bg2": "#2b2b2b",
+  "fg": "#dcdccc",
+  "accent": "#8cd0d3",
+  "accent2": "#8cd0d3",
+  "urgent": "#8cd0d3"
+ },
+ "ansi": [
+  "#4d4d4d",
+  "#8cd0d3",
+  "#60b48a",
+  "#f0dfaf",
+  "#506070",
+  "#8cd0d3",
+  "#8cd0d3",
+  "#dcdccc",
+  "#709080",
+  "#8cd0d3",
+  "#c3bf9f",
+  "#e0cf9f",
+  "#94bff3",
+  "#8cd0d3",
+  "#93e0e3",
+  "#ffffff"
+ ],
+ "starship_template": "starship/awesome-void-pc.toml",
+ "gtk_zip": "gtk/awesome-void-pc.zip",
+ "icones_zip": "icons/awesome-void-pc.zip"
+}

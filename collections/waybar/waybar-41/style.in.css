@@ -1,0 +1,14 @@
+/* dwm — versão ajustada do niri V2 */
+@import url("@HOME@/.config/sway/waybar/colors.css");
+* { border: none; border-radius: 0; min-height: 0; font-family: "Terminess Nerd Font Propo", "Symbols Nerd Font"; font-size: 16px; font-weight: bold; }
+window#waybar { background: @bg; color: @fg; }
+#custom-distro { color: @fg; padding: 0 9px; }
+#workspaces button { color: @comment; background: transparent; padding: 0 8px; }
+#workspaces button.active, #workspaces button.focused { color: @fg; border-bottom: 2px solid @fg; }
+#workspaces button.urgent { color: @urgent; }
+#window { color: @fg; padding: 0 8px; }
+#tray, #custom-bypass, #wireplumber, #language, #memory, #cpu, #clock { padding: 0 7px; }
+#custom-bypass { color: @green; }
+#wireplumber, #language, #memory, #cpu { color: @accent; }
+#custom-sep { color: @comment; }
+tooltip { background: @bg2; color: @fg; }

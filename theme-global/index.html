@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>theme-global · preview kit</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --dim:#8b949e; --accent:#58a6ff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hack Nerd Font", "Cascadia Mono", Consolas, monospace;
+    background: radial-gradient(ellipse 70% 45% at 50% 0%, #1a2332 0%, var(--bg) 55%);
+    color: var(--fg); min-height: 100vh; padding: 32px 24px 48px;
+  }
+  header { max-width: 1200px; margin: 0 auto 28px; }
+  h1 { font-size: 20px; font-weight: 600; }
+  header p { margin-top: 8px; color: var(--dim); font-size: 12px; line-height: 1.5; }
+  .grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px;
+  }
+  a.card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--panel); border-radius: 14px; padding: 14px 14px 16px;
+    border: 1px solid rgba(88,166,255,0.18); box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+    transition: border-color .15s, transform .15s;
+  }
+  a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .bar {
+    height: 28px; border-radius: 8px; margin-bottom: 12px; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 8px; font-size: 9px; gap: 4px;
+    border-bottom: 2px solid transparent;
+  }
+  .bar .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .name { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+  .meta { font-size: 10px; color: var(--dim); line-height: 1.4; }
+  .pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+  .pill {
+    width: 14px; height: 14px; border-radius: 3px;
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>theme-global · preview kit</h1>
+    <p>79 temas · waybar + rofi (wallpaper list/grid, clipboard, launcher list/grid, powermenu)<br>
+    Fonte: <code>F:\GitHub\theme-global</code> · base visual: rofi-mino29-arch-i3/preview.html</p>
+  </header>
+  <div class="grid">
+    <a class="card" href="arc-blueberry/preview.html">
+      <div class="bar" style="background:#0f121e;color:#bcc1dc;border-bottom-color:#506284">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#506284"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#7d8296">08:00</span>
+        <span style="display:flex;gap:6px;color:#7d8296"><span>mem</span><span>cpu</span><span style="color:#e35535">⏻</span></span>
+      </div>
+      <div class="name">arc-blueberry</div>
+      <div class="meta">vale-c.arc-blueberry · #0f121e / #506284</div>
+      <div class="pills">
+        <span class="pill" style="background:#0f121e"></span>
+        <span class="pill" style="background:#1d202b"></span>
+        <span class="pill" style="background:#bcc1dc"></span>
+        <span class="pill" style="background:#7d8296"></span>
+        <span class="pill" style="background:#506284"></span>
+        <span class="pill" style="background:#07080e"></span>
+        <span class="pill" style="background:#e35535"></span>
+        <span class="pill" style="background:#3cec85"></span>
+        <span class="pill" style="background:#eacd61"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-aurora/preview.html">
+      <div class="bar" style="background:#0b1d2a;color:#e9fbf4;border-bottom-color:#6ff0c0">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#6ff0c0"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a9cfc6">08:00</span>
+        <span style="display:flex;gap:6px;color:#a9cfc6"><span>mem</span><span>cpu</span><span style="color:#ff8a9a">⏻</span></span>
+      </div>
+      <div class="name">ascii-aurora</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0b1d2a / #6ff0c0</div>
+      <div class="pills">
+        <span class="pill" style="background:#0b1d2a"></span>
+        <span class="pill" style="background:#112838"></span>
+        <span class="pill" style="background:#e9fbf4"></span>
+        <span class="pill" style="background:#a9cfc6"></span>
+        <span class="pill" style="background:#6ff0c0"></span>
+        <span class="pill" style="background:#2f5868"></span>
+        <span class="pill" style="background:#ff8a9a"></span>
+        <span class="pill" style="background:#6ff0c0"></span>
+        <span class="pill" style="background:#f6e58d"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-boats/preview.html">
+      <div class="bar" style="background:#0a4958;color:#effcf9;border-bottom-color:#dcf6e9">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#dcf6e9"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b8dad8">08:00</span>
+        <span style="display:flex;gap:6px;color:#b8dad8"><span>mem</span><span>cpu</span><span style="color:#ff8f8a">⏻</span></span>
+      </div>
+      <div class="name">ascii-boats</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0a4958 / #dcf6e9</div>
+      <div class="pills">
+        <span class="pill" style="background:#0a4958"></span>
+        <span class="pill" style="background:#115a65"></span>
+        <span class="pill" style="background:#effcf9"></span>
+        <span class="pill" style="background:#b8dad8"></span>
+        <span class="pill" style="background:#dcf6e9"></span>
+        <span class="pill" style="background:#4a888c"></span>
+        <span class="pill" style="background:#ff8f8a"></span>
+        <span class="pill" style="background:#a8e6a1"></span>
+        <span class="pill" style="background:#ffd98a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-cloud/preview.html">
+      <div class="bar" style="background:#0f3a59;color:#f1fbff;border-bottom-color:#a9e9ff">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a9e9ff"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#c0dce9">08:00</span>
+        <span style="display:flex;gap:6px;color:#c0dce9"><span>mem</span><span>cpu</span><span style="color:#ff9aa0">⏻</span></span>
+      </div>
+      <div class="name">ascii-cloud</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0f3a59 / #a9e9ff</div>
+      <div class="pills">
+        <span class="pill" style="background:#0f3a59"></span>
+        <span class="pill" style="background:#164868"></span>
+        <span class="pill" style="background:#f1fbff"></span>
+        <span class="pill" style="background:#c0dce9"></span>
+        <span class="pill" style="background:#a9e9ff"></span>
+        <span class="pill" style="background:#4d8099"></span>
+        <span class="pill" style="background:#ff9aa0"></span>
+        <span class="pill" style="background:#9ae6b4"></span>
+        <span class="pill" style="background:#ffe08a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-coral/preview.html">
+      <div class="bar" style="background:#1d131b;color:#fceee8;border-bottom-color:#ff9c7f">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff9c7f"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#d2b9b4">08:00</span>
+        <span style="display:flex;gap:6px;color:#d2b9b4"><span>mem</span><span>cpu</span><span style="color:#ff7f7a">⏻</span></span>
+      </div>
+      <div class="name">ascii-coral</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #1d131b / #ff9c7f</div>
+      <div class="pills">
+        <span class="pill" style="background:#1d131b"></span>
+        <span class="pill" style="background:#2b1c25"></span>
+        <span class="pill" style="background:#fceee8"></span>
+        <span class="pill" style="background:#d2b9b4"></span>
+        <span class="pill" style="background:#ff9c7f"></span>
+        <span class="pill" style="background:#604047"></span>
+        <span class="pill" style="background:#ff7f7a"></span>
+        <span class="pill" style="background:#b5e08f"></span>
+        <span class="pill" style="background:#ffcf7a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-fire/preview.html">
+      <div class="bar" style="background:#0b1b1a;color:#f4f9e7;border-bottom-color:#f8d977">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#f8d977"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#c1cfb5">08:00</span>
+        <span style="display:flex;gap:6px;color:#c1cfb5"><span>mem</span><span>cpu</span><span style="color:#ff9a8a">⏻</span></span>
+      </div>
+      <div class="name">ascii-fire</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0b1b1a / #f8d977</div>
+      <div class="pills">
+        <span class="pill" style="background:#0b1b1a"></span>
+        <span class="pill" style="background:#172b27"></span>
+        <span class="pill" style="background:#f4f9e7"></span>
+        <span class="pill" style="background:#c1cfb5"></span>
+        <span class="pill" style="background:#f8d977"></span>
+        <span class="pill" style="background:#4b644d"></span>
+        <span class="pill" style="background:#ff9a8a"></span>
+        <span class="pill" style="background:#c4ec8a"></span>
+        <span class="pill" style="background:#f8d977"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-honu/preview.html">
+      <div class="bar" style="background:#073e50;color:#edfffa;border-bottom-color:#87f9dc">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#87f9dc"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b5dfda">08:00</span>
+        <span style="display:flex;gap:6px;color:#b5dfda"><span>mem</span><span>cpu</span><span style="color:#ff9a8f">⏻</span></span>
+      </div>
+      <div class="name">ascii-honu</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #073e50 / #87f9dc</div>
+      <div class="pills">
+        <span class="pill" style="background:#073e50"></span>
+        <span class="pill" style="background:#0a505d"></span>
+        <span class="pill" style="background:#edfffa"></span>
+        <span class="pill" style="background:#b5dfda"></span>
+        <span class="pill" style="background:#87f9dc"></span>
+        <span class="pill" style="background:#3f8589"></span>
+        <span class="pill" style="background:#ff9a8f"></span>
+        <span class="pill" style="background:#87f9a8"></span>
+        <span class="pill" style="background:#ffe28a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-jelly/preview.html">
+      <div class="bar" style="background:#071a32;color:#eef4ff;border-bottom-color:#e7a2eb">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#e7a2eb"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b8c8e1">08:00</span>
+        <span style="display:flex;gap:6px;color:#b8c8e1"><span>mem</span><span>cpu</span><span style="color:#ff8fa8">⏻</span></span>
+      </div>
+      <div class="name">ascii-jelly</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #071a32 / #e7a2eb</div>
+      <div class="pills">
+        <span class="pill" style="background:#071a32"></span>
+        <span class="pill" style="background:#102742"></span>
+        <span class="pill" style="background:#eef4ff"></span>
+        <span class="pill" style="background:#b8c8e1"></span>
+        <span class="pill" style="background:#e7a2eb"></span>
+        <span class="pill" style="background:#3e5373"></span>
+        <span class="pill" style="background:#ff8fa8"></span>
+        <span class="pill" style="background:#9be8b0"></span>
+        <span class="pill" style="background:#ffd98a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-koi/preview.html">
+      <div class="bar" style="background:#123b3b;color:#f0f9ee;border-bottom-color:#ffa36c">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ffa36c"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#bad6c8">08:00</span>
+        <span style="display:flex;gap:6px;color:#bad6c8"><span>mem</span><span>cpu</span><span style="color:#ff8a7a">⏻</span></span>
+      </div>
+      <div class="name">ascii-koi</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #123b3b / #ffa36c</div>
+      <div class="pills">
+        <span class="pill" style="background:#123b3b"></span>
+        <span class="pill" style="background:#194c48"></span>
+        <span class="pill" style="background:#f0f9ee"></span>
+        <span class="pill" style="background:#bad6c8"></span>
+        <span class="pill" style="background:#ffa36c"></span>
+        <span class="pill" style="background:#477d6d"></span>
+        <span class="pill" style="background:#ff8a7a"></span>
+        <span class="pill" style="background:#a8e68a"></span>
+        <span class="pill" style="background:#ffc66e"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-moon/preview.html">
+      <div class="bar" style="background:#0b1933;color:#f0f5fc;border-bottom-color:#c8deef">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#c8deef"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b6c9de">08:00</span>
+        <span style="display:flex;gap:6px;color:#b6c9de"><span>mem</span><span>cpu</span><span style="color:#ff9aa8">⏻</span></span>
+      </div>
+      <div class="name">ascii-moon</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0b1933 / #c8deef</div>
+      <div class="pills">
+        <span class="pill" style="background:#0b1933"></span>
+        <span class="pill" style="background:#152b49"></span>
+        <span class="pill" style="background:#f0f5fc"></span>
+        <span class="pill" style="background:#b6c9de"></span>
+        <span class="pill" style="background:#c8deef"></span>
+        <span class="pill" style="background:#455e7e"></span>
+        <span class="pill" style="background:#ff9aa8"></span>
+        <span class="pill" style="background:#a8e6b8"></span>
+        <span class="pill" style="background:#ffe39a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-neon/preview.html">
+      <div class="bar" style="background:#170c29;color:#f6ecff;border-bottom-color:#ff5fb4">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff5fb4"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#c6b2e0">08:00</span>
+        <span style="display:flex;gap:6px;color:#c6b2e0"><span>mem</span><span>cpu</span><span style="color:#ff5f7e">⏻</span></span>
+      </div>
+      <div class="name">ascii-neon</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #170c29 / #ff5fb4</div>
+      <div class="pills">
+        <span class="pill" style="background:#170c29"></span>
+        <span class="pill" style="background:#22123a"></span>
+        <span class="pill" style="background:#f6ecff"></span>
+        <span class="pill" style="background:#c6b2e0"></span>
+        <span class="pill" style="background:#ff5fb4"></span>
+        <span class="pill" style="background:#4c2f72"></span>
+        <span class="pill" style="background:#ff5f7e"></span>
+        <span class="pill" style="background:#5fffb0"></span>
+        <span class="pill" style="background:#ffd36b"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-rain/preview.html">
+      <div class="bar" style="background:#111c28;color:#eaf3fa;border-bottom-color:#8fc8ee">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#8fc8ee"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a8bccc">08:00</span>
+        <span style="display:flex;gap:6px;color:#a8bccc"><span>mem</span><span>cpu</span><span style="color:#f08a8a">⏻</span></span>
+      </div>
+      <div class="name">ascii-rain</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #111c28 / #8fc8ee</div>
+      <div class="pills">
+        <span class="pill" style="background:#111c28"></span>
+        <span class="pill" style="background:#182635"></span>
+        <span class="pill" style="background:#eaf3fa"></span>
+        <span class="pill" style="background:#a8bccc"></span>
+        <span class="pill" style="background:#8fc8ee"></span>
+        <span class="pill" style="background:#34506a"></span>
+        <span class="pill" style="background:#f08a8a"></span>
+        <span class="pill" style="background:#9fd6a8"></span>
+        <span class="pill" style="background:#ffcf8a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-reef/preview.html">
+      <div class="bar" style="background:#0a3f5a;color:#effbff;border-bottom-color:#ff8f9e">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff8f9e"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b5dce8">08:00</span>
+        <span style="display:flex;gap:6px;color:#b5dce8"><span>mem</span><span>cpu</span><span style="color:#ff8f9e">⏻</span></span>
+      </div>
+      <div class="name">ascii-reef</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0a3f5a / #ff8f9e</div>
+      <div class="pills">
+        <span class="pill" style="background:#0a3f5a"></span>
+        <span class="pill" style="background:#0f4d6a"></span>
+        <span class="pill" style="background:#effbff"></span>
+        <span class="pill" style="background:#b5dce8"></span>
+        <span class="pill" style="background:#ff8f9e"></span>
+        <span class="pill" style="background:#3d8aa2"></span>
+        <span class="pill" style="background:#ff8f9e"></span>
+        <span class="pill" style="background:#8fe8b0"></span>
+        <span class="pill" style="background:#ffd23a"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-snow/preview.html">
+      <div class="bar" style="background:#0f1d31;color:#eef5fc;border-bottom-color:#ffbf6b">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ffbf6b"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#adc0d4">08:00</span>
+        <span style="display:flex;gap:6px;color:#adc0d4"><span>mem</span><span>cpu</span><span style="color:#f39a8a">⏻</span></span>
+      </div>
+      <div class="name">ascii-snow</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0f1d31 / #ffbf6b</div>
+      <div class="pills">
+        <span class="pill" style="background:#0f1d31"></span>
+        <span class="pill" style="background:#16283f"></span>
+        <span class="pill" style="background:#eef5fc"></span>
+        <span class="pill" style="background:#adc0d4"></span>
+        <span class="pill" style="background:#ffbf6b"></span>
+        <span class="pill" style="background:#36506e"></span>
+        <span class="pill" style="background:#f39a8a"></span>
+        <span class="pill" style="background:#9fd8b8"></span>
+        <span class="pill" style="background:#ffbf6b"></span>
+      </div>
+    </a>
+    <a class="card" href="ascii-vietnam/preview.html">
+      <div class="bar" style="background:#0f2f4d;color:#f7efe4;border-bottom-color:#ffd34a">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ffd34a"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a9c4d8">08:00</span>
+        <span style="display:flex;gap:6px;color:#a9c4d8"><span>mem</span><span>cpu</span><span style="color:#ff6b5f">⏻</span></span>
+      </div>
+      <div class="name">ascii-vietnam</div>
+      <div class="meta">dohaidang/orca-theme-plugin · #0f2f4d / #ffd34a</div>
+      <div class="pills">
+        <span class="pill" style="background:#0f2f4d"></span>
+        <span class="pill" style="background:#143a5c"></span>
+        <span class="pill" style="background:#f7efe4"></span>
+        <span class="pill" style="background:#a9c4d8"></span>
+        <span class="pill" style="background:#ffd34a"></span>
+        <span class="pill" style="background:#2f6a93"></span>
+        <span class="pill" style="background:#ff6b5f"></span>
+        <span class="pill" style="background:#7fe0a8"></span>
+        <span class="pill" style="background:#ffd34a"></span>
+      </div>
+    </a>
+    <a class="card" href="aura-dark/preview.html">
+      <div class="bar" style="background:#15141b;color:#cdccce;border-bottom-color:#61ffca">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#61ffca"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#2d2d2d">08:00</span>
+        <span style="display:flex;gap:6px;color:#2d2d2d"><span>mem</span><span>cpu</span><span style="color:#ff6767">⏻</span></span>
+      </div>
+      <div class="name">aura-dark</div>
+      <div class="meta">vale-c.aura · #15141b / #61ffca</div>
+      <div class="pills">
+        <span class="pill" style="background:#15141b"></span>
+        <span class="pill" style="background:#110f18"></span>
+        <span class="pill" style="background:#cdccce"></span>
+        <span class="pill" style="background:#2d2d2d"></span>
+        <span class="pill" style="background:#61ffca"></span>
+        <span class="pill" style="background:#000000"></span>
+        <span class="pill" style="background:#ff6767"></span>
+        <span class="pill" style="background:#61ffca"></span>
+        <span class="pill" style="background:#ffca85"></span>
+      </div>
+    </a>
+    <a class="card" href="ayu-dark/preview.html">
+      <div class="bar" style="background:#0d1017;color:#bfbdb6;border-bottom-color:#e6b450">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#e6b450"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#767e8f">08:00</span>
+        <span style="display:flex;gap:6px;color:#767e8f"><span>mem</span><span>cpu</span><span style="color:#f06b73">⏻</span></span>
+      </div>
+      <div class="name">ayu-dark</div>
+      <div class="meta">stablyai.ayu-theme · #0d1017 / #e6b450</div>
+      <div class="pills">
+        <span class="pill" style="background:#0d1017"></span>
+        <span class="pill" style="background:#0b0e14"></span>
+        <span class="pill" style="background:#bfbdb6"></span>
+        <span class="pill" style="background:#767e8f"></span>
+        <span class="pill" style="background:#e6b450"></span>
+        <span class="pill" style="background:#1b1f29"></span>
+        <span class="pill" style="background:#f06b73"></span>
+        <span class="pill" style="background:#70bf56"></span>
+        <span class="pill" style="background:#fdb04c"></span>
+      </div>
+    </a>
+    <a class="card" href="ayu-mirage/preview.html">
+      <div class="bar" style="background:#1f2430;color:#cccac2;border-bottom-color:#ffcc66">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ffcc66"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#8891a0">08:00</span>
+        <span style="display:flex;gap:6px;color:#8891a0"><span>mem</span><span>cpu</span><span style="color:#f28273">⏻</span></span>
+      </div>
+      <div class="name">ayu-mirage</div>
+      <div class="meta">stablyai.ayu-theme · #1f2430 / #ffcc66</div>
+      <div class="pills">
+        <span class="pill" style="background:#1f2430"></span>
+        <span class="pill" style="background:#1d222d"></span>
+        <span class="pill" style="background:#cccac2"></span>
+        <span class="pill" style="background:#8891a0"></span>
+        <span class="pill" style="background:#ffcc66"></span>
+        <span class="pill" style="background:#171b24"></span>
+        <span class="pill" style="background:#f28273"></span>
+        <span class="pill" style="background:#87d96c"></span>
+        <span class="pill" style="background:#fcca60"></span>
+      </div>
+    </a>
+    <a class="card" href="catppuccin/preview.html">
+      <div class="bar" style="background:#1e1e2e;color:#cdd6f4;border-bottom-color:#cba6f7">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#cba6f7"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#585b70">08:00</span>
+        <span style="display:flex;gap:6px;color:#585b70"><span>mem</span><span>cpu</span><span style="color:#f38ba8">⏻</span></span>
+      </div>
+      <div class="name">catppuccin</div>
+      <div class="meta">hteariH/Gnomarchy themes/catppuccin · #1e1e2e / #cba6f7</div>
+      <div class="pills">
+        <span class="pill" style="background:#1e1e2e"></span>
+        <span class="pill" style="background:#45475a"></span>
+        <span class="pill" style="background:#cdd6f4"></span>
+        <span class="pill" style="background:#585b70"></span>
+        <span class="pill" style="background:#cba6f7"></span>
+        <span class="pill" style="background:#585b70"></span>
+        <span class="pill" style="background:#f38ba8"></span>
+        <span class="pill" style="background:#a6e3a1"></span>
+        <span class="pill" style="background:#f9e2af"></span>
+      </div>
+    </a>
+    <a class="card" href="catppuccin-exact-dark/preview.html">
+      <div class="bar" style="background:#1e1e2e;color:#cdd6f4;border-bottom-color:#cba6f7">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#cba6f7"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a6adc8">08:00</span>
+        <span style="display:flex;gap:6px;color:#a6adc8"><span>mem</span><span>cpu</span><span style="color:#f38ba8">⏻</span></span>
+      </div>
+      <div class="name">catppuccin-exact-dark</div>
+      <div class="meta">esykai.catppuccin-exact · #1e1e2e / #cba6f7</div>
+      <div class="pills">
+        <span class="pill" style="background:#1e1e2e"></span>
+        <span class="pill" style="background:#181825"></span>
+        <span class="pill" style="background:#cdd6f4"></span>
+        <span class="pill" style="background:#a6adc8"></span>
+        <span class="pill" style="background:#cba6f7"></span>
+        <span class="pill" style="background:#7f849c"></span>
+        <span class="pill" style="background:#f38ba8"></span>
+        <span class="pill" style="background:#a6e3a1"></span>
+        <span class="pill" style="background:#fab387"></span>
+      </div>
+    </a>
+    <a class="card" href="catppuccin-latte/preview.html">
+      <div class="bar" style="background:#eff1f5;color:#4c4f69;border-bottom-color:#1e66f5">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#1e66f5"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#9597a6">08:00</span>
+        <span style="display:flex;gap:6px;color:#9597a6"><span>mem</span><span>cpu</span><span style="color:#d20f39">⏻</span></span>
+      </div>
+      <div class="name">catppuccin-latte</div>
+      <div class="meta">hteariH/Gnomarchy themes/catppuccin-latte · #eff1f5 / #1e66f5</div>
+      <div class="pills">
+        <span class="pill" style="background:#eff1f5"></span>
+        <span class="pill" style="background:#e5e7eb"></span>
+        <span class="pill" style="background:#4c4f69"></span>
+        <span class="pill" style="background:#9597a6"></span>
+        <span class="pill" style="background:#1e66f5"></span>
+        <span class="pill" style="background:#6c6f85"></span>
+        <span class="pill" style="background:#d20f39"></span>
+        <span class="pill" style="background:#40a02b"></span>
+        <span class="pill" style="background:#df8e1d"></span>
+      </div>
+    </a>
+    <a class="card" href="cyberpunk/preview.html">
+      <div class="bar" style="background:#100d23;color:#00ffc8;border-bottom-color:#00ff9c">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#00ff9c"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#9696d4">08:00</span>
+        <span style="display:flex;gap:6px;color:#9696d4"><span>mem</span><span>cpu</span><span style="color:#ff004c">⏻</span></span>
+      </div>
+      <div class="name">cyberpunk</div>
+      <div class="meta">vale-c.cyberpunk · #100d23 / #00ff9c</div>
+      <div class="pills">
+        <span class="pill" style="background:#100d23"></span>
+        <span class="pill" style="background:#372963"></span>
+        <span class="pill" style="background:#00ffc8"></span>
+        <span class="pill" style="background:#9696d4"></span>
+        <span class="pill" style="background:#00ff9c"></span>
+        <span class="pill" style="background:#2b3e5a"></span>
+        <span class="pill" style="background:#ff004c"></span>
+        <span class="pill" style="background:#00e676"></span>
+        <span class="pill" style="background:#ff9100"></span>
+      </div>
+    </a>
+    <a class="card" href="cyberpunk-scarlet/preview.html">
+      <div class="bar" style="background:#101116;color:#00a2ff;border-bottom-color:#ff0055">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff0055"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#e35783">08:00</span>
+        <span style="display:flex;gap:6px;color:#e35783"><span>mem</span><span>cpu</span><span style="color:#ff004c">⏻</span></span>
+      </div>
+      <div class="name">cyberpunk-scarlet</div>
+      <div class="meta">vale-c.cyberpunk · #101116 / #ff0055</div>
+      <div class="pills">
+        <span class="pill" style="background:#101116"></span>
+        <span class="pill" style="background:#0a0b0e"></span>
+        <span class="pill" style="background:#00a2ff"></span>
+        <span class="pill" style="background:#e35783"></span>
+        <span class="pill" style="background:#ff0055"></span>
+        <span class="pill" style="background:#370e20"></span>
+        <span class="pill" style="background:#ff004c"></span>
+        <span class="pill" style="background:#00e676"></span>
+        <span class="pill" style="background:#ff9100"></span>
+      </div>
+    </a>
+    <a class="card" href="cyberpunk-umbra/preview.html">
+      <div class="bar" style="background:#131341;color:#00ff6a;border-bottom-color:#00ff9c">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#00ff9c"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#9696d4">08:00</span>
+        <span style="display:flex;gap:6px;color:#9696d4"><span>mem</span><span>cpu</span><span style="color:#ff004c">⏻</span></span>
+      </div>
+      <div class="name">cyberpunk-umbra</div>
+      <div class="meta">vale-c.cyberpunk · #131341 / #00ff9c</div>
+      <div class="pills">
+        <span class="pill" style="background:#131341"></span>
+        <span class="pill" style="background:#1e1d45"></span>
+        <span class="pill" style="background:#00ff6a"></span>
+        <span class="pill" style="background:#9696d4"></span>
+        <span class="pill" style="background:#00ff9c"></span>
+        <span class="pill" style="background:#2b3e5a"></span>
+        <span class="pill" style="background:#ff004c"></span>
+        <span class="pill" style="background:#00e676"></span>
+        <span class="pill" style="background:#ff9100"></span>
+      </div>
+    </a>
+    <a class="card" href="dracula-night/preview.html">
+      <div class="bar" style="background:#1a1b2c;color:#f8f8f2;border-bottom-color:#ff79c6">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff79c6"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#9aa2c9">08:00</span>
+        <span style="display:flex;gap:6px;color:#9aa2c9"><span>mem</span><span>cpu</span><span style="color:#ff5555">⏻</span></span>
+      </div>
+      <div class="name">dracula-night</div>
+      <div class="meta">thailoc-dev.dracula-night · #1a1b2c / #ff79c6</div>
+      <div class="pills">
+        <span class="pill" style="background:#1a1b2c"></span>
+        <span class="pill" style="background:#222438"></span>
+        <span class="pill" style="background:#f8f8f2"></span>
+        <span class="pill" style="background:#9aa2c9"></span>
+        <span class="pill" style="background:#ff79c6"></span>
+        <span class="pill" style="background:#2c2f48"></span>
+        <span class="pill" style="background:#ff5555"></span>
+        <span class="pill" style="background:#50fa7b"></span>
+        <span class="pill" style="background:#f1fa8c"></span>
+      </div>
+    </a>
+    <a class="card" href="dusk/preview.html">
+      <div class="bar" style="background:#1b1430;color:#e8e0ff;border-bottom-color:#c38bff">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#c38bff"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b9aee0">08:00</span>
+        <span style="display:flex;gap:6px;color:#b9aee0"><span>mem</span><span>cpu</span><span style="color:#ff6b8b">⏻</span></span>
+      </div>
+      <div class="name">dusk</div>
+      <div class="meta">stablyai.orca-dusk-ember · #1b1430 / #c38bff</div>
+      <div class="pills">
+        <span class="pill" style="background:#1b1430"></span>
+        <span class="pill" style="background:#241843"></span>
+        <span class="pill" style="background:#e8e0ff"></span>
+        <span class="pill" style="background:#b9aee0"></span>
+        <span class="pill" style="background:#c38bff"></span>
+        <span class="pill" style="background:#4a3480"></span>
+        <span class="pill" style="background:#ff6b8b"></span>
+        <span class="pill" style="background:#7ee0a8"></span>
+        <span class="pill" style="background:#ffd479"></span>
+      </div>
+    </a>
+    <a class="card" href="ethereal/preview.html">
+      <div class="bar" style="background:#120e1f;color:#e6dcf5;border-bottom-color:#b388ff">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#b388ff"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#3a2d59">08:00</span>
+        <span style="display:flex;gap:6px;color:#3a2d59"><span>mem</span><span>cpu</span><span style="color:#ff6b9d">⏻</span></span>
+      </div>
+      <div class="name">ethereal</div>
+      <div class="meta">hteariH/Gnomarchy themes/ethereal · #120e1f / #b388ff</div>
+      <div class="pills">
+        <span class="pill" style="background:#120e1f"></span>
+        <span class="pill" style="background:#181329"></span>
+        <span class="pill" style="background:#e6dcf5"></span>
+        <span class="pill" style="background:#3a2d59"></span>
+        <span class="pill" style="background:#b388ff"></span>
+        <span class="pill" style="background:#3a2d59"></span>
+        <span class="pill" style="background:#ff6b9d"></span>
+        <span class="pill" style="background:#6be5b8"></span>
+        <span class="pill" style="background:#ffe082"></span>
+      </div>
+    </a>
+    <a class="card" href="everforest/preview.html">
+      <div class="bar" style="background:#2d353b;color:#d3c6aa;border-bottom-color:#a7c080">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a7c080"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#56635f">08:00</span>
+        <span style="display:flex;gap:6px;color:#56635f"><span>mem</span><span>cpu</span><span style="color:#e67e80">⏻</span></span>
+      </div>
+      <div class="name">everforest</div>
+      <div class="meta">hteariH/Gnomarchy themes/everforest · #2d353b / #a7c080</div>
+      <div class="pills">
+        <span class="pill" style="background:#2d353b"></span>
+        <span class="pill" style="background:#475258"></span>
+        <span class="pill" style="background:#d3c6aa"></span>
+        <span class="pill" style="background:#56635f"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#56635f"></span>
+        <span class="pill" style="background:#e67e80"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#dbbc7f"></span>
+      </div>
+    </a>
+    <a class="card" href="everforest-dark-hard/preview.html">
+      <div class="bar" style="background:#272e33;color:#d3c6aa;border-bottom-color:#a7c080">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a7c080"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a3aea6">08:00</span>
+        <span style="display:flex;gap:6px;color:#a3aea6"><span>mem</span><span>cpu</span><span style="color:#e67e80">⏻</span></span>
+      </div>
+      <div class="name">everforest-dark-hard</div>
+      <div class="meta">ivo922.everforest-theme · #272e33 / #a7c080</div>
+      <div class="pills">
+        <span class="pill" style="background:#272e33"></span>
+        <span class="pill" style="background:#2e383c"></span>
+        <span class="pill" style="background:#d3c6aa"></span>
+        <span class="pill" style="background:#a3aea6"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#495156"></span>
+        <span class="pill" style="background:#e67e80"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#dbbc7f"></span>
+      </div>
+    </a>
+    <a class="card" href="everforest-dark-medium/preview.html">
+      <div class="bar" style="background:#2d353b;color:#d3c6aa;border-bottom-color:#a7c080">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a7c080"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#acb6ae">08:00</span>
+        <span style="display:flex;gap:6px;color:#acb6ae"><span>mem</span><span>cpu</span><span style="color:#e67e80">⏻</span></span>
+      </div>
+      <div class="name">everforest-dark-medium</div>
+      <div class="meta">ivo922.everforest-theme · #2d353b / #a7c080</div>
+      <div class="pills">
+        <span class="pill" style="background:#2d353b"></span>
+        <span class="pill" style="background:#343f44"></span>
+        <span class="pill" style="background:#d3c6aa"></span>
+        <span class="pill" style="background:#acb6ae"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#4f585e"></span>
+        <span class="pill" style="background:#e67e80"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#dbbc7f"></span>
+      </div>
+    </a>
+    <a class="card" href="everforest-dark-soft/preview.html">
+      <div class="bar" style="background:#333c43;color:#d3c6aa;border-bottom-color:#a7c080">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a7c080"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b8c0bb">08:00</span>
+        <span style="display:flex;gap:6px;color:#b8c0bb"><span>mem</span><span>cpu</span><span style="color:#e67e80">⏻</span></span>
+      </div>
+      <div class="name">everforest-dark-soft</div>
+      <div class="meta">ivo922.everforest-theme · #333c43 / #a7c080</div>
+      <div class="pills">
+        <span class="pill" style="background:#333c43"></span>
+        <span class="pill" style="background:#3a464c"></span>
+        <span class="pill" style="background:#d3c6aa"></span>
+        <span class="pill" style="background:#b8c0bb"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#555f66"></span>
+        <span class="pill" style="background:#e67e80"></span>
+        <span class="pill" style="background:#a7c080"></span>
+        <span class="pill" style="background:#dbbc7f"></span>
+      </div>
+    </a>
+    <a class="card" href="flexoki-light/preview.html">
+      <div class="bar" style="background:#fffcf0;color:#100f0f;border-bottom-color:#ad8301">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ad8301"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#636363">08:00</span>
+        <span style="display:flex;gap:6px;color:#636363"><span>mem</span><span>cpu</span><span style="color:#af3029">⏻</span></span>
+      </div>
+      <div class="name">flexoki-light</div>
+      <div class="meta">hteariH/Gnomarchy themes/flexoki-light · #fffcf0 / #ad8301</div>
+      <div class="pills">
+        <span class="pill" style="background:#fffcf0"></span>
+        <span class="pill" style="background:#f4f1e6"></span>
+        <span class="pill" style="background:#100f0f"></span>
+        <span class="pill" style="background:#636363"></span>
+        <span class="pill" style="background:#ad8301"></span>
+        <span class="pill" style="background:#6f6e69"></span>
+        <span class="pill" style="background:#af3029"></span>
+        <span class="pill" style="background:#66800b"></span>
+        <span class="pill" style="background:#ad8301"></span>
+      </div>
+    </a>
+    <a class="card" href="github-dark-default/preview.html">
+      <div class="bar" style="background:#010409;color:#e6edf3;border-bottom-color:#1f6feb">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#1f6feb"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#7d8590">08:00</span>
+        <span style="display:flex;gap:6px;color:#7d8590"><span>mem</span><span>cpu</span><span style="color:#ff7b72">⏻</span></span>
+      </div>
+      <div class="name">github-dark-default</div>
+      <div class="meta">stablyai.github-vscode-theme · #010409 / #1f6feb</div>
+      <div class="pills">
+        <span class="pill" style="background:#010409"></span>
+        <span class="pill" style="background:#15181c"></span>
+        <span class="pill" style="background:#e6edf3"></span>
+        <span class="pill" style="background:#7d8590"></span>
+        <span class="pill" style="background:#1f6feb"></span>
+        <span class="pill" style="background:#30363d"></span>
+        <span class="pill" style="background:#ff7b72"></span>
+        <span class="pill" style="background:#3fb950"></span>
+        <span class="pill" style="background:#d29922"></span>
+      </div>
+    </a>
+    <a class="card" href="github-dark-dimmed/preview.html">
+      <div class="bar" style="background:#1c2128;color:#adbac7;border-bottom-color:#316dca">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#316dca"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#848f9b">08:00</span>
+        <span style="display:flex;gap:6px;color:#848f9b"><span>mem</span><span>cpu</span><span style="color:#f47067">⏻</span></span>
+      </div>
+      <div class="name">github-dark-dimmed</div>
+      <div class="meta">stablyai.github-vscode-theme · #1c2128 / #316dca</div>
+      <div class="pills">
+        <span class="pill" style="background:#1c2128"></span>
+        <span class="pill" style="background:#2e3239"></span>
+        <span class="pill" style="background:#adbac7"></span>
+        <span class="pill" style="background:#848f9b"></span>
+        <span class="pill" style="background:#316dca"></span>
+        <span class="pill" style="background:#444c56"></span>
+        <span class="pill" style="background:#f47067"></span>
+        <span class="pill" style="background:#57ab5a"></span>
+        <span class="pill" style="background:#c69026"></span>
+      </div>
+    </a>
+    <a class="card" href="github-dark-high-contrast/preview.html">
+      <div class="bar" style="background:#010409;color:#f0f3f6;border-bottom-color:#409eff">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#409eff"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#f0f3f6">08:00</span>
+        <span style="display:flex;gap:6px;color:#f0f3f6"><span>mem</span><span>cpu</span><span style="color:#ff9492">⏻</span></span>
+      </div>
+      <div class="name">github-dark-high-contrast</div>
+      <div class="meta">stablyai.github-vscode-theme · #010409 / #409eff</div>
+      <div class="pills">
+        <span class="pill" style="background:#010409"></span>
+        <span class="pill" style="background:#15181c"></span>
+        <span class="pill" style="background:#f0f3f6"></span>
+        <span class="pill" style="background:#f0f3f6"></span>
+        <span class="pill" style="background:#409eff"></span>
+        <span class="pill" style="background:#7a828e"></span>
+        <span class="pill" style="background:#ff9492"></span>
+        <span class="pill" style="background:#26cd4d"></span>
+        <span class="pill" style="background:#f0b72f"></span>
+      </div>
+    </a>
+    <a class="card" href="grok-night/preview.html">
+      <div class="bar" style="background:#161616;color:#e1e1e1;border-bottom-color:#7aa2f7">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#7aa2f7"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#6c6c6c">08:00</span>
+        <span style="display:flex;gap:6px;color:#6c6c6c"><span>mem</span><span>cpu</span><span style="color:#ff5555">⏻</span></span>
+      </div>
+      <div class="name">grok-night</div>
+      <div class="meta">prabowosd.grok-themes · #161616 / #7aa2f7</div>
+      <div class="pills">
+        <span class="pill" style="background:#161616"></span>
+        <span class="pill" style="background:#1a1a1a"></span>
+        <span class="pill" style="background:#e1e1e1"></span>
+        <span class="pill" style="background:#6c6c6c"></span>
+        <span class="pill" style="background:#7aa2f7"></span>
+        <span class="pill" style="background:#242424"></span>
+        <span class="pill" style="background:#ff5555"></span>
+        <span class="pill" style="background:#50fa7b"></span>
+        <span class="pill" style="background:#e0af68"></span>
+      </div>
+    </a>
+    <a class="card" href="gruvbox/preview.html">
+      <div class="bar" style="background:#282828;color:#ebdbb2;border-bottom-color:#d79921">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#d79921"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#928374">08:00</span>
+        <span style="display:flex;gap:6px;color:#928374"><span>mem</span><span>cpu</span><span style="color:#cc241d">⏻</span></span>
+      </div>
+      <div class="name">gruvbox</div>
+      <div class="meta">hteariH/Gnomarchy themes/gruvbox · #282828 / #d79921</div>
+      <div class="pills">
+        <span class="pill" style="background:#282828"></span>
+        <span class="pill" style="background:#393939"></span>
+        <span class="pill" style="background:#ebdbb2"></span>
+        <span class="pill" style="background:#928374"></span>
+        <span class="pill" style="background:#d79921"></span>
+        <span class="pill" style="background:#928374"></span>
+        <span class="pill" style="background:#cc241d"></span>
+        <span class="pill" style="background:#98971a"></span>
+        <span class="pill" style="background:#d79921"></span>
+      </div>
+    </a>
+    <a class="card" href="gruvbox-material-dark-medium/preview.html">
+      <div class="bar" style="background:#282828;color:#d4be98;border-bottom-color:#d8a657">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#d8a657"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a89984">08:00</span>
+        <span style="display:flex;gap:6px;color:#a89984"><span>mem</span><span>cpu</span><span style="color:#ea6962">⏻</span></span>
+      </div>
+      <div class="name">gruvbox-material-dark-medium</div>
+      <div class="meta">piter75.gruvbox-material-theme · #282828 / #d8a657</div>
+      <div class="pills">
+        <span class="pill" style="background:#282828"></span>
+        <span class="pill" style="background:#343434"></span>
+        <span class="pill" style="background:#d4be98"></span>
+        <span class="pill" style="background:#a89984"></span>
+        <span class="pill" style="background:#d8a657"></span>
+        <span class="pill" style="background:#45403d"></span>
+        <span class="pill" style="background:#ea6962"></span>
+        <span class="pill" style="background:#a9b665"></span>
+        <span class="pill" style="background:#d8a657"></span>
+      </div>
+    </a>
+    <a class="card" href="hackerman/preview.html">
+      <div class="bar" style="background:#070b07;color:#33ff66;border-bottom-color:#00ff66">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#00ff66"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#1a331a">08:00</span>
+        <span style="display:flex;gap:6px;color:#1a331a"><span>mem</span><span>cpu</span><span style="color:#ff3344">⏻</span></span>
+      </div>
+      <div class="name">hackerman</div>
+      <div class="meta">hteariH/Gnomarchy themes/hackerman · #070b07 / #00ff66</div>
+      <div class="pills">
+        <span class="pill" style="background:#070b07"></span>
+        <span class="pill" style="background:#1a1e1a"></span>
+        <span class="pill" style="background:#33ff66"></span>
+        <span class="pill" style="background:#1a331a"></span>
+        <span class="pill" style="background:#00ff66"></span>
+        <span class="pill" style="background:#1a331a"></span>
+        <span class="pill" style="background:#ff3344"></span>
+        <span class="pill" style="background:#00ff66"></span>
+        <span class="pill" style="background:#ffff33"></span>
+      </div>
+    </a>
+    <a class="card" href="hairline-dark/preview.html">
+      <div class="bar" style="background:#141414;color:#d6d6d6;border-bottom-color:#e4e4e4">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#e4e4e4"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#8c8c8c">08:00</span>
+        <span style="display:flex;gap:6px;color:#8c8c8c"><span>mem</span><span>cpu</span><span style="color:#e5534b">⏻</span></span>
+      </div>
+      <div class="name">hairline-dark</div>
+      <div class="meta">pcauhi.hairline-theme · #141414 / #e4e4e4</div>
+      <div class="pills">
+        <span class="pill" style="background:#141414"></span>
+        <span class="pill" style="background:#222222"></span>
+        <span class="pill" style="background:#d6d6d6"></span>
+        <span class="pill" style="background:#8c8c8c"></span>
+        <span class="pill" style="background:#e4e4e4"></span>
+        <span class="pill" style="background:#242424"></span>
+        <span class="pill" style="background:#e5534b"></span>
+        <span class="pill" style="background:#3fb27f"></span>
+        <span class="pill" style="background:#e2c08d"></span>
+      </div>
+    </a>
+    <a class="card" href="kanagawa/preview.html">
+      <div class="bar" style="background:#1f1f28;color:#dcd7ba;border-bottom-color:#6a9589">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#6a9589"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#727169">08:00</span>
+        <span style="display:flex;gap:6px;color:#727169"><span>mem</span><span>cpu</span><span style="color:#c34043">⏻</span></span>
+      </div>
+      <div class="name">kanagawa</div>
+      <div class="meta">hteariH/Gnomarchy themes/kanagawa · #1f1f28 / #6a9589</div>
+      <div class="pills">
+        <span class="pill" style="background:#1f1f28"></span>
+        <span class="pill" style="background:#090618"></span>
+        <span class="pill" style="background:#dcd7ba"></span>
+        <span class="pill" style="background:#727169"></span>
+        <span class="pill" style="background:#6a9589"></span>
+        <span class="pill" style="background:#727169"></span>
+        <span class="pill" style="background:#c34043"></span>
+        <span class="pill" style="background:#76946a"></span>
+        <span class="pill" style="background:#c0a36e"></span>
+      </div>
+    </a>
+    <a class="card" href="ktrz-monokai/preview.html">
+      <div class="bar" style="background:#1e2123;color:#f8f8f8;border-bottom-color:#2095f0">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#2095f0"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#8b9399">08:00</span>
+        <span style="display:flex;gap:6px;color:#8b9399"><span>mem</span><span>cpu</span><span style="color:#f92672">⏻</span></span>
+      </div>
+      <div class="name">ktrz-monokai</div>
+      <div class="meta">sasagar.ktrz-monokai · #1e2123 / #2095f0</div>
+      <div class="pills">
+        <span class="pill" style="background:#1e2123"></span>
+        <span class="pill" style="background:#2b2e30"></span>
+        <span class="pill" style="background:#f8f8f8"></span>
+        <span class="pill" style="background:#8b9399"></span>
+        <span class="pill" style="background:#2095f0"></span>
+        <span class="pill" style="background:#3b3e41"></span>
+        <span class="pill" style="background:#f92672"></span>
+        <span class="pill" style="background:#a6e22e"></span>
+        <span class="pill" style="background:#e6db74"></span>
+      </div>
+    </a>
+    <a class="card" href="last-horizon/preview.html">
+      <div class="bar" style="background:#171321;color:#e3dbec;border-bottom-color:#e0af68">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#e0af68"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#403856">08:00</span>
+        <span style="display:flex;gap:6px;color:#403856"><span>mem</span><span>cpu</span><span style="color:#f43e5c">⏻</span></span>
+      </div>
+      <div class="name">last-horizon</div>
+      <div class="meta">hteariH/Gnomarchy themes/last-horizon · #171321 / #e0af68</div>
+      <div class="pills">
+        <span class="pill" style="background:#171321"></span>
+        <span class="pill" style="background:#292532"></span>
+        <span class="pill" style="background:#e3dbec"></span>
+        <span class="pill" style="background:#403856"></span>
+        <span class="pill" style="background:#e0af68"></span>
+        <span class="pill" style="background:#403856"></span>
+        <span class="pill" style="background:#f43e5c"></span>
+        <span class="pill" style="background:#2be491"></span>
+        <span class="pill" style="background:#e0af68"></span>
+      </div>
+    </a>
+    <a class="card" href="lumon/preview.html">
+      <div class="bar" style="background:#0f181c;color:#cce3e8;border-bottom-color:#4ec9b0">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#4ec9b0"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#314852">08:00</span>
+        <span style="display:flex;gap:6px;color:#314852"><span>mem</span><span>cpu</span><span style="color:#e05561">⏻</span></span>
+      </div>
+      <div class="name">lumon</div>
+      <div class="meta">hteariH/Gnomarchy themes/lumon · #0f181c / #4ec9b0</div>
+      <div class="pills">
+        <span class="pill" style="background:#0f181c"></span>
+        <span class="pill" style="background:#222a2e"></span>
+        <span class="pill" style="background:#cce3e8"></span>
+        <span class="pill" style="background:#314852"></span>
+        <span class="pill" style="background:#4ec9b0"></span>
+        <span class="pill" style="background:#314852"></span>
+        <span class="pill" style="background:#e05561"></span>
+        <span class="pill" style="background:#4ec9b0"></span>
+        <span class="pill" style="background:#dbc074"></span>
+      </div>
+    </a>
+    <a class="card" href="lupine/preview.html">
+      <div class="bar" style="background:#f6f4fa;color:#3a334a;border-bottom-color:#845ec2">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#845ec2"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#7e7a89">08:00</span>
+        <span style="display:flex;gap:6px;color:#7e7a89"><span>mem</span><span>cpu</span><span style="color:#d6455b">⏻</span></span>
+      </div>
+      <div class="name">lupine</div>
+      <div class="meta">hteariH/Gnomarchy themes/lupine · #f6f4fa / #845ec2</div>
+      <div class="pills">
+        <span class="pill" style="background:#f6f4fa"></span>
+        <span class="pill" style="background:#eceaf0"></span>
+        <span class="pill" style="background:#3a334a"></span>
+        <span class="pill" style="background:#7e7a89"></span>
+        <span class="pill" style="background:#845ec2"></span>
+        <span class="pill" style="background:#6d6387"></span>
+        <span class="pill" style="background:#d6455b"></span>
+        <span class="pill" style="background:#4b9e68"></span>
+        <span class="pill" style="background:#c98528"></span>
+      </div>
+    </a>
+    <a class="card" href="matte-black/preview.html">
+      <div class="bar" style="background:#121212;color:#e0e0e0;border-bottom-color:#64b5f6">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#64b5f6"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#424242">08:00</span>
+        <span style="display:flex;gap:6px;color:#424242"><span>mem</span><span>cpu</span><span style="color:#cf6679">⏻</span></span>
+      </div>
+      <div class="name">matte-black</div>
+      <div class="meta">hteariH/Gnomarchy themes/matte-black · #121212 / #64b5f6</div>
+      <div class="pills">
+        <span class="pill" style="background:#121212"></span>
+        <span class="pill" style="background:#1e1e1e"></span>
+        <span class="pill" style="background:#e0e0e0"></span>
+        <span class="pill" style="background:#424242"></span>
+        <span class="pill" style="background:#64b5f6"></span>
+        <span class="pill" style="background:#424242"></span>
+        <span class="pill" style="background:#cf6679"></span>
+        <span class="pill" style="background:#03dac6"></span>
+        <span class="pill" style="background:#ffb74d"></span>
+      </div>
+    </a>
+    <a class="card" href="miasma/preview.html">
+      <div class="bar" style="background:#222222;color:#c2c2b0;border-bottom-color:#78824b">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#78824b"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#4a4a40">08:00</span>
+        <span style="display:flex;gap:6px;color:#4a4a40"><span>mem</span><span>cpu</span><span style="color:#b36d43">⏻</span></span>
+      </div>
+      <div class="name">miasma</div>
+      <div class="meta">hteariH/Gnomarchy themes/miasma · #222222 / #78824b</div>
+      <div class="pills">
+        <span class="pill" style="background:#222222"></span>
+        <span class="pill" style="background:#1c1c1c"></span>
+        <span class="pill" style="background:#c2c2b0"></span>
+        <span class="pill" style="background:#4a4a40"></span>
+        <span class="pill" style="background:#78824b"></span>
+        <span class="pill" style="background:#4a4a40"></span>
+        <span class="pill" style="background:#b36d43"></span>
+        <span class="pill" style="background:#78824b"></span>
+        <span class="pill" style="background:#bb974c"></span>
+      </div>
+    </a>
+    <a class="card" href="midnight/preview.html">
+      <div class="bar" style="background:#101216;color:#e8eaf0;border-bottom-color:#9ca7bd">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#9ca7bd"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a7adbb">08:00</span>
+        <span style="display:flex;gap:6px;color:#a7adbb"><span>mem</span><span>cpu</span><span style="color:#b9a7f8">⏻</span></span>
+      </div>
+      <div class="name">midnight</div>
+      <div class="meta">stablyai.midnight-theme · #101216 / #9ca7bd</div>
+      <div class="pills">
+        <span class="pill" style="background:#101216"></span>
+        <span class="pill" style="background:#161920"></span>
+        <span class="pill" style="background:#e8eaf0"></span>
+        <span class="pill" style="background:#a7adbb"></span>
+        <span class="pill" style="background:#9ca7bd"></span>
+        <span class="pill" style="background:#343a47"></span>
+        <span class="pill" style="background:#b9a7f8"></span>
+        <span class="pill" style="background:#a6d9a0"></span>
+        <span class="pill" style="background:#f0c27b"></span>
+      </div>
+    </a>
+    <a class="card" href="monokai/preview.html">
+      <div class="bar" style="background:#272822;color:#f8f8f2;border-bottom-color:#a6e22e">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a6e22e"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#90908a">08:00</span>
+        <span style="display:flex;gap:6px;color:#90908a"><span>mem</span><span>cpu</span><span style="color:#f92672">⏻</span></span>
+      </div>
+      <div class="name">monokai</div>
+      <div class="meta">ehart004.monokai-theme · #272822 / #a6e22e</div>
+      <div class="pills">
+        <span class="pill" style="background:#272822"></span>
+        <span class="pill" style="background:#1e1f1c"></span>
+        <span class="pill" style="background:#f8f8f2"></span>
+        <span class="pill" style="background:#90908a"></span>
+        <span class="pill" style="background:#a6e22e"></span>
+        <span class="pill" style="background:#414339"></span>
+        <span class="pill" style="background:#f92672"></span>
+        <span class="pill" style="background:#a6e22e"></span>
+        <span class="pill" style="background:#f4bf75"></span>
+      </div>
+    </a>
+    <a class="card" href="monokai-pro-ce/preview.html">
+      <div class="bar" style="background:#2d2a2e;color:#fcfcfa;border-bottom-color:#ffd866">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ffd866"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#c1c0c0">08:00</span>
+        <span style="display:flex;gap:6px;color:#c1c0c0"><span>mem</span><span>cpu</span><span style="color:#ff6188">⏻</span></span>
+      </div>
+      <div class="name">monokai-pro-ce</div>
+      <div class="meta">cuni0716.monokai-pro-ce-theme · #2d2a2e / #ffd866</div>
+      <div class="pills">
+        <span class="pill" style="background:#2d2a2e"></span>
+        <span class="pill" style="background:#343235"></span>
+        <span class="pill" style="background:#fcfcfa"></span>
+        <span class="pill" style="background:#c1c0c0"></span>
+        <span class="pill" style="background:#ffd866"></span>
+        <span class="pill" style="background:#4c4a4d"></span>
+        <span class="pill" style="background:#ff6188"></span>
+        <span class="pill" style="background:#a9dc76"></span>
+        <span class="pill" style="background:#ffd866"></span>
+      </div>
+    </a>
+    <a class="card" href="monokai-vscode/preview.html">
+      <div class="bar" style="background:#272822;color:#f8f8f2;border-bottom-color:#75715e">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#75715e"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#90908a">08:00</span>
+        <span style="display:flex;gap:6px;color:#90908a"><span>mem</span><span>cpu</span><span style="color:#c4265e">⏻</span></span>
+      </div>
+      <div class="name">monokai-vscode</div>
+      <div class="meta">ehart004.monokai-theme · #272822 / #75715e</div>
+      <div class="pills">
+        <span class="pill" style="background:#272822"></span>
+        <span class="pill" style="background:#1e1f1c"></span>
+        <span class="pill" style="background:#f8f8f2"></span>
+        <span class="pill" style="background:#90908a"></span>
+        <span class="pill" style="background:#75715e"></span>
+        <span class="pill" style="background:#414339"></span>
+        <span class="pill" style="background:#c4265e"></span>
+        <span class="pill" style="background:#86b42b"></span>
+        <span class="pill" style="background:#b3b42b"></span>
+      </div>
+    </a>
+    <a class="card" href="monospace-dark/preview.html">
+      <div class="bar" style="background:#10151d;color:#a4afbd;border-bottom-color:#a87ffb">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a87ffb"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#8b98a9">08:00</span>
+        <span style="display:flex;gap:6px;color:#8b98a9"><span>mem</span><span>cpu</span><span style="color:#f76769">⏻</span></span>
+      </div>
+      <div class="name">monospace-dark</div>
+      <div class="meta">faisalmuhammad.monospace-themes · #10151d / #a87ffb</div>
+      <div class="pills">
+        <span class="pill" style="background:#10151d"></span>
+        <span class="pill" style="background:#242e3f"></span>
+        <span class="pill" style="background:#a4afbd"></span>
+        <span class="pill" style="background:#8b98a9"></span>
+        <span class="pill" style="background:#a87ffb"></span>
+        <span class="pill" style="background:#333e4f"></span>
+        <span class="pill" style="background:#f76769"></span>
+        <span class="pill" style="background:#17b877"></span>
+        <span class="pill" style="background:#ffa23e"></span>
+      </div>
+    </a>
+    <a class="card" href="neon-glass-clear-dark/preview.html">
+      <div class="bar" style="background:#0d0b16;color:#f3eefe;border-bottom-color:#ff2d95">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff2d95"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a9a0c8">08:00</span>
+        <span style="display:flex;gap:6px;color:#a9a0c8"><span>mem</span><span>cpu</span><span style="color:#ff5c7a">⏻</span></span>
+      </div>
+      <div class="name">neon-glass-clear-dark</div>
+      <div class="meta">unz47.neon-glass · #0d0b16 / #ff2d95</div>
+      <div class="pills">
+        <span class="pill" style="background:#0d0b16"></span>
+        <span class="pill" style="background:#171327"></span>
+        <span class="pill" style="background:#f3eefe"></span>
+        <span class="pill" style="background:#a9a0c8"></span>
+        <span class="pill" style="background:#ff2d95"></span>
+        <span class="pill" style="background:#2a1a3e"></span>
+        <span class="pill" style="background:#ff5c7a"></span>
+        <span class="pill" style="background:#5ee8a6"></span>
+        <span class="pill" style="background:#ffd36b"></span>
+      </div>
+    </a>
+    <a class="card" href="neon-glass-dark/preview.html">
+      <div class="bar" style="background:#0d0b16;color:#f3eefe;border-bottom-color:#ff2d95">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ff2d95"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a9a0c8">08:00</span>
+        <span style="display:flex;gap:6px;color:#a9a0c8"><span>mem</span><span>cpu</span><span style="color:#ff5c7a">⏻</span></span>
+      </div>
+      <div class="name">neon-glass-dark</div>
+      <div class="meta">unz47.neon-glass · #0d0b16 / #ff2d95</div>
+      <div class="pills">
+        <span class="pill" style="background:#0d0b16"></span>
+        <span class="pill" style="background:#171327"></span>
+        <span class="pill" style="background:#f3eefe"></span>
+        <span class="pill" style="background:#a9a0c8"></span>
+        <span class="pill" style="background:#ff2d95"></span>
+        <span class="pill" style="background:#2a1a3e"></span>
+        <span class="pill" style="background:#ff5c7a"></span>
+        <span class="pill" style="background:#5ee8a6"></span>
+        <span class="pill" style="background:#ffd36b"></span>
+      </div>
+    </a>
+    <a class="card" href="night-owl/preview.html">
+      <div class="bar" style="background:#011627;color:#d6deeb;border-bottom-color:#82aaff">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#82aaff"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#7a8c9c">08:00</span>
+        <span style="display:flex;gap:6px;color:#7a8c9c"><span>mem</span><span>cpu</span><span style="color:#ef5350">⏻</span></span>
+      </div>
+      <div class="name">night-owl</div>
+      <div class="meta">stablyai.night-owl-theme · #011627 / #82aaff</div>
+      <div class="pills">
+        <span class="pill" style="background:#011627"></span>
+        <span class="pill" style="background:#152838"></span>
+        <span class="pill" style="background:#d6deeb"></span>
+        <span class="pill" style="background:#7a8c9c"></span>
+        <span class="pill" style="background:#82aaff"></span>
+        <span class="pill" style="background:#5f7e97"></span>
+        <span class="pill" style="background:#ef5350"></span>
+        <span class="pill" style="background:#22da6e"></span>
+        <span class="pill" style="background:#c5e478"></span>
+      </div>
+    </a>
+    <a class="card" href="nord/preview.html">
+      <div class="bar" style="background:#2e3440;color:#d8dee9;border-bottom-color:#88c0d0">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#88c0d0"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#4c566a">08:00</span>
+        <span style="display:flex;gap:6px;color:#4c566a"><span>mem</span><span>cpu</span><span style="color:#bf616a">⏻</span></span>
+      </div>
+      <div class="name">nord</div>
+      <div class="meta">hteariH/Gnomarchy themes/nord · #2e3440 / #88c0d0</div>
+      <div class="pills">
+        <span class="pill" style="background:#2e3440"></span>
+        <span class="pill" style="background:#3b4252"></span>
+        <span class="pill" style="background:#d8dee9"></span>
+        <span class="pill" style="background:#4c566a"></span>
+        <span class="pill" style="background:#88c0d0"></span>
+        <span class="pill" style="background:#4c566a"></span>
+        <span class="pill" style="background:#bf616a"></span>
+        <span class="pill" style="background:#a3be8c"></span>
+        <span class="pill" style="background:#ebcb8b"></span>
+      </div>
+    </a>
+    <a class="card" href="nord-midnight/preview.html">
+      <div class="bar" style="background:#1c1e21;color:#eceff4;border-bottom-color:#88c0d0">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#88c0d0"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#d8dee9">08:00</span>
+        <span style="display:flex;gap:6px;color:#d8dee9"><span>mem</span><span>cpu</span><span style="color:#ff5555">⏻</span></span>
+      </div>
+      <div class="name">nord-midnight</div>
+      <div class="meta">marco-calderon.nord-midnight-theme · #1c1e21 / #88c0d0</div>
+      <div class="pills">
+        <span class="pill" style="background:#1c1e21"></span>
+        <span class="pill" style="background:#292b2e"></span>
+        <span class="pill" style="background:#eceff4"></span>
+        <span class="pill" style="background:#d8dee9"></span>
+        <span class="pill" style="background:#88c0d0"></span>
+        <span class="pill" style="background:#4c566a"></span>
+        <span class="pill" style="background:#ff5555"></span>
+        <span class="pill" style="background:#50fa7b"></span>
+        <span class="pill" style="background:#f1fa8c"></span>
+      </div>
+    </a>
+    <a class="card" href="oled-dark/preview.html">
+      <div class="bar" style="background:#000000;color:#e6e6e6;border-bottom-color:#e6e6e6">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#e6e6e6"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a3a3a3">08:00</span>
+        <span style="display:flex;gap:6px;color:#a3a3a3"><span>mem</span><span>cpu</span><span style="color:#ff6b6b">⏻</span></span>
+      </div>
+      <div class="name">oled-dark</div>
+      <div class="meta">aamonnaig4.oled-pair · #000000 / #e6e6e6</div>
+      <div class="pills">
+        <span class="pill" style="background:#000000"></span>
+        <span class="pill" style="background:#0f0f0f"></span>
+        <span class="pill" style="background:#e6e6e6"></span>
+        <span class="pill" style="background:#a3a3a3"></span>
+        <span class="pill" style="background:#e6e6e6"></span>
+        <span class="pill" style="background:#1f1f1f"></span>
+        <span class="pill" style="background:#ff6b6b"></span>
+        <span class="pill" style="background:#5fd38d"></span>
+        <span class="pill" style="background:#f2c94c"></span>
+      </div>
+    </a>
+    <a class="card" href="one-dark-pro/preview.html">
+      <div class="bar" style="background:#282c34;color:#abb2bf;border-bottom-color:#404754">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#404754"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#abb2bf">08:00</span>
+        <span style="display:flex;gap:6px;color:#abb2bf"><span>mem</span><span>cpu</span><span style="color:#e05561">⏻</span></span>
+      </div>
+      <div class="name">one-dark-pro</div>
+      <div class="meta">stablyai.orca-one-dark-pro-theme · #282c34 / #404754</div>
+      <div class="pills">
+        <span class="pill" style="background:#282c34"></span>
+        <span class="pill" style="background:#21252b"></span>
+        <span class="pill" style="background:#abb2bf"></span>
+        <span class="pill" style="background:#abb2bf"></span>
+        <span class="pill" style="background:#404754"></span>
+        <span class="pill" style="background:#3e4452"></span>
+        <span class="pill" style="background:#e05561"></span>
+        <span class="pill" style="background:#8cc265"></span>
+        <span class="pill" style="background:#d18f52"></span>
+      </div>
+    </a>
+    <a class="card" href="one-dark-pro-darker/preview.html">
+      <div class="bar" style="background:#23272e;color:#abb2bf;border-bottom-color:#404754">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#404754"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#abb2bf">08:00</span>
+        <span style="display:flex;gap:6px;color:#abb2bf"><span>mem</span><span>cpu</span><span style="color:#e05561">⏻</span></span>
+      </div>
+      <div class="name">one-dark-pro-darker</div>
+      <div class="meta">stablyai.orca-one-dark-pro-theme · #23272e / #404754</div>
+      <div class="pills">
+        <span class="pill" style="background:#23272e"></span>
+        <span class="pill" style="background:#1e2227"></span>
+        <span class="pill" style="background:#abb2bf"></span>
+        <span class="pill" style="background:#abb2bf"></span>
+        <span class="pill" style="background:#404754"></span>
+        <span class="pill" style="background:#3e4452"></span>
+        <span class="pill" style="background:#e05561"></span>
+        <span class="pill" style="background:#8cc265"></span>
+        <span class="pill" style="background:#d18f52"></span>
+      </div>
+    </a>
+    <a class="card" href="one-dark-pro-flat/preview.html">
+      <div class="bar" style="background:#282c34;color:#abb2bf;border-bottom-color:#404754">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#404754"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#abb2bf">08:00</span>
+        <span style="display:flex;gap:6px;color:#abb2bf"><span>mem</span><span>cpu</span><span style="color:#e05561">⏻</span></span>
+      </div>
+      <div class="name">one-dark-pro-flat</div>
+      <div class="meta">stablyai.orca-one-dark-pro-theme · #282c34 / #404754</div>
+      <div class="pills">
+        <span class="pill" style="background:#282c34"></span>
+        <span class="pill" style="background:#343840"></span>
+        <span class="pill" style="background:#abb2bf"></span>
+        <span class="pill" style="background:#abb2bf"></span>
+        <span class="pill" style="background:#404754"></span>
+        <span class="pill" style="background:#3e4452"></span>
+        <span class="pill" style="background:#e05561"></span>
+        <span class="pill" style="background:#8cc265"></span>
+        <span class="pill" style="background:#d18f52"></span>
+      </div>
+    </a>
+    <a class="card" href="osaka-jade/preview.html">
+      <div class="bar" style="background:#111815;color:#d3ded8;border-bottom-color:#48a97c">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#48a97c"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#32443d">08:00</span>
+        <span style="display:flex;gap:6px;color:#32443d"><span>mem</span><span>cpu</span><span style="color:#e26d75">⏻</span></span>
+      </div>
+      <div class="name">osaka-jade</div>
+      <div class="meta">hteariH/Gnomarchy themes/osaka-jade · #111815 / #48a97c</div>
+      <div class="pills">
+        <span class="pill" style="background:#111815"></span>
+        <span class="pill" style="background:#242a27"></span>
+        <span class="pill" style="background:#d3ded8"></span>
+        <span class="pill" style="background:#32443d"></span>
+        <span class="pill" style="background:#48a97c"></span>
+        <span class="pill" style="background:#32443d"></span>
+        <span class="pill" style="background:#e26d75"></span>
+        <span class="pill" style="background:#48a97c"></span>
+        <span class="pill" style="background:#d4b068"></span>
+      </div>
+    </a>
+    <a class="card" href="palenight/preview.html">
+      <div class="bar" style="background:#292d3e;color:#a6accd;border-bottom-color:#7e57c2">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#7e57c2"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a3aad2">08:00</span>
+        <span style="display:flex;gap:6px;color:#a3aad2"><span>mem</span><span>cpu</span><span style="color:#f07178">⏻</span></span>
+      </div>
+      <div class="name">palenight</div>
+      <div class="meta">mrakofff.palenight-theme · #292d3e / #7e57c2</div>
+      <div class="pills">
+        <span class="pill" style="background:#292d3e"></span>
+        <span class="pill" style="background:#353949"></span>
+        <span class="pill" style="background:#a6accd"></span>
+        <span class="pill" style="background:#a3aad2"></span>
+        <span class="pill" style="background:#7e57c2"></span>
+        <span class="pill" style="background:#3a3f58"></span>
+        <span class="pill" style="background:#f07178"></span>
+        <span class="pill" style="background:#c3e88d"></span>
+        <span class="pill" style="background:#ffcb6b"></span>
+      </div>
+    </a>
+    <a class="card" href="quiet-pastel-hush/preview.html">
+      <div class="bar" style="background:#12141d;color:#99a3ab;border-bottom-color:#a17fbf">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#a17fbf"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#7a8198">08:00</span>
+        <span style="display:flex;gap:6px;color:#7a8198"><span>mem</span><span>cpu</span><span style="color:#d45c6f">⏻</span></span>
+      </div>
+      <div class="name">quiet-pastel-hush</div>
+      <div class="meta">hadisd.quiet-pastel · #12141d / #a17fbf</div>
+      <div class="pills">
+        <span class="pill" style="background:#12141d"></span>
+        <span class="pill" style="background:#11121a"></span>
+        <span class="pill" style="background:#99a3ab"></span>
+        <span class="pill" style="background:#7a8198"></span>
+        <span class="pill" style="background:#a17fbf"></span>
+        <span class="pill" style="background:#353a55"></span>
+        <span class="pill" style="background:#d45c6f"></span>
+        <span class="pill" style="background:#a0cb6a"></span>
+        <span class="pill" style="background:#aaa55c"></span>
+      </div>
+    </a>
+    <a class="card" href="quiet-pastel-moonlit/preview.html">
+      <div class="bar" style="background:#12141d;color:#b4bcc2;border-bottom-color:#cbaee3">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#cbaee3"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#868ca1">08:00</span>
+        <span style="display:flex;gap:6px;color:#868ca1"><span>mem</span><span>cpu</span><span style="color:#f68a9b">⏻</span></span>
+      </div>
+      <div class="name">quiet-pastel-moonlit</div>
+      <div class="meta">hadisd.quiet-pastel · #12141d / #cbaee3</div>
+      <div class="pills">
+        <span class="pill" style="background:#12141d"></span>
+        <span class="pill" style="background:#11121a"></span>
+        <span class="pill" style="background:#b4bcc2"></span>
+        <span class="pill" style="background:#868ca1"></span>
+        <span class="pill" style="background:#cbaee3"></span>
+        <span class="pill" style="background:#353a55"></span>
+        <span class="pill" style="background:#f68a9b"></span>
+        <span class="pill" style="background:#c8ee98"></span>
+        <span class="pill" style="background:#cfca7c"></span>
+      </div>
+    </a>
+    <a class="card" href="retro-82/preview.html">
+      <div class="bar" style="background:#110b1e;color:#f2e8ff;border-bottom-color:#f72585">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#f72585"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#3d2b63">08:00</span>
+        <span style="display:flex;gap:6px;color:#3d2b63"><span>mem</span><span>cpu</span><span style="color:#ff3366">⏻</span></span>
+      </div>
+      <div class="name">retro-82</div>
+      <div class="meta">hteariH/Gnomarchy themes/retro-82 · #110b1e / #f72585</div>
+      <div class="pills">
+        <span class="pill" style="background:#110b1e"></span>
+        <span class="pill" style="background:#241e30"></span>
+        <span class="pill" style="background:#f2e8ff"></span>
+        <span class="pill" style="background:#3d2b63"></span>
+        <span class="pill" style="background:#f72585"></span>
+        <span class="pill" style="background:#3d2b63"></span>
+        <span class="pill" style="background:#ff3366"></span>
+        <span class="pill" style="background:#00f5d4"></span>
+        <span class="pill" style="background:#fee440"></span>
+      </div>
+    </a>
+    <a class="card" href="ristretto/preview.html">
+      <div class="bar" style="background:#201b17;color:#e6ddd8;border-bottom-color:#d49b55">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#d49b55"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#4d4037">08:00</span>
+        <span style="display:flex;gap:6px;color:#4d4037"><span>mem</span><span>cpu</span><span style="color:#e05a47">⏻</span></span>
+      </div>
+      <div class="name">ristretto</div>
+      <div class="meta">hteariH/Gnomarchy themes/ristretto · #201b17 / #d49b55</div>
+      <div class="pills">
+        <span class="pill" style="background:#201b17"></span>
+        <span class="pill" style="background:#312d29"></span>
+        <span class="pill" style="background:#e6ddd8"></span>
+        <span class="pill" style="background:#4d4037"></span>
+        <span class="pill" style="background:#d49b55"></span>
+        <span class="pill" style="background:#4d4037"></span>
+        <span class="pill" style="background:#e05a47"></span>
+        <span class="pill" style="background:#8ea36a"></span>
+        <span class="pill" style="background:#d49b55"></span>
+      </div>
+    </a>
+    <a class="card" href="rose-pine/preview.html">
+      <div class="bar" style="background:#191724;color:#e0def4;border-bottom-color:#c4a7e7">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#c4a7e7"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#6e6a86">08:00</span>
+        <span style="display:flex;gap:6px;color:#6e6a86"><span>mem</span><span>cpu</span><span style="color:#eb6f92">⏻</span></span>
+      </div>
+      <div class="name">rose-pine</div>
+      <div class="meta">hteariH/Gnomarchy themes/rose-pine · #191724 / #c4a7e7</div>
+      <div class="pills">
+        <span class="pill" style="background:#191724"></span>
+        <span class="pill" style="background:#26233a"></span>
+        <span class="pill" style="background:#e0def4"></span>
+        <span class="pill" style="background:#6e6a86"></span>
+        <span class="pill" style="background:#c4a7e7"></span>
+        <span class="pill" style="background:#6e6a86"></span>
+        <span class="pill" style="background:#eb6f92"></span>
+        <span class="pill" style="background:#31748f"></span>
+        <span class="pill" style="background:#f6c177"></span>
+      </div>
+    </a>
+    <a class="card" href="solitude/preview.html">
+      <div class="bar" style="background:#181b22;color:#ccd3df;border-bottom-color:#6b8eae">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#6b8eae"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#3e4554">08:00</span>
+        <span style="display:flex;gap:6px;color:#3e4554"><span>mem</span><span>cpu</span><span style="color:#d45353">⏻</span></span>
+      </div>
+      <div class="name">solitude</div>
+      <div class="meta">hteariH/Gnomarchy themes/solitude · #181b22 / #6b8eae</div>
+      <div class="pills">
+        <span class="pill" style="background:#181b22"></span>
+        <span class="pill" style="background:#2a2d33"></span>
+        <span class="pill" style="background:#ccd3df"></span>
+        <span class="pill" style="background:#3e4554"></span>
+        <span class="pill" style="background:#6b8eae"></span>
+        <span class="pill" style="background:#3e4554"></span>
+        <span class="pill" style="background:#d45353"></span>
+        <span class="pill" style="background:#6aa57c"></span>
+        <span class="pill" style="background:#c99b65"></span>
+      </div>
+    </a>
+    <a class="card" href="stillwater/preview.html">
+      <div class="bar" style="background:#1f222e;color:#dfe3ed;border-bottom-color:#74cde2">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#74cde2"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#9da5bf">08:00</span>
+        <span style="display:flex;gap:6px;color:#9da5bf"><span>mem</span><span>cpu</span><span style="color:#ec7368">⏻</span></span>
+      </div>
+      <div class="name">stillwater</div>
+      <div class="meta">heath0xff.stillwater · #1f222e / #74cde2</div>
+      <div class="pills">
+        <span class="pill" style="background:#1f222e"></span>
+        <span class="pill" style="background:#2b303f"></span>
+        <span class="pill" style="background:#dfe3ed"></span>
+        <span class="pill" style="background:#9da5bf"></span>
+        <span class="pill" style="background:#74cde2"></span>
+        <span class="pill" style="background:#464d66"></span>
+        <span class="pill" style="background:#ec7368"></span>
+        <span class="pill" style="background:#70d689"></span>
+        <span class="pill" style="background:#eec96e"></span>
+      </div>
+    </a>
+    <a class="card" href="synthwave-2077/preview.html">
+      <div class="bar" style="background:#00060f;color:#00ca7d;border-bottom-color:#00ad6b">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#00ad6b"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#02adf1">08:00</span>
+        <span style="display:flex;gap:6px;color:#02adf1"><span>mem</span><span>cpu</span><span style="color:#b95b5b">⏻</span></span>
+      </div>
+      <div class="name">synthwave-2077</div>
+      <div class="meta">sachabigou.synthwave-2077 · #00060f / #00ad6b</div>
+      <div class="pills">
+        <span class="pill" style="background:#00060f"></span>
+        <span class="pill" style="background:#08080c"></span>
+        <span class="pill" style="background:#00ca7d"></span>
+        <span class="pill" style="background:#02adf1"></span>
+        <span class="pill" style="background:#00ad6b"></span>
+        <span class="pill" style="background:#0d3230"></span>
+        <span class="pill" style="background:#b95b5b"></span>
+        <span class="pill" style="background:#1f6dff"></span>
+        <span class="pill" style="background:#78786a"></span>
+      </div>
+    </a>
+    <a class="card" href="tokyo-night/preview.html">
+      <div class="bar" style="background:#1a1b26;color:#c0caf5;border-bottom-color:#7aa2f7">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#7aa2f7"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#414868">08:00</span>
+        <span style="display:flex;gap:6px;color:#414868"><span>mem</span><span>cpu</span><span style="color:#f7768e">⏻</span></span>
+      </div>
+      <div class="name">tokyo-night</div>
+      <div class="meta">hteariH/Gnomarchy themes/tokyo-night · #1a1b26 / #7aa2f7</div>
+      <div class="pills">
+        <span class="pill" style="background:#1a1b26"></span>
+        <span class="pill" style="background:#15161e"></span>
+        <span class="pill" style="background:#c0caf5"></span>
+        <span class="pill" style="background:#414868"></span>
+        <span class="pill" style="background:#7aa2f7"></span>
+        <span class="pill" style="background:#414868"></span>
+        <span class="pill" style="background:#f7768e"></span>
+        <span class="pill" style="background:#9ece6a"></span>
+        <span class="pill" style="background:#e0af68"></span>
+      </div>
+    </a>
+    <a class="card" href="tokyo-night-storm/preview.html">
+      <div class="bar" style="background:#1f2335;color:#8089b3;border-bottom-color:#7aa2f7">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#7aa2f7"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#898fa6">08:00</span>
+        <span style="display:flex;gap:6px;color:#898fa6"><span>mem</span><span>cpu</span><span style="color:#f7768e">⏻</span></span>
+      </div>
+      <div class="name">tokyo-night-storm</div>
+      <div class="meta">stablyai.tokyo-night-theme · #1f2335 / #7aa2f7</div>
+      <div class="pills">
+        <span class="pill" style="background:#1f2335"></span>
+        <span class="pill" style="background:#303445"></span>
+        <span class="pill" style="background:#8089b3"></span>
+        <span class="pill" style="background:#898fa6"></span>
+        <span class="pill" style="background:#7aa2f7"></span>
+        <span class="pill" style="background:#1b1e2e"></span>
+        <span class="pill" style="background:#f7768e"></span>
+        <span class="pill" style="background:#73daca"></span>
+        <span class="pill" style="background:#e0af68"></span>
+      </div>
+    </a>
+    <a class="card" href="vantablack/preview.html">
+      <div class="bar" style="background:#000000;color:#f0f0f0;border-bottom-color:#4da6ff">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#4da6ff"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#333333">08:00</span>
+        <span style="display:flex;gap:6px;color:#333333"><span>mem</span><span>cpu</span><span style="color:#ff4d4d">⏻</span></span>
+      </div>
+      <div class="name">vantablack</div>
+      <div class="meta">hteariH/Gnomarchy themes/vantablack · #000000 / #4da6ff</div>
+      <div class="pills">
+        <span class="pill" style="background:#000000"></span>
+        <span class="pill" style="background:#141414"></span>
+        <span class="pill" style="background:#f0f0f0"></span>
+        <span class="pill" style="background:#333333"></span>
+        <span class="pill" style="background:#4da6ff"></span>
+        <span class="pill" style="background:#333333"></span>
+        <span class="pill" style="background:#ff4d4d"></span>
+        <span class="pill" style="background:#4dff4d"></span>
+        <span class="pill" style="background:#ffff4d"></span>
+      </div>
+    </a>
+    <a class="card" href="vesper/preview.html">
+      <div class="bar" style="background:#101010;color:#ffffff;border-bottom-color:#ffc799">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#ffc799"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#a0a0a0">08:00</span>
+        <span style="display:flex;gap:6px;color:#a0a0a0"><span>mem</span><span>cpu</span><span style="color:#f5a191">⏻</span></span>
+      </div>
+      <div class="name">vesper</div>
+      <div class="meta">renanleonel.vesper-theme · #101010 / #ffc799</div>
+      <div class="pills">
+        <span class="pill" style="background:#101010"></span>
+        <span class="pill" style="background:#161616"></span>
+        <span class="pill" style="background:#ffffff"></span>
+        <span class="pill" style="background:#a0a0a0"></span>
+        <span class="pill" style="background:#ffc799"></span>
+        <span class="pill" style="background:#282828"></span>
+        <span class="pill" style="background:#f5a191"></span>
+        <span class="pill" style="background:#90b99f"></span>
+        <span class="pill" style="background:#e6b99d"></span>
+      </div>
+    </a>
+    <a class="card" href="vs-code-dark/preview.html">
+      <div class="bar" style="background:#1e1e1e;color:#d4d4d4;border-bottom-color:#569cd6">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#569cd6"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#888888">08:00</span>
+        <span style="display:flex;gap:6px;color:#888888"><span>mem</span><span>cpu</span><span style="color:#f44747">⏻</span></span>
+      </div>
+      <div class="name">vs-code-dark</div>
+      <div class="meta">stablyai.vscode-default-themes · #1e1e1e / #569cd6</div>
+      <div class="pills">
+        <span class="pill" style="background:#1e1e1e"></span>
+        <span class="pill" style="background:#252526"></span>
+        <span class="pill" style="background:#d4d4d4"></span>
+        <span class="pill" style="background:#888888"></span>
+        <span class="pill" style="background:#569cd6"></span>
+        <span class="pill" style="background:#303031"></span>
+        <span class="pill" style="background:#f44747"></span>
+        <span class="pill" style="background:#6a9955"></span>
+        <span class="pill" style="background:#d7ba7d"></span>
+      </div>
+    </a>
+    <a class="card" href="vs-code-dark-modern/preview.html">
+      <div class="bar" style="background:#1f1f1f;color:#cccccc;border-bottom-color:#0078d4">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#0078d4"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#9d9d9d">08:00</span>
+        <span style="display:flex;gap:6px;color:#9d9d9d"><span>mem</span><span>cpu</span><span style="color:#f44747">⏻</span></span>
+      </div>
+      <div class="name">vs-code-dark-modern</div>
+      <div class="meta">stablyai.vscode-default-themes · #1f1f1f / #0078d4</div>
+      <div class="pills">
+        <span class="pill" style="background:#1f1f1f"></span>
+        <span class="pill" style="background:#181818"></span>
+        <span class="pill" style="background:#cccccc"></span>
+        <span class="pill" style="background:#9d9d9d"></span>
+        <span class="pill" style="background:#0078d4"></span>
+        <span class="pill" style="background:#2b2b2b"></span>
+        <span class="pill" style="background:#f44747"></span>
+        <span class="pill" style="background:#6a9955"></span>
+        <span class="pill" style="background:#d7ba7d"></span>
+      </div>
+    </a>
+    <a class="card" href="white/preview.html">
+      <div class="bar" style="background:#ffffff;color:#1a1d20;border-bottom-color:#0969da">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#0969da"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#6a6c6e">08:00</span>
+        <span style="display:flex;gap:6px;color:#6a6c6e"><span>mem</span><span>cpu</span><span style="color:#cf222e">⏻</span></span>
+      </div>
+      <div class="name">white</div>
+      <div class="meta">hteariH/Gnomarchy themes/white · #ffffff / #0969da</div>
+      <div class="pills">
+        <span class="pill" style="background:#ffffff"></span>
+        <span class="pill" style="background:#f0f2f5"></span>
+        <span class="pill" style="background:#1a1d20"></span>
+        <span class="pill" style="background:#6a6c6e"></span>
+        <span class="pill" style="background:#0969da"></span>
+        <span class="pill" style="background:#6e7781"></span>
+        <span class="pill" style="background:#cf222e"></span>
+        <span class="pill" style="background:#1a7f37"></span>
+        <span class="pill" style="background:#9a6700"></span>
+      </div>
+    </a>
+    <a class="card" href="xclas721-dark/preview.html">
+      <div class="bar" style="background:#002b36;color:#e6e6e6;border-bottom-color:#19f9d8">
+        <span style="display:flex;align-items:center;gap:6px"><span class="dot" style="background:#19f9d8"></span>Arch · 1 2 3 4 5</span>
+        <span style="color:#b0c4c8">08:00</span>
+        <span style="display:flex;gap:6px;color:#b0c4c8"><span>mem</span><span>cpu</span><span style="color:#ff4f84">⏻</span></span>
+      </div>
+      <div class="name">xclas721-dark</div>
+      <div class="meta">xclas721.xclas721-theme · #002b36 / #19f9d8</div>
+      <div class="pills">
+        <span class="pill" style="background:#002b36"></span>
+        <span class="pill" style="background:#06343f"></span>
+        <span class="pill" style="background:#e6e6e6"></span>
+        <span class="pill" style="background:#b0c4c8"></span>
+        <span class="pill" style="background:#19f9d8"></span>
+        <span class="pill" style="background:#002b36"></span>
+        <span class="pill" style="background:#ff4f84"></span>
+        <span class="pill" style="background:#3df2b4"></span>
+        <span class="pill" style="background:#ffcc95"></span>
+      </div>
+    </a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+ "nome": "Foco Light",
+ "slug": "foco-light",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "light",
+ "gtk": "Graphite-Foco-Light",
+ "icones": "Tela-circle-Foco-Light",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#ADB5BD",
+  "bg2": "#C3CBD3",
+  "bg3": "#9AA2AA",
+  "fg": "#1F1F1F",
+  "accent": "#2B2B2B",
+  "accent2": "#585858",
+  "muted": "#434343",
+  "urgent": "#B3261E",
+  "borda": "#A1A9B1"
+ },
+ "ansi": [
+  "#3C4048",
+  "#D15347",
+  "#5ED147",
+  "#D1AF47",
+  "#4781D1",
+  "#C647D1",
+  "#47C6D1",
+  "#A4ABB5",
+  "#808690",
+  "#D66459",
+  "#6ED659",
+  "#D6B759",
+  "#598ED6",
+  "#CC59D6",
+  "#59CCD6",
+  "#CCD3DF"
+ ],
+ "terminal": {
+  "bg": "#181B22",
+  "fg": "#CCD3DF",
+  "cursor": "#CCD3DF",
+  "cursor_fg": "#252628",
+  "selecao_bg": "#40434C",
+  "selecao_fg": "#CCD3DF"
+ },
+ "icones_base": "Tela-circle-grey",
+ "gtk_zip": "gtk/Graphite-Foco-Light.zip",
+ "icones_zip": "icons/Tela-circle-Foco-Light.zip"
+}

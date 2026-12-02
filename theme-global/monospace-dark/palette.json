@@ -1,0 +1,17 @@
+{
+  "name": "monospace-dark",
+  "plugin": "faisalmuhammad.monospace-themes",
+  "mode": "dark",
+  "bg": "#10151d",
+  "panel": "#242e3f",
+  "fg": "#a4afbd",
+  "dim": "#8b98a9",
+  "accent": "#a87ffb",
+  "accent2": "#8968cd",
+  "border": "#333e4f",
+  "selected": "#1b3174",
+  "red": "#f76769",
+  "green": "#17b877",
+  "yellow": "#ffa23e",
+  "on_accent": "#10151d"
+}

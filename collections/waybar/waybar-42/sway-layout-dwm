@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Símbolo do layout no estilo dwm para a waybar dwm-classic: []= colunas, [V] linhas, [T] abas, [S] empilhado, ><> flutuante.
+Segue os eventos do Sway (swaymsg subscribe) e confere a cada 1 s; uma linha JSON por mudança."""
+import json, select, subprocess, sys
+SYM = {'splith': ('[]=', 'colunas'), 'splitv': ('[V]', 'linhas'), 'tabbed': ('[T]', 'abas'), 'stacked': ('[S]', 'empilhado'), 'floating': ('><>', 'flutuante')}
+last = None
+def atual():
+    tree = json.loads(subprocess.run(['swaymsg', '-r', '-t', 'get_tree'], capture_output=True, text=True).stdout or '{}')
+    def walk(n, pais):
+        if n.get('focused'):
+            if n.get('type') == 'workspace':
+                return n.get('layout')
+            if any(p.get('type') == 'floating_con' for p in pais) or n.get('type') == 'floating_con':
+                return 'floating'
+            return pais[-1].get('layout') if pais else None
+        for c in n.get('nodes', []):
+            r = walk(c, pais + [n])
+            if r: return r
+        for c in n.get('floating_nodes', []):
+            if c.get('focused') or walk(c, pais + [n]): return 'floating'
+        return None
+    return walk(tree, []) or 'splith'
+def mostra():
+    global last
+    k = atual()
+    if k != last:
+        last = k; s, nome = SYM.get(k, ('[' + k[:1].upper() + ']', k))
+        print(json.dumps({'text': s, 'tooltip': 'layout: ' + nome, 'class': 'layout-' + k}), flush=True)
+mostra()
+p = subprocess.Popen(['swaymsg', '-m', '-t', 'subscribe', '["window","workspace","binding"]'], stdout=subprocess.PIPE, text=True)
+# trocar o layout não gera evento no Sway: além dos eventos, confere a cada segundo
+while True:
+    if select.select([p.stdout], [], [], 1)[0] and not p.stdout.readline():
+        break
+    mostra()

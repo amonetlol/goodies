@@ -1,0 +1,55 @@
+{
+ "nome": "Moodpeak V1 Aqua Green",
+ "slug": "moodpeak-v1-aqua-green",
+ "rice": "mango",
+ "origem": "Mango compartilhado, adaptado ao Void local",
+ "esquema": "dark",
+ "gtk": "Colloid-MoodpeakV1AquaGreen-Dark",
+ "icones": "Colloid-MoodpeakV1AquaGreen-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#2B303A",
+  "bg2": "#353B47",
+  "bg3": "#22262E",
+  "fg": "#E6D4BD",
+  "accent": "#A9E1DD",
+  "accent2": "#7DA3A4",
+  "muted": "#C4B6A5",
+  "urgent": "#FFB3A7",
+  "borda": "#515660"
+ },
+ "ansi": [
+  "#2B303A",
+  "#E8D5BC",
+  "#A9E1DD",
+  "#D5D0C4",
+  "#9BA7BA",
+  "#8FA0B5",
+  "#A4C2C7",
+  "#FDF6E4",
+  "#595F6C",
+  "#FFB3A7",
+  "#A9E1DD",
+  "#FFF2AE",
+  "#A8C7E8",
+  "#C8A7E6",
+  "#A9E1DD",
+  "#F7F9FC"
+ ],
+ "icones_base": "Colloid-Nord-Dark",
+ "gtk_zip": "gtk/Colloid-MoodpeakV1AquaGreen-Dark.zip",
+ "icones_zip": "icons/Colloid-MoodpeakV1AquaGreen-Dark.zip",
+ "waybar": "moodpeak-v1-aqua-green",
+ "starship_template": "starship-mango-cachyos.toml",
+ "terminal": {
+  "bg": "#2B303A",
+  "fg": "#E6D4BD",
+  "cursor": "#E6D4BD",
+  "cursor_fg": "#2B303A",
+  "selecao_bg": "#A9E1DD",
+  "selecao_fg": "#2B303A"
+ },
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

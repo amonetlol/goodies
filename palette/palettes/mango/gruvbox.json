@@ -1,0 +1,50 @@
+{
+ "nome": "Gruvbox",
+ "slug": "gruvbox",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Gruvbox-Dark",
+ "icones": "Tela-circle-Gruvbox-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#5C4F3D",
+  "bg2": "#4B4132",
+  "bg3": "#3D3428",
+  "fg": "#F2EEE9",
+  "accent": "#E7B78D",
+  "accent2": "#BD9875",
+  "muted": "#D1CBC3",
+  "urgent": "#E9ABA5",
+  "borda": "#7A6F5F"
+ },
+ "ansi": [
+  "#7A6F5F",
+  "#E9ABA5",
+  "#5ED147",
+  "#D5B658",
+  "#9DBCE7",
+  "#E3A5E9",
+  "#54C9D4",
+  "#D1CBC3",
+  "#B3ABA1",
+  "#EBB3AE",
+  "#6ED659",
+  "#D9BD69",
+  "#A7C3E9",
+  "#E6AEEB",
+  "#65CED8",
+  "#F2EEE9"
+ ],
+ "terminal": {
+  "bg": "#5C4F3D",
+  "fg": "#F2EEE9",
+  "cursor": "#E7B78D",
+  "cursor_fg": "#2A2119",
+  "selecao_bg": "#7D7263",
+  "selecao_fg": "#F2EEE9"
+ },
+ "icones_base": "Tela-circle-yellow-dark",
+ "gtk_zip": "gtk/Adwaita-Gruvbox-Dark.zip",
+ "icones_zip": "icons/Tela-circle-Gruvbox-Dark.zip"
+}

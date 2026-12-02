@@ -1,0 +1,52 @@
+{
+ "nome": "Everforest V2",
+ "slug": "everforest-v2",
+ "rice": "mango",
+ "origem": "Mango compartilhado, adaptado ao Void local",
+ "esquema": "dark",
+ "gtk": "Everforest-Green-Dark-Everforest",
+ "icones": "Gruvbox-Plus-Dark-Everforest",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#394248",
+  "bg2": "#404B50",
+  "bg3": "#2E353A",
+  "fg": "#D3C6AA",
+  "accent": "#A7C080",
+  "accent2": "#80946C",
+  "muted": "#B7AE98",
+  "urgent": "#E67E80",
+  "borda": "#586163"
+ },
+ "ansi": [
+  "#414B50",
+  "#E67E80",
+  "#A7C080",
+  "#DBBC7F",
+  "#7FBBB3",
+  "#D699B6",
+  "#83C092",
+  "#D3C6AA",
+  "#5C6A72",
+  "#E67E80",
+  "#A7C080",
+  "#DBBC7F",
+  "#7FBBB3",
+  "#D699B6",
+  "#83C092",
+  "#D3C6AA"
+ ],
+ "icones_base": "Gruvbox-Plus-Dark",
+ "gtk_zip": "gtk/Everforest-Green-Dark-Everforest.zip",
+ "icones_zip": "icons/Gruvbox-Plus-Dark-Everforest.zip",
+ "waybar": "everforest-v2",
+ "starship_template": "starship-mango-cachyos.toml",
+ "terminal": {
+  "bg": "#394248",
+  "fg": "#D3C6AA",
+  "cursor": "#D3C6AA",
+  "cursor_fg": "#394248",
+  "selecao_bg": "#A7C080",
+  "selecao_fg": "#394248"
+ }
+}

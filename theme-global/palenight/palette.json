@@ -1,0 +1,17 @@
+{
+  "name": "palenight",
+  "plugin": "mrakofff.palenight-theme",
+  "mode": "dark",
+  "bg": "#292d3e",
+  "panel": "#353949",
+  "fg": "#a6accd",
+  "dim": "#a3aad2",
+  "accent": "#7e57c2",
+  "accent2": "#67479f",
+  "border": "#3a3f58",
+  "selected": "#3c435e",
+  "red": "#f07178",
+  "green": "#c3e88d",
+  "yellow": "#ffcb6b",
+  "on_accent": "#292d3e"
+}

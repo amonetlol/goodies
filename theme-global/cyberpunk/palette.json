@@ -1,0 +1,17 @@
+{
+  "name": "cyberpunk",
+  "plugin": "vale-c.cyberpunk",
+  "mode": "dark",
+  "bg": "#100d23",
+  "panel": "#372963",
+  "fg": "#00ffc8",
+  "dim": "#9696d4",
+  "accent": "#00ff9c",
+  "accent2": "#00d17f",
+  "border": "#2b3e5a",
+  "selected": "#311b92",
+  "red": "#ff004c",
+  "green": "#00e676",
+  "yellow": "#ff9100",
+  "on_accent": "#100d23"
+}

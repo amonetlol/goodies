@@ -1,0 +1,17 @@
+{
+  "name": "lupine",
+  "plugin": "hteariH/Gnomarchy themes/lupine",
+  "mode": "light",
+  "bg": "#f6f4fa",
+  "panel": "#eceaf0",
+  "fg": "#3a334a",
+  "dim": "#7e7a89",
+  "accent": "#845ec2",
+  "accent2": "#6c4d9f",
+  "border": "#6d6387",
+  "selected": "#dddbe1",
+  "red": "#d6455b",
+  "green": "#4b9e68",
+  "yellow": "#c98528",
+  "on_accent": "#f6f4fa"
+}

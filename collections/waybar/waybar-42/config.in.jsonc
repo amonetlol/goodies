@@ -1,0 +1,136 @@
+// dwm classic — a waybar dwm do mango do Void local (cinza), adaptada ao Sway
+{
+  "layer": "top",
+  "position": "top",
+  "height": 24,
+  "margin": 0,
+  "spacing": 0,
+  "tooltip": true,
+  "modules-left": [
+    "sway/workspaces",
+    "custom/layout",
+    "sway/window"
+  ],
+  "modules-center": [],
+  "modules-right": [
+    "cpu",
+    "memory",
+    "temperature",
+    "custom/brightness",
+    "custom/nightlight",
+    "pulseaudio",
+    "network",
+    "clock",
+    "custom/notification",
+    "custom/power"
+  ],
+  "custom/layout": {
+    "exec": "@HOME@/.config/sway/bin/sway-layout-dwm",
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": true,
+    "on-click": "@HOME@/.config/sway/bin/sway-layouts",
+    "on-scroll-up": "@HOME@/.config/sway/bin/sway-layouts --cycle",
+    "on-scroll-down": "@HOME@/.config/sway/bin/sway-layouts --cycle"
+  },
+  "cpu": {
+    "interval": 2,
+    "format": "󰻠 {usage}%",
+    "states": {
+      "critical": 90
+    }
+  },
+  "memory": {
+    "interval": 5,
+    "format": "󰍛 {percentage}%",
+    "tooltip-format": "{used:0.1f}G / {total:0.1f}G",
+    "states": {
+      "critical": 90
+    }
+  },
+  "temperature": {
+    "interval": 5,
+    "critical-threshold": 80,
+    "format": "{icon} {temperatureC}°C",
+    "format-icons": [
+      "󰔏",
+      "󰔏",
+      "󰔏"
+    ]
+  },
+  "custom/brightness": {
+    "format": "󰃟 {}%",
+    "exec": "wl-gammarelay-rs watch {bp}",
+    "on-scroll-up": "busctl --user -- call rs.wl-gammarelay / rs.wl.gammarelay UpdateBrightness d +0.05",
+    "on-scroll-down": "busctl --user -- call rs.wl-gammarelay / rs.wl.gammarelay UpdateBrightness d -0.05",
+    "on-click": "busctl --user -- set-property rs.wl-gammarelay / rs.wl.gammarelay Brightness d 1",
+    "tooltip-format": "Brilho (software): roda muda, clique volta a 100%"
+  },
+  "custom/nightlight": {
+    "format": "󰔎 {}K",
+    "exec": "wl-gammarelay-rs watch {t}",
+    "on-scroll-up": "@HOME@/.config/sway/bin/sway-nightlight +200",
+    "on-scroll-down": "@HOME@/.config/sway/bin/sway-nightlight -200",
+    "on-click": "@HOME@/.config/sway/bin/sway-nightlight",
+    "tooltip-format": "Luz noturna: roda ajusta, clique alterna 6500K/4000K"
+  },
+  "pulseaudio": {
+    "format": "󰕾 {volume}%",
+    "format-muted": "󰝟 mudo",
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "sh -c 'command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol'",
+    "tooltip-format": "Volume: {volume}%"
+  },
+  "network": {
+    "interval": 5,
+    "format-ethernet": "󰈀",
+    "format-wifi": "󰖩",
+    "format-disconnected": "󰈂 sem rede",
+    "format-alt": "󰈀 {ipaddr}",
+    "tooltip-format": "{ifname} · {essid} · {signalStrength}%"
+  },
+  "clock": {
+    "interval": 30,
+    "locale": "pt_BR.UTF-8",
+    "format": "{:L%a %d/%m · %H:%M}",
+    "tooltip-format": "<big>{:L%B de %Y}</big>\n<tt><small>{calendar}</small></tt>",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 3,
+      "weeks-pos": "right",
+      "on-scroll": 1,
+      "format": {
+        "months": "<span color='#6b8eae'><b>{}</b></span>",
+        "days": "<span color='#ccd3df'>{}</span>",
+        "weeks": "<span color='#8c95a6'>W{}</span>",
+        "weekdays": "<span color='#a4abb5'><b>{}</b></span>",
+        "today": "<span background='#6b8eae' color='#181b22'><b> {} </b></span>"
+      }
+    },
+    "actions": {
+      "on-click-right": "mode",
+      "on-scroll-up": "shift_up",
+      "on-scroll-down": "shift_down"
+    }
+  },
+  "custom/notification": {
+    "format": "󰂚",
+    "tooltip-format": "Notificações: clique mostra a última, botão direito fecha todas",
+    "on-click": "makoctl restore",
+    "on-click-right": "makoctl dismiss --all"
+  },
+  "custom/power": {
+    "format": "󰐥",
+    "tooltip-format": "Energia",
+    "on-click": "@HOME@/.config/sway/bin/sway-powermenu"
+  },
+  "sway/workspaces": {
+    "format": "{name}",
+    "disable-scroll": true,
+    "all-outputs": true
+  },
+  "sway/window": {
+    "format": "{title}",
+    "max-length": 60
+  }
+}

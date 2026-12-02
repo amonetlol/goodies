@@ -1,0 +1,53 @@
+{
+ "nome": "Palenight",
+ "slug": "palenight",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Palenight-Dark",
+ "icones": "Colloid-Palenight-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D415C",
+  "bg2": "#32354B",
+  "bg3": "#282B3D",
+  "fg": "#E9EAF2",
+  "accent": "#89B4F0",
+  "accent2": "#7292C4",
+  "muted": "#C3C5D1",
+  "urgent": "#E19089",
+  "borda": "#5F637A"
+ },
+ "ansi": [
+  "#5F637A",
+  "#E19089",
+  "#5ED147",
+  "#D1AF47",
+  "#81A8DF",
+  "#DA89E1",
+  "#47C6D1",
+  "#C3C5D1",
+  "#A1A3B3",
+  "#E49B95",
+  "#6ED659",
+  "#D6B759",
+  "#8EB1E2",
+  "#DE95E4",
+  "#59CCD6",
+  "#E9EAF2"
+ ],
+ "terminal": {
+  "bg": "#3D415C",
+  "fg": "#E9EAF2",
+  "cursor": "#89B4F0",
+  "cursor_fg": "#19202B",
+  "selecao_bg": "#63667D",
+  "selecao_fg": "#E9EAF2"
+ },
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Adwaita-Palenight-Dark.zip",
+ "icones_zip": "icons/Colloid-Palenight-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

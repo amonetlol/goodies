@@ -1,0 +1,17 @@
+{
+  "name": "grok-night",
+  "plugin": "prabowosd.grok-themes",
+  "mode": "dark",
+  "bg": "#161616",
+  "panel": "#1a1a1a",
+  "fg": "#e1e1e1",
+  "dim": "#6c6c6c",
+  "accent": "#7aa2f7",
+  "accent2": "#6484ca",
+  "border": "#242424",
+  "selected": "#2a2a2a",
+  "red": "#ff5555",
+  "green": "#50fa7b",
+  "yellow": "#e0af68",
+  "on_accent": "#161616"
+}

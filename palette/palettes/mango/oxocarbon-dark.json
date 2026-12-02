@@ -1,0 +1,55 @@
+{
+ "nome": "Oxocarbon Dark",
+ "slug": "oxocarbon-dark",
+ "rice": "mango",
+ "origem": "Mango compartilhado, adaptado ao Void local",
+ "esquema": "dark",
+ "gtk": "Colloid-OxocarbonDark-Dark",
+ "icones": "Colloid-OxocarbonDark-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#303030",
+  "bg2": "#404040",
+  "bg3": "#262626",
+  "fg": "#F2F4F8",
+  "accent": "#33B1FF",
+  "accent2": "#3284B7",
+  "muted": "#CFD1D4",
+  "urgent": "#EE5396",
+  "borda": "#646565"
+ },
+ "ansi": [
+  "#303030",
+  "#3DDBD9",
+  "#33B1FF",
+  "#EE5396",
+  "#42BE65",
+  "#BE95FF",
+  "#FF7EB6",
+  "#F2F4F8",
+  "#525252",
+  "#78A9FF",
+  "#FF7EB6",
+  "#BE95FF",
+  "#DDE1E6",
+  "#FFFFFF",
+  "#82CFFF",
+  "#08BDBA"
+ ],
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Colloid-OxocarbonDark-Dark.zip",
+ "icones_zip": "icons/Colloid-OxocarbonDark-Dark.zip",
+ "waybar": "oxocarbon-dark",
+ "starship_template": "starship-mango-cachyos.toml",
+ "terminal": {
+  "bg": "#303030",
+  "fg": "#F2F4F8",
+  "cursor": "#F2F4F8",
+  "cursor_fg": "#303030",
+  "selecao_bg": "#33B1FF",
+  "selecao_fg": "#303030"
+ },
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

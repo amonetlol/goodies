@@ -1,0 +1,49 @@
+{
+ "nome": "dwm",
+ "slug": "dwm",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Dwm-Dark",
+ "icones": "Nordzy-dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#6C757D",
+  "bg2": "#626B73",
+  "bg3": "#565E65",
+  "fg": "#FFFFFF",
+  "accent": "#6B8EAE",
+  "accent2": "#526C84",
+  "muted": "#F6F8FA",
+  "urgent": "#D45353",
+  "borda": "#4E5861"
+ },
+ "ansi": [
+  "#3E4554",
+  "#D45353",
+  "#5ED147",
+  "#D1AF47",
+  "#4781D1",
+  "#C647D1",
+  "#47C6D1",
+  "#A4ABB5",
+  "#8C95A6",
+  "#D86464",
+  "#6ED659",
+  "#D6B759",
+  "#598ED6",
+  "#CC59D6",
+  "#59CCD6",
+  "#CCD3DF"
+ ],
+ "terminal": {
+  "bg": "#6C757D",
+  "fg": "#FFFFFF",
+  "cursor": "#6B8EAE",
+  "cursor_fg": "#131A1F",
+  "selecao_bg": "#40434C",
+  "selecao_fg": "#FFFFFF"
+ },
+ "gtk_zip": "gtk/Adwaita-Dwm-Dark.zip",
+ "icones_zip": null
+}

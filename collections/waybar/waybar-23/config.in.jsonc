@@ -1,0 +1,76 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "spacing": 5,
+  "margin-top": 6,
+  "margin-left": 8,
+  "margin-right": 8,
+  "modules-left": [
+    "custom/launcher",
+    "cpu",
+    "memory"
+  ],
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "network",
+    "battery",
+    "clock",
+    "tray"
+  ],
+  "custom/launcher": {
+    "format": "",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-launcher"
+  },
+  "cpu": {
+    "format": "󰍛 {usage}%",
+    "interval": 3,
+    "on-click": "@HOME@/.config/hypr/bin/hypr-term -e btop"
+  },
+  "memory": {
+    "format": " {percentage}%",
+    "interval": 5,
+    "on-click": "@HOME@/.config/hypr/bin/hypr-term -e btop"
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "disable-scroll": false
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 mudo",
+    "format-icons": {
+      "default": [
+        "󰕿",
+        "󰖀",
+        "󰕾"
+      ]
+    },
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "pwvucontrol"
+  },
+  "network": {
+    "format-wifi": "󰤨 {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-network"
+  },
+  "battery": {
+    "format": "󰁹 {capacity}%"
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%a %d/%m}"
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8,
+    "icons": {
+      "nm-applet": "@HOME@/.config/hypr/assets/network-tray-light.svg"
+    }
+  }
+}

@@ -1,0 +1,181 @@
+// waybar - Quero-quero — mango (ORCA). Origem: HANCORE-linux/waybar-themes V2.a
+{
+  "reload_style_on_change": true,
+  "layer": "top",
+  "position": "top",
+  "exclusive": true,
+  "passthrough": false,
+  "fixed-center": true,
+  "margin-top": 2,
+  "margin-left": 2,
+  "margin-right": 2,
+  "margin-bottom": 0,
+  "height": 24,
+  "modules-left": [
+    "custom/logo",
+    "custom/clima",
+    "mango/workspaces"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "tray",
+    "memory",
+    "cpu",
+    "bluetooth",
+    "pulseaudio",
+    "network",
+    "battery"
+  ],
+  "mango/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": "<span>1</span>",
+      "2": "<span>2</span>",
+      "3": "<span>3</span>",
+      "4": "<span>4</span>",
+      "5": "<span>5</span>",
+      "6": "<span>6</span>",
+      "7": "<span>7</span>",
+      "8": "<span>8</span>"
+    },
+    "on-click": "activate",
+    "on-click-right": "toggle",
+    "overview-label": "󰕰",
+    "current-only": true
+  },
+  "custom/logo": {
+    "format": "{}",
+    "exec": "cat $HOME/.config/mango/logo",
+    "interval": "once",
+    "tooltip": true,
+    "tooltip-format": "menu de apps · botão direito: energia",
+    "on-click": "$HOME/.config/mango/bin/mango-launcher",
+    "on-click-right": "$HOME/.config/mango/bin/mango-powermenu"
+  },
+  "clock": {
+    "format": " {:L%H:%M %a}",
+    "format-alt": " {:L%d/%m/%Y  %H:%M:%S}",
+    "tooltip-format": "<span>{calendar}</span>",
+    "calendar": {
+      "mode": "month",
+      "weeks-pos": "right",
+      "mode-mon-col": 3,
+      "on-click-right": "mode",
+      "format": {
+        "month": "<span color='#eff1f5'><b>{}</b></span>",
+        "weekdays": "<span color='#5eadfc'><b>{}</b></span>",
+        "today": "<span color='#fa5ead'><b>{}</b></span>"
+      }
+    },
+    "locale": "pt_BR.UTF-8",
+    "interval": 1
+  },
+  "cpu": {
+    "interval": 2,
+    "format": "{usage}% 󰍛",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e btop"
+  },
+  "network": {
+    "format-icons": [
+      "󰤯",
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"
+    ],
+    "format": "{icon}",
+    "format-wifi": "{icon}",
+    "format-ethernet": "󰀂",
+    "format-disconnected": "󰖪",
+    "tooltip-format-wifi": "{essid} ({frequency} GHz)\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-ethernet": "⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-disconnected": "Disconnected",
+    "interval": 3,
+    "spacing": 1,
+    "on-click": "$HOME/.config/mango/bin/mango-network"
+  },
+  "battery": {
+    "format": "{capacity}% {icon}",
+    "format-discharging": "{icon}",
+    "format-charging": "{icon}",
+    "format-plugged": "",
+    "format-icons": {
+      "charging": [
+        "󰢜",
+        "󰂆",
+        "󰂇",
+        "󰂈",
+        "󰢝",
+        "󰂉",
+        "󰢞",
+        "󰂊",
+        "󰂋",
+        "󰂅"
+      ],
+      "default": [
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ]
+    },
+    "format-full": "󰂅",
+    "tooltip-format-discharging": "{power:>1.0f}W↓ {capacity}%",
+    "tooltip-format-charging": "{power:>1.0f}W↑ {capacity}%",
+    "interval": 5,
+    "on-click": "$HOME/.config/mango/bin/mango-powermenu",
+    "states": {
+      "warning": 20,
+      "critical": 10
+    }
+  },
+  "bluetooth": {
+    "format": "",
+    "format-disabled": "󰂲",
+    "format-connected": "󰂱",
+    "tooltip-format": "Devices connected: {num_connections}",
+    "on-click": "blueman-manager"
+  },
+  "pulseaudio": {
+    "format": "{icon}",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e wiremix",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "tooltip-format": "Playing at {volume}%",
+    "scroll-step": 5,
+    "format-muted": "",
+    "format-icons": {
+      "headset": "",
+      "default": [
+        "",
+        "",
+        " "
+      ]
+    }
+  },
+  "tray": {
+    "icon-size": 12,
+    "spacing": 10
+  },
+  "custom/clima": {
+    "format": "{}",
+    "return-type": "json",
+    "exec": "$HOME/.config/mango/bin/mango-clima",
+    "interval": 1800,
+    "tooltip": true,
+    "on-click": "xdg-open https://wttr.in/?lang=pt-br"
+  },
+  "memory": {
+    "format": "{percentage}% 󰘚",
+    "interval": 5,
+    "tooltip-format": "RAM: {used:0.1f} de {total:0.1f} GiB",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e btop"
+  }
+}

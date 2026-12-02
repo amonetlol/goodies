@@ -1,0 +1,83 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 28,
+  "spacing": 0,
+  "margin-top": 6,
+  "margin-left": 8,
+  "margin-right": 8,
+  "modules-left": [
+    "custom/launcher",
+    "hyprland/workspaces",
+    "tray"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "cpu",
+    "memory",
+    "custom/weather",
+    "pulseaudio",
+    "network",
+    "custom/power"
+  ],
+  "custom/launcher": {
+    "format": "",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-launcher"
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "disable-scroll": false
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8,
+    "icons": {
+      "nm-applet": "@HOME@/.config/hypr/assets/network-tray-light.svg"
+    }
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%a %d/%m}"
+  },
+  "cpu": {
+    "format": "󰍛 {usage}%",
+    "interval": 3,
+    "on-click": "@HOME@/.config/hypr/bin/hypr-term -e btop"
+  },
+  "memory": {
+    "format": " {percentage}%",
+    "interval": 5,
+    "on-click": "@HOME@/.config/hypr/bin/hypr-term -e btop"
+  },
+  "custom/weather": {
+    "exec": "@HOME@/.config/hypr/bin/hypr-clima",
+    "return-type": "json",
+    "interval": 1800
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 mudo",
+    "format-icons": {
+      "default": [
+        "󰕿",
+        "󰖀",
+        "󰕾"
+      ]
+    },
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "pwvucontrol"
+  },
+  "network": {
+    "format-wifi": "󰤨 {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-network"
+  },
+  "custom/power": {
+    "format": "",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-powermenu"
+  }
+}

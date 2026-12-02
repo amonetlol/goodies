@@ -1,0 +1,38 @@
+{
+ "nome": "Tempus Spring",
+ "slug": "tempus-spring",
+ "rice": "niri",
+ "origem": "Gogh: Tempus Spring",
+ "esquema": "dark",
+ "gtk": "Colloid-TempusSpring-Dark",
+ "icones": "Colloid-TempusSpring-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#283A37",
+  "bg2": "#2A453D",
+  "fg": "#B5B8B7",
+  "accent": "#36C08E",
+  "accent2": "#5EC04D",
+  "urgent": "#FF8B5F"
+ },
+ "ansi": [
+  "#283A37",
+  "#FF8B5F",
+  "#5EC04D",
+  "#B0B01A",
+  "#39BACE",
+  "#E99399",
+  "#36C08E",
+  "#99AFAE",
+  "#2A453D",
+  "#E19E00",
+  "#73BE0D",
+  "#C6A843",
+  "#70AFEF",
+  "#D095E2",
+  "#3CBFAF",
+  "#B5B8B7"
+ ],
+ "gtk_zip": "gtk/Colloid-TempusSpring-Dark.zip",
+ "icones_zip": "icons/Colloid-TempusSpring-Dark.zip"
+}

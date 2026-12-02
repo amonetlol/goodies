@@ -1,0 +1,53 @@
+{
+ "nome": "Everforest V1",
+ "slug": "everforest",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Everforest-Dark",
+ "icones": "Colloid-Everforest-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D525C",
+  "bg2": "#32434B",
+  "bg3": "#28363D",
+  "fg": "#E9EFF2",
+  "accent": "#94D742",
+  "accent2": "#7AAF4A",
+  "muted": "#C3CCD1",
+  "urgent": "#E8A7A1",
+  "borda": "#5F717A"
+ },
+ "ansi": [
+  "#5F717A",
+  "#E8A7A1",
+  "#5ED147",
+  "#D3B250",
+  "#99B9E5",
+  "#E2A1E8",
+  "#47C6D1",
+  "#C3CCD1",
+  "#A1ADB3",
+  "#EAB0AA",
+  "#6ED659",
+  "#D7BA62",
+  "#A3C0E8",
+  "#E5AAEA",
+  "#59CCD6",
+  "#E9EFF2"
+ ],
+ "terminal": {
+  "bg": "#3D525C",
+  "fg": "#E9EFF2",
+  "cursor": "#94D742",
+  "cursor_fg": "#1B270C",
+  "selecao_bg": "#63757D",
+  "selecao_fg": "#E9EFF2"
+ },
+ "icones_base": "Colloid-Green-Dark",
+ "gtk_zip": "gtk/Adwaita-Everforest-Dark.zip",
+ "icones_zip": "icons/Colloid-Everforest-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

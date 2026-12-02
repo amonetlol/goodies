@@ -1,0 +1,17 @@
+{
+  "name": "hackerman",
+  "plugin": "hteariH/Gnomarchy themes/hackerman",
+  "mode": "dark",
+  "bg": "#070b07",
+  "panel": "#1a1e1a",
+  "fg": "#33ff66",
+  "dim": "#1a331a",
+  "accent": "#00ff66",
+  "accent2": "#00d153",
+  "border": "#1a331a",
+  "selected": "#1a331a",
+  "red": "#ff3344",
+  "green": "#00ff66",
+  "yellow": "#ffff33",
+  "on_accent": "#070b07"
+}

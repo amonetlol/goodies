@@ -1,0 +1,38 @@
+{
+ "nome": "Dracula Blue",
+ "slug": "dracula-blue",
+ "rice": "niri",
+ "origem": "Gogh: Dracula Blue",
+ "esquema": "dark",
+ "gtk": "Colloid-DraculaBlue-Dark",
+ "icones": "Colloid-DraculaBlue-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#282A36",
+  "bg2": "#44475A",
+  "fg": "#F8F8F2",
+  "accent": "#6272A4",
+  "accent2": "#BD93F9",
+  "urgent": "#FF5555"
+ },
+ "ansi": [
+  "#21222C",
+  "#FF5555",
+  "#50FA7B",
+  "#F1FA8C",
+  "#BD93F9",
+  "#FF79C6",
+  "#8BE9FD",
+  "#F8F8F2",
+  "#6272A4",
+  "#FF6E6E",
+  "#69FF94",
+  "#FFFFA5",
+  "#D6ACFF",
+  "#FF92DF",
+  "#A4FFFF",
+  "#FFFFFF"
+ ],
+ "gtk_zip": "gtk/Colloid-DraculaBlue-Dark.zip",
+ "icones_zip": "icons/Colloid-DraculaBlue-Dark.zip"
+}

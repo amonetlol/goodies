@@ -1,0 +1,76 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "margin-top": 8,
+  "margin-left": 6,
+  "margin-right": 6,
+  "spacing": 4,
+  "modules-left": [
+    "hyprland/workspaces",
+    "cpu",
+    "memory"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "custom/clima",
+    "tray",
+    "network",
+    "wireplumber",
+    "custom/power"
+  ],
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "disable-scroll": true,
+    "all-outputs": true
+  },
+  "cpu": {
+    "format": "{usage}% 󰍛",
+    "interval": 3
+  },
+  "memory": {
+    "format": " {percentage}%",
+    "interval": 5
+  },
+  "custom/clima": {
+    "exec": "~/.config/hypr/bin/hypr-clima",
+    "return-type": "json",
+    "interval": 1800
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%d/%m/%Y %H:%M}"
+  },
+  "network": {
+    "format-wifi": "󰤨 {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "on-click": "~/.config/hypr/bin/hypr-network"
+  },
+  "wireplumber": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 mudo",
+    "format-icons": [
+      "󰕿",
+      "󰖀",
+      "󰕾"
+    ],
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "sh -c 'command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol'",
+    "on-scroll-up": "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+  },
+  "tray": {
+    "spacing": 9,
+    "icons": {
+      "nm-applet": "/home/pio/.config/hypr/assets/network-tray-light.svg"
+    }
+  },
+  "custom/power": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "~/.config/hypr/bin/hypr-powermenu"
+  }
+}

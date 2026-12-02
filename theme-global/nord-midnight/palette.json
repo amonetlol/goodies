@@ -1,0 +1,17 @@
+{
+  "name": "nord-midnight",
+  "plugin": "marco-calderon.nord-midnight-theme",
+  "mode": "dark",
+  "bg": "#1c1e21",
+  "panel": "#292b2e",
+  "fg": "#eceff4",
+  "dim": "#d8dee9",
+  "accent": "#88c0d0",
+  "accent2": "#6f9daa",
+  "border": "#4c566a",
+  "selected": "#4c566a",
+  "red": "#ff5555",
+  "green": "#50fa7b",
+  "yellow": "#f1fa8c",
+  "on_accent": "#1c1e21"
+}

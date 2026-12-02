@@ -1,0 +1,6 @@
+/* menu de Bluetooth (Super+B): segue o menu.rasi deste tipo de rofi; aqui só o que muda na lista de aparelhos */
+@import "menu.rasi"
+configuration { show-icons: false; }
+element { children: [ element-text ]; }
+element-icon { enabled: false; }
+listview { lines: 14; }

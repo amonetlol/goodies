@@ -1,0 +1,17 @@
+{
+  "name": "dracula-night",
+  "plugin": "thailoc-dev.dracula-night",
+  "mode": "dark",
+  "bg": "#1a1b2c",
+  "panel": "#222438",
+  "fg": "#f8f8f2",
+  "dim": "#9aa2c9",
+  "accent": "#ff79c6",
+  "accent2": "#d163a2",
+  "border": "#2c2f48",
+  "selected": "#3a3d5c",
+  "red": "#ff5555",
+  "green": "#50fa7b",
+  "yellow": "#f1fa8c",
+  "on_accent": "#1a1b2c"
+}

@@ -1,0 +1,50 @@
+{
+ "nome": "One Dark Pro",
+ "slug": "one-dark-pro",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-OneDarkPro-Dark",
+ "icones": "Tela-circle-OneDarkPro-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D475C",
+  "bg2": "#323A4B",
+  "bg3": "#282F3D",
+  "fg": "#E9ECF2",
+  "accent": "#7DB5E3",
+  "accent2": "#6A94BA",
+  "muted": "#C3C8D1",
+  "urgent": "#E39891",
+  "borda": "#5F687A"
+ },
+ "ansi": [
+  "#5F687A",
+  "#E39891",
+  "#5ED147",
+  "#D1AF47",
+  "#89AEE1",
+  "#DD91E3",
+  "#47C6D1",
+  "#C3C8D1",
+  "#A1A7B3",
+  "#E6A29C",
+  "#6ED659",
+  "#D6B759",
+  "#95B6E4",
+  "#E09CE6",
+  "#59CCD6",
+  "#E9ECF2"
+ ],
+ "terminal": {
+  "bg": "#3D475C",
+  "fg": "#E9ECF2",
+  "cursor": "#7DB5E3",
+  "cursor_fg": "#162129",
+  "selecao_bg": "#636B7D",
+  "selecao_fg": "#E9ECF2"
+ },
+ "icones_base": "Tela-circle-blue-dark",
+ "gtk_zip": "gtk/Adwaita-OneDarkPro-Dark.zip",
+ "icones_zip": "icons/Tela-circle-OneDarkPro-Dark.zip"
+}

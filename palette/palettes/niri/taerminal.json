@@ -1,0 +1,38 @@
+{
+ "nome": "Taerminal",
+ "slug": "taerminal",
+ "rice": "niri",
+ "origem": "Gogh: Taerminal",
+ "esquema": "dark",
+ "gtk": "Colloid-Taerminal-Dark",
+ "icones": "Colloid-Taerminal-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#26282A",
+  "bg2": "#36383B",
+  "fg": "#F0F0F0",
+  "accent": "#FFFCB7",
+  "accent2": "#8BBCE5",
+  "urgent": "#FF8878"
+ },
+ "ansi": [
+  "#26282A",
+  "#FF8878",
+  "#B4FB73",
+  "#FFFCB7",
+  "#8BBCE5",
+  "#FFB2FE",
+  "#A2E1F8",
+  "#F1F1F1",
+  "#6F6F6F",
+  "#FE978B",
+  "#D6FCBA",
+  "#FFFED5",
+  "#C2E3FF",
+  "#FFC6FF",
+  "#C0E9F8",
+  "#FFFFFF"
+ ],
+ "gtk_zip": "gtk/Colloid-Taerminal-Dark.zip",
+ "icones_zip": "icons/Colloid-Taerminal-Dark.zip"
+}

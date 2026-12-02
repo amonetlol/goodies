@@ -1,0 +1,56 @@
+/* waybar-05 — réplica do rice "oryx@blockz" (tons sépia) */
+@define-color bg     #101010;
+@define-color accent #9c6f44;
+@define-color tagfg  #2c303c;
+@define-color urgent #c45c5c;
+
+* {
+  font-family: "FiraCode Nerd Font", monospace;
+  font-size: 14px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: @bg;
+  color: @accent;
+}
+
+/* tags: ocupadas/ativas em bloco sépia, vazias em cinza-azulado escuro */
+#tags button {
+  background: transparent;
+  color: @tagfg;
+  padding: 0 18px;
+}
+#tags button.occupied,
+#tags button.focused  { background: @accent; color: @tagfg; }
+#tags button.urgent   { background: @urgent; color: @bg; }
+#tags button:hover    { background: alpha(@accent, 0.6); }
+
+#window { color: @accent; }
+
+/* bloco da direita: fundo sépia com canto esquerdo arredondado */
+.modules-right {
+  background: @accent;
+  border-radius: 10px 0 0 10px;
+  padding: 0 4px 0 14px;
+}
+.modules-right label { color: @bg; }
+
+#network        { padding-right: 26px; }
+#pulseaudio     { padding-right: 40px; }
+#pulseaudio.mic { padding-right: 14px; }
+#bluetooth      { padding-right: 14px; }
+#battery        { padding-right: 36px; }
+#custom-weather { padding-right: 44px; }
+#clock          { padding-right: 12px; }
+
+#battery.critical:not(.charging) label { color: @urgent; }
+
+tooltip {
+  background: @bg;
+  border: 1px solid @accent;
+}
+tooltip label { color: @accent; }

@@ -1,0 +1,7 @@
+* {
+    accent: #6272A4;
+    background: #282A36;
+    panel-bg: #282A36d9;
+    panel-fg: #F8F8F2;
+    panel-line: #F8F8F24d;
+}

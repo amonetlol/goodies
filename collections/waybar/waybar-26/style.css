@@ -1,0 +1,8 @@
+@import url("/home/pio/.config/hypr/waybar/colors.css");
+* { font-family: "JetBrainsMono Nerd Font"; font-size: 13px; border: none; min-height: 0; }
+window#waybar { background: transparent; color: @fg; }
+.modules-left, .modules-center, .modules-right { background: alpha(@bg, 0.88); border: 1px solid alpha(@accent,0.35); border-radius: 18px; padding: 0 8px; }
+#workspaces button { padding: 0 8px; color: @fg; border-radius: 18px; }
+#workspaces button.active { color: @bg; background: @accent; }
+#cpu, #memory, #clock, #network, #pulseaudio, #battery, #custom-power, #custom-launcher { padding: 0 6px; }
+

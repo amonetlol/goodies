@@ -1,0 +1,130 @@
+/* island — v2 do niri */
+@import url("@HOME@/.config/sway/waybar/colors.css");
+* {
+    font-family: "Maple Mono NF";
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent; 
+    color: @fg;     
+    border-radius: 0;
+    border-bottom: none;
+    min-height: 24px;
+    padding: 0 5px;
+    margin: 0;
+}
+
+#workspaces {
+    background: @bg2;
+    margin: 7px 0;
+    padding: 0 8px;
+    min-height: 28px;
+    border-radius: 6px;
+    margin-left: 7px;
+}
+
+#workspaces button { padding: 0 6px; margin: 9px 2px; min-width: 8px; color: alpha(@fg, 0.35); background: transparent; border: none; border-radius: 8px; box-shadow: none; }
+#workspaces button.active, #workspaces button.focused { color: @accent; background: alpha(@accent, 0.18); min-width: 26px; }
+#workspaces button.urgent { color: @urgent; }
+#workspaces button:hover { color: @fg; background: @bg2; }
+
+#custom-round-left,
+#custom-round-right {
+    font-size: 20px;
+    color: @bg;   
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    margin-right: -1px;
+    margin-left: -1px;
+}
+
+#custom-filesystem,
+#custom-clima,
+#wireplumber,
+#custom-relogio,
+#memory,
+#cpu,
+#battery,
+#backlight,
+#network,
+#custom-powermenu,
+#tray {
+    padding: 0 10px;
+    margin: 0;
+    border-radius: 0;
+    color: @accent;  
+}
+
+#tray {
+    background: @bg2;
+    margin: 7px 0;
+    padding: 0 8px;
+    min-height: 28px;
+    border-radius: 6px 0 0 6px;
+    margin-right: 0;
+}
+
+#tray button {
+    padding: 0;
+    margin: 0;
+    border: none;
+    min-height: 0;
+    min-width: 0;
+}
+#tray image {
+    padding: 0;
+    margin: 0;
+}
+
+#battery,
+#memory,
+#cpu,
+#custom-clima,
+#backlight,
+#wireplumber,
+#custom-relogio {
+    color: @accent2;      
+}
+
+#custom-powermenu,
+#network {
+    color: @accent2;
+}
+
+#custom-xkeyboard {
+    color: @fg; 
+}
+
+#custom-filesystem:hover,
+#custom-powermenu:hover {
+    background: alpha(@accent, 0.25);
+}
+
+/* ---- ilhas: cada grupo (esquerda, centro, direita) vira uma cápsula separada ---- */
+.modules-left, .modules-center, .modules-right {
+    background: @bg;
+    border-radius: 12px;
+    padding: 0 6px;
+    border: 1px solid alpha(@accent, 0.25);
+}
+#workspaces, #tray { margin-left: 0; }
+#custom-launcher { background: @bg2; color: @fg; margin: 7px 0 7px 7px; padding: 0 10px; min-height: 28px; border-radius: 6px; font-family: "Symbols Nerd Font"; }
+
+/* revisão: launcher e workspaces sem fundo próprio (só o da ilha) */
+#custom-launcher, #workspaces { background: transparent; }
+
+/* revisão: launcher e workspaces sem fundo próprio (só o da ilha) */
+#custom-launcher, #workspaces { background: transparent; }
+
+/* 35 px: itens com menos margem vertical */
+#workspaces, #tray { margin-top: 3px; margin-bottom: 3px; min-height: 0; }
+#custom-launcher { margin-top: 3px; margin-bottom: 3px; min-height: 0; }
+#workspaces button { margin-top: 4px; margin-bottom: 4px; }
+#clock, #custom-clima, #memory, #cpu, #network, #custom-power, #pulseaudio { min-height: 0; margin-top: 0; margin-bottom: 0; }

@@ -1,0 +1,17 @@
+{
+  "name": "flexoki-light",
+  "plugin": "hteariH/Gnomarchy themes/flexoki-light",
+  "mode": "light",
+  "bg": "#fffcf0",
+  "panel": "#f4f1e6",
+  "fg": "#100f0f",
+  "dim": "#636363",
+  "accent": "#ad8301",
+  "accent2": "#8d6b00",
+  "border": "#6f6e69",
+  "selected": "#e5e2d8",
+  "red": "#af3029",
+  "green": "#66800b",
+  "yellow": "#ad8301",
+  "on_accent": "#fffcf0"
+}

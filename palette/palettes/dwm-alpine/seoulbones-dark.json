@@ -1,0 +1,37 @@
+{
+ "nome": "Seoulbones Dark",
+ "slug": "seoulbones-dark",
+ "rice": "dwm-alpine",
+ "origem": "Gogh: Seoulbones Dark",
+ "esquema": "dark",
+ "gtk": "Colloid-Seoulbones-Dark",
+ "icones": "Colloid-Seoulbones-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#4B4B4B",
+  "fg": "#DDDDDD",
+  "accent": "#97BDDE",
+  "bg2": "#616161",
+  "urgent": "#E388A3"
+ },
+ "ansi": [
+  "#4B4B4B",
+  "#E388A3",
+  "#98BD99",
+  "#FFDF9B",
+  "#97BDDE",
+  "#A5A6C5",
+  "#6FBDBE",
+  "#DDDDDD",
+  "#6C6465",
+  "#EB99B1",
+  "#8FCD92",
+  "#FFE5B3",
+  "#A2C8E9",
+  "#B2B3DA",
+  "#6BCACB",
+  "#A8A8A8"
+ ],
+ "gtk_zip": "gtk/Colloid-Seoulbones-Dark.zip",
+ "icones_zip": "icons/Colloid-Seoulbones-Dark.zip"
+}

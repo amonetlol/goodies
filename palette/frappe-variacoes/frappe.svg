@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1520" font-family="JetBrainsMono Nerd Font" font-size="15">
+<rect width="100%" height="100%" fill="#16181d"/>
+<rect x="10" y="10" width="1380" height="290" rx="10" fill="#41455a" />
+<text x="26" y="36" fill="#ffffff" font-weight="bold" font-size="17">Catppuccin Frappé (atual)</text>
+<text x="560" y="36" fill="#cccedb" font-weight="normal" font-size="13">fundo #636988  ·  contraste texto/fundo 4.5:1  ·  destaque/fundo 3.7:1</text>
+<rect x="26" y="50" width="300" height="30" rx="15" fill="#636988" />
+<rect x="32" y="54" width="26" height="22" rx="11" fill="#c8d5f3" />
+<text x="40" y="70" fill="#24262c" font-weight="bold" font-size="15">1</text>
+<text x="72" y="70" fill="#c8d5f3" font-weight="bold" font-size="15">2</text>
+<text x="96" y="70" fill="#c8d5f3" font-weight="bold" font-size="15">3</text>
+<text x="120" y="70" fill="#c8d5f3" font-weight="bold" font-size="15">4</text>
+<text x="150" y="70" fill="#c8d5f3" font-weight="bold" font-size="15">kitty</text>
+<rect x="560" y="50" width="280" height="30" rx="15" fill="#636988" />
+<text x="590" y="70" fill="#c8d5f3" font-weight="bold" font-size="15">qua 02 dez  10:42</text>
+<rect x="1090" y="50" width="284" height="30" rx="15" fill="#636988" />
+<text x="1110" y="70" fill="#c8d5f3" font-weight="bold" font-size="15">CPU 4%  RAM 31%  VOL 60%</text>
+<rect x="26" y="94" width="640" height="196" rx="8" fill="#636988" stroke="#c8d5f3" stroke-width="2"/>
+<text x="40" y="120" fill="#bbecb1" font-weight="normal" font-size="15">pio</text>
+<text x="67.15" y="120" fill="#e9eaf2" font-weight="normal" font-size="15">@</text>
+<text x="76.2" y="120" fill="#d2e0f4" font-weight="normal" font-size="15">void</text>
+<text x="112.4" y="120" fill="#e9eaf2" font-weight="normal" font-size="15"> ~/ORCA $ </text>
+<text x="202.9" y="120" fill="#e9eaf2" font-weight="normal" font-size="15">ls</text>
+<text x="40" y="142" fill="#d2e0f4" font-weight="normal" font-size="15">Cachy/  </text>
+<text x="112.4" y="142" fill="#d2e0f4" font-weight="normal" font-size="15">Mult_PC/  </text>
+<text x="202.9" y="142" fill="#bbecb1" font-weight="normal" font-size="15">build.sh  </text>
+<text x="293.4" y="142" fill="#e9eaf2" font-weight="normal" font-size="15">notas.md  </text>
+<text x="383.9" y="142" fill="#f5d9d6" font-weight="normal" font-size="15">erro.log</text>
+<text x="40" y="164" fill="#b1b4c5" font-weight="normal" font-size="15"># comentário em cor apagada</text>
+<text x="40" y="186" fill="#eddfb6" font-weight="normal" font-size="15">aviso: </text>
+<text x="103.35000000000001" y="186" fill="#e9eaf2" font-weight="normal" font-size="15">texto normal de terminal, lido o dia todo</text>
+<rect x="40" y="202" width="612" height="22" rx="3" fill="#80859f" />
+<text x="46" y="218" fill="#e9eaf2" font-weight="normal" font-size="15">linha selecionada</text>
+<rect x="40" y="240" width="34" height="34" rx="4" fill="#7e839d" />
+<rect x="78" y="240" width="34" height="34" rx="4" fill="#f5d9d6" />
+<rect x="116" y="240" width="34" height="34" rx="4" fill="#bbecb1" />
+<rect x="154" y="240" width="34" height="34" rx="4" fill="#eddfb6" />
+<rect x="192" y="240" width="34" height="34" rx="4" fill="#d2e0f4" />
+<rect x="230" y="240" width="34" height="34" rx="4" fill="#f2d6f5" />
+<rect x="268" y="240" width="34" height="34" rx="4" fill="#b6e8ed" />
+<rect x="306" y="240" width="34" height="34" rx="4" fill="#cccedb" />
+<rect x="344" y="240" width="34" height="34" rx="4" fill="#b1b4c5" />
+<rect x="382" y="240" width="34" height="34" rx="4" fill="#f6ddda" />
+<rect x="420" y="240" width="34" height="34" rx="4" fill="#c2eeb9" />
+<rect x="458" y="240" width="34" height="34" rx="4" fill="#efe2bd" />
+<rect x="496" y="240" width="34" height="34" rx="4" fill="#d6e3f5" />
+<rect x="534" y="240" width="34" height="34" rx="4" fill="#f3daf6" />
+<rect x="572" y="240" width="34" height="34" rx="4" fill="#bdeaef" />
+<rect x="610" y="240" width="34" height="34" rx="4" fill="#e9eaf2" />
+<rect x="690" y="94" width="684" height="196" rx="8" fill="#636988" />
+<rect x="690" y="94" width="684" height="36" rx="8" fill="#515670" />
+<rect x="690" y="122" width="684" height="8" rx="0" fill="#515670" />
+<text x="982.0" y="118" fill="#e9eaf2" font-weight="bold" font-size="15">Arquivos</text>
+<rect x="690" y="130" width="170" height="160" rx="0" fill="#515670" />
+<rect x="698" y="138" width="154" height="26" rx="6" fill="#c8d5f3" />
+<text x="708" y="156" fill="#24262c" font-weight="normal" font-size="15">Pasta pessoal</text>
+<text x="708" y="186" fill="#e9eaf2" font-weight="normal" font-size="15">Documentos</text>
+<text x="708" y="216" fill="#e9eaf2" font-weight="normal" font-size="15">Downloads</text>
+<text x="708" y="246" fill="#e9eaf2" font-weight="normal" font-size="15">Imagens</text>
+<rect x="880" y="142" width="24" height="24" rx="4" fill="#7e839d" />
+<text x="914" y="160" fill="#e9eaf2" font-weight="normal" font-size="15">Cachy</text>
+<rect x="880" y="176" width="24" height="24" rx="4" fill="#7e839d" />
+<text x="914" y="194" fill="#e9eaf2" font-weight="normal" font-size="15">ORCA</text>
+<rect x="880" y="210" width="24" height="24" rx="4" fill="#7e839d" />
+<text x="914" y="228" fill="#e9eaf2" font-weight="normal" font-size="15">rice-final.txt</text>
+<rect x="880" y="244" width="24" height="24" rx="4" fill="#707693" />
+<text x="914" y="262" fill="#b1b4c5" font-weight="normal" font-size="15">oculto</text>
+<rect x="1204" y="244" width="150" height="32" rx="6" fill="#707693" />
+<text x="1234" y="265" fill="#e9eaf2" font-weight="normal" font-size="15">Botão</text>
+<rect x="1044" y="244" width="150" height="32" rx="6" fill="#c8d5f3" />
+<text x="1068" y="265" fill="#24262c" font-weight="bold" font-size="15">Destacado</text>
+<rect x="10" y="310" width="1380" height="290" rx="10" fill="#363a4b" />
+<text x="26" y="336" fill="#ffffff" font-weight="bold" font-size="17">Frappé −1 (um pouco mais escuro)</text>
+<text x="560" y="336" fill="#cccedb" font-weight="normal" font-size="13">fundo #585e79  ·  contraste texto/fundo 5.3:1  ·  destaque/fundo 4.3:1</text>
+<rect x="26" y="350" width="300" height="30" rx="15" fill="#585e79" />
+<rect x="32" y="354" width="26" height="22" rx="11" fill="#c8d5f3" />
+<text x="40" y="370" fill="#24262c" font-weight="bold" font-size="15">1</text>
+<text x="72" y="370" fill="#c8d5f3" font-weight="bold" font-size="15">2</text>
+<text x="96" y="370" fill="#c8d5f3" font-weight="bold" font-size="15">3</text>
+<text x="120" y="370" fill="#c8d5f3" font-weight="bold" font-size="15">4</text>
+<text x="150" y="370" fill="#c8d5f3" font-weight="bold" font-size="15">kitty</text>
+<rect x="560" y="350" width="280" height="30" rx="15" fill="#585e79" />
+<text x="590" y="370" fill="#c8d5f3" font-weight="bold" font-size="15">qua 02 dez  10:42</text>
+<rect x="1090" y="350" width="284" height="30" rx="15" fill="#585e79" />
+<text x="1110" y="370" fill="#c8d5f3" font-weight="bold" font-size="15">CPU 4%  RAM 31%  VOL 60%</text>
+<rect x="26" y="394" width="640" height="196" rx="8" fill="#585e79" stroke="#c8d5f3" stroke-width="2"/>
+<text x="40" y="420" fill="#bbecb1" font-weight="normal" font-size="15">pio</text>
+<text x="67.15" y="420" fill="#e9eaf2" font-weight="normal" font-size="15">@</text>
+<text x="76.2" y="420" fill="#d2e0f4" font-weight="normal" font-size="15">void</text>
+<text x="112.4" y="420" fill="#e9eaf2" font-weight="normal" font-size="15"> ~/ORCA $ </text>
+<text x="202.9" y="420" fill="#e9eaf2" font-weight="normal" font-size="15">ls</text>
+<text x="40" y="442" fill="#d2e0f4" font-weight="normal" font-size="15">Cachy/  </text>
+<text x="112.4" y="442" fill="#d2e0f4" font-weight="normal" font-size="15">Mult_PC/  </text>
+<text x="202.9" y="442" fill="#bbecb1" font-weight="normal" font-size="15">build.sh  </text>
+<text x="293.4" y="442" fill="#e9eaf2" font-weight="normal" font-size="15">notas.md  </text>
+<text x="383.9" y="442" fill="#f5d9d6" font-weight="normal" font-size="15">erro.log</text>
+<text x="40" y="464" fill="#b1b4c5" font-weight="normal" font-size="15"># comentário em cor apagada</text>
+<text x="40" y="486" fill="#eddfb6" font-weight="normal" font-size="15">aviso: </text>
+<text x="103.35000000000001" y="486" fill="#e9eaf2" font-weight="normal" font-size="15">texto normal de terminal, lido o dia todo</text>
+<rect x="40" y="502" width="612" height="22" rx="3" fill="#717794" />
+<text x="46" y="518" fill="#e9eaf2" font-weight="normal" font-size="15">linha selecionada</text>
+<rect x="40" y="540" width="34" height="34" rx="4" fill="#707592" />
+<rect x="78" y="540" width="34" height="34" rx="4" fill="#f5d9d6" />
+<rect x="116" y="540" width="34" height="34" rx="4" fill="#bbecb1" />
+<rect x="154" y="540" width="34" height="34" rx="4" fill="#eddfb6" />
+<rect x="192" y="540" width="34" height="34" rx="4" fill="#d2e0f4" />
+<rect x="230" y="540" width="34" height="34" rx="4" fill="#f2d6f5" />
+<rect x="268" y="540" width="34" height="34" rx="4" fill="#b6e8ed" />
+<rect x="306" y="540" width="34" height="34" rx="4" fill="#cccedb" />
+<rect x="344" y="540" width="34" height="34" rx="4" fill="#b1b4c5" />
+<rect x="382" y="540" width="34" height="34" rx="4" fill="#f6ddda" />
+<rect x="420" y="540" width="34" height="34" rx="4" fill="#c2eeb9" />
+<rect x="458" y="540" width="34" height="34" rx="4" fill="#efe2bd" />
+<rect x="496" y="540" width="34" height="34" rx="4" fill="#d6e3f5" />
+<rect x="534" y="540" width="34" height="34" rx="4" fill="#f3daf6" />
+<rect x="572" y="540" width="34" height="34" rx="4" fill="#bdeaef" />
+<rect x="610" y="540" width="34" height="34" rx="4" fill="#e9eaf2" />
+<rect x="690" y="394" width="684" height="196" rx="8" fill="#585e79" />
+<rect x="690" y="394" width="684" height="36" rx="8" fill="#464b61" />
+<rect x="690" y="422" width="684" height="8" rx="0" fill="#464b61" />
+<text x="982.0" y="418" fill="#e9eaf2" font-weight="bold" font-size="15">Arquivos</text>
+<rect x="690" y="430" width="170" height="160" rx="0" fill="#464b61" />
+<rect x="698" y="438" width="154" height="26" rx="6" fill="#c8d5f3" />
+<text x="708" y="456" fill="#24262c" font-weight="normal" font-size="15">Pasta pessoal</text>
+<text x="708" y="486" fill="#e9eaf2" font-weight="normal" font-size="15">Documentos</text>
+<text x="708" y="516" fill="#e9eaf2" font-weight="normal" font-size="15">Downloads</text>
+<text x="708" y="546" fill="#e9eaf2" font-weight="normal" font-size="15">Imagens</text>
+<rect x="880" y="442" width="24" height="24" rx="4" fill="#707592" />
+<text x="914" y="460" fill="#e9eaf2" font-weight="normal" font-size="15">Cachy</text>
+<rect x="880" y="476" width="24" height="24" rx="4" fill="#707592" />
+<text x="914" y="494" fill="#e9eaf2" font-weight="normal" font-size="15">ORCA</text>
+<rect x="880" y="510" width="24" height="24" rx="4" fill="#707592" />
+<text x="914" y="528" fill="#e9eaf2" font-weight="normal" font-size="15">rice-final.txt</text>
+<rect x="880" y="544" width="24" height="24" rx="4" fill="#646a85" />
+<text x="914" y="562" fill="#b1b4c5" font-weight="normal" font-size="15">oculto</text>
+<rect x="1204" y="544" width="150" height="32" rx="6" fill="#646a85" />
+<text x="1234" y="565" fill="#e9eaf2" font-weight="normal" font-size="15">Botão</text>
+<rect x="1044" y="544" width="150" height="32" rx="6" fill="#c8d5f3" />
+<text x="1068" y="565" fill="#24262c" font-weight="bold" font-size="15">Destacado</text>
+<rect x="10" y="610" width="1380" height="290" rx="10" fill="#2c2e3c" />
+<text x="26" y="636" fill="#ffffff" font-weight="bold" font-size="17">Frappé −2</text>
+<text x="560" y="636" fill="#cccedb" font-weight="normal" font-size="13">fundo #4e526a  ·  contraste texto/fundo 6.4:1  ·  destaque/fundo 5.2:1</text>
+<rect x="26" y="650" width="300" height="30" rx="15" fill="#4e526a" />
+<rect x="32" y="654" width="26" height="22" rx="11" fill="#c8d5f3" />
+<text x="40" y="670" fill="#24262c" font-weight="bold" font-size="15">1</text>
+<text x="72" y="670" fill="#c8d5f3" font-weight="bold" font-size="15">2</text>
+<text x="96" y="670" fill="#c8d5f3" font-weight="bold" font-size="15">3</text>
+<text x="120" y="670" fill="#c8d5f3" font-weight="bold" font-size="15">4</text>
+<text x="150" y="670" fill="#c8d5f3" font-weight="bold" font-size="15">kitty</text>
+<rect x="560" y="650" width="280" height="30" rx="15" fill="#4e526a" />
+<text x="590" y="670" fill="#c8d5f3" font-weight="bold" font-size="15">qua 02 dez  10:42</text>
+<rect x="1090" y="650" width="284" height="30" rx="15" fill="#4e526a" />
+<text x="1110" y="670" fill="#c8d5f3" font-weight="bold" font-size="15">CPU 4%  RAM 31%  VOL 60%</text>
+<rect x="26" y="694" width="640" height="196" rx="8" fill="#4e526a" stroke="#c8d5f3" stroke-width="2"/>
+<text x="40" y="720" fill="#bbecb1" font-weight="normal" font-size="15">pio</text>
+<text x="67.15" y="720" fill="#e9eaf2" font-weight="normal" font-size="15">@</text>
+<text x="76.2" y="720" fill="#d2e0f4" font-weight="normal" font-size="15">void</text>
+<text x="112.4" y="720" fill="#e9eaf2" font-weight="normal" font-size="15"> ~/ORCA $ </text>
+<text x="202.9" y="720" fill="#e9eaf2" font-weight="normal" font-size="15">ls</text>
+<text x="40" y="742" fill="#d2e0f4" font-weight="normal" font-size="15">Cachy/  </text>
+<text x="112.4" y="742" fill="#d2e0f4" font-weight="normal" font-size="15">Mult_PC/  </text>
+<text x="202.9" y="742" fill="#bbecb1" font-weight="normal" font-size="15">build.sh  </text>
+<text x="293.4" y="742" fill="#e9eaf2" font-weight="normal" font-size="15">notas.md  </text>
+<text x="383.9" y="742" fill="#f5d9d6" font-weight="normal" font-size="15">erro.log</text>
+<text x="40" y="764" fill="#b1b4c5" font-weight="normal" font-size="15"># comentário em cor apagada</text>
+<text x="40" y="786" fill="#eddfb6" font-weight="normal" font-size="15">aviso: </text>
+<text x="103.35000000000001" y="786" fill="#e9eaf2" font-weight="normal" font-size="15">texto normal de terminal, lido o dia todo</text>
+<rect x="40" y="802" width="612" height="22" rx="3" fill="#666b86" />
+<text x="46" y="818" fill="#e9eaf2" font-weight="normal" font-size="15">linha selecionada</text>
+<rect x="40" y="840" width="34" height="34" rx="4" fill="#646984" />
+<rect x="78" y="840" width="34" height="34" rx="4" fill="#f5d9d6" />
+<rect x="116" y="840" width="34" height="34" rx="4" fill="#bbecb1" />
+<rect x="154" y="840" width="34" height="34" rx="4" fill="#eddfb6" />
+<rect x="192" y="840" width="34" height="34" rx="4" fill="#d2e0f4" />
+<rect x="230" y="840" width="34" height="34" rx="4" fill="#f2d6f5" />
+<rect x="268" y="840" width="34" height="34" rx="4" fill="#b6e8ed" />
+<rect x="306" y="840" width="34" height="34" rx="4" fill="#cccedb" />
+<rect x="344" y="840" width="34" height="34" rx="4" fill="#b1b4c5" />
+<rect x="382" y="840" width="34" height="34" rx="4" fill="#f6ddda" />
+<rect x="420" y="840" width="34" height="34" rx="4" fill="#c2eeb9" />
+<rect x="458" y="840" width="34" height="34" rx="4" fill="#efe2bd" />
+<rect x="496" y="840" width="34" height="34" rx="4" fill="#d6e3f5" />
+<rect x="534" y="840" width="34" height="34" rx="4" fill="#f3daf6" />
+<rect x="572" y="840" width="34" height="34" rx="4" fill="#bdeaef" />
+<rect x="610" y="840" width="34" height="34" rx="4" fill="#e9eaf2" />
+<rect x="690" y="694" width="684" height="196" rx="8" fill="#4e526a" />
+<rect x="690" y="694" width="684" height="36" rx="8" fill="#3c3f52" />
+<rect x="690" y="722" width="684" height="8" rx="0" fill="#3c3f52" />
+<text x="982.0" y="718" fill="#e9eaf2" font-weight="bold" font-size="15">Arquivos</text>
+<rect x="690" y="730" width="170" height="160" rx="0" fill="#3c3f52" />
+<rect x="698" y="738" width="154" height="26" rx="6" fill="#c8d5f3" />
+<text x="708" y="756" fill="#24262c" font-weight="normal" font-size="15">Pasta pessoal</text>
+<text x="708" y="786" fill="#e9eaf2" font-weight="normal" font-size="15">Documentos</text>
+<text x="708" y="816" fill="#e9eaf2" font-weight="normal" font-size="15">Downloads</text>
+<text x="708" y="846" fill="#e9eaf2" font-weight="normal" font-size="15">Imagens</text>
+<rect x="880" y="742" width="24" height="24" rx="4" fill="#646984" />
+<text x="914" y="760" fill="#e9eaf2" font-weight="normal" font-size="15">Cachy</text>
+<rect x="880" y="776" width="24" height="24" rx="4" fill="#646984" />
+<text x="914" y="794" fill="#e9eaf2" font-weight="normal" font-size="15">ORCA</text>
+<rect x="880" y="810" width="24" height="24" rx="4" fill="#646984" />
+<text x="914" y="828" fill="#e9eaf2" font-weight="normal" font-size="15">rice-final.txt</text>
+<rect x="880" y="844" width="24" height="24" rx="4" fill="#595e77" />
+<text x="914" y="862" fill="#b1b4c5" font-weight="normal" font-size="15">oculto</text>
+<rect x="1204" y="844" width="150" height="32" rx="6" fill="#595e77" />
+<text x="1234" y="865" fill="#e9eaf2" font-weight="normal" font-size="15">Botão</text>
+<rect x="1044" y="844" width="150" height="32" rx="6" fill="#c8d5f3" />
+<text x="1068" y="865" fill="#24262c" font-weight="bold" font-size="15">Destacado</text>
+<rect x="10" y="910" width="1380" height="290" rx="10" fill="#21232e" />
+<text x="26" y="936" fill="#ffffff" font-weight="bold" font-size="17">Frappé −3</text>
+<text x="560" y="936" fill="#cccedb" font-weight="normal" font-size="13">fundo #43475c  ·  contraste texto/fundo 7.6:1  ·  destaque/fundo 6.2:1</text>
+<rect x="26" y="950" width="300" height="30" rx="15" fill="#43475c" />
+<rect x="32" y="954" width="26" height="22" rx="11" fill="#c8d5f3" />
+<text x="40" y="970" fill="#24262c" font-weight="bold" font-size="15">1</text>
+<text x="72" y="970" fill="#c8d5f3" font-weight="bold" font-size="15">2</text>
+<text x="96" y="970" fill="#c8d5f3" font-weight="bold" font-size="15">3</text>
+<text x="120" y="970" fill="#c8d5f3" font-weight="bold" font-size="15">4</text>
+<text x="150" y="970" fill="#c8d5f3" font-weight="bold" font-size="15">kitty</text>
+<rect x="560" y="950" width="280" height="30" rx="15" fill="#43475c" />
+<text x="590" y="970" fill="#c8d5f3" font-weight="bold" font-size="15">qua 02 dez  10:42</text>
+<rect x="1090" y="950" width="284" height="30" rx="15" fill="#43475c" />
+<text x="1110" y="970" fill="#c8d5f3" font-weight="bold" font-size="15">CPU 4%  RAM 31%  VOL 60%</text>
+<rect x="26" y="994" width="640" height="196" rx="8" fill="#43475c" stroke="#c8d5f3" stroke-width="2"/>
+<text x="40" y="1020" fill="#bbecb1" font-weight="normal" font-size="15">pio</text>
+<text x="67.15" y="1020" fill="#e9eaf2" font-weight="normal" font-size="15">@</text>
+<text x="76.2" y="1020" fill="#d2e0f4" font-weight="normal" font-size="15">void</text>
+<text x="112.4" y="1020" fill="#e9eaf2" font-weight="normal" font-size="15"> ~/ORCA $ </text>
+<text x="202.9" y="1020" fill="#e9eaf2" font-weight="normal" font-size="15">ls</text>
+<text x="40" y="1042" fill="#d2e0f4" font-weight="normal" font-size="15">Cachy/  </text>
+<text x="112.4" y="1042" fill="#d2e0f4" font-weight="normal" font-size="15">Mult_PC/  </text>
+<text x="202.9" y="1042" fill="#bbecb1" font-weight="normal" font-size="15">build.sh  </text>
+<text x="293.4" y="1042" fill="#e9eaf2" font-weight="normal" font-size="15">notas.md  </text>
+<text x="383.9" y="1042" fill="#f5d9d6" font-weight="normal" font-size="15">erro.log</text>
+<text x="40" y="1064" fill="#b1b4c5" font-weight="normal" font-size="15"># comentário em cor apagada</text>
+<text x="40" y="1086" fill="#eddfb6" font-weight="normal" font-size="15">aviso: </text>
+<text x="103.35000000000001" y="1086" fill="#e9eaf2" font-weight="normal" font-size="15">texto normal de terminal, lido o dia todo</text>
+<rect x="40" y="1102" width="612" height="22" rx="3" fill="#5b5f78" />
+<text x="46" y="1118" fill="#e9eaf2" font-weight="normal" font-size="15">linha selecionada</text>
+<rect x="40" y="1140" width="34" height="34" rx="4" fill="#595e75" />
+<rect x="78" y="1140" width="34" height="34" rx="4" fill="#f5d9d6" />
+<rect x="116" y="1140" width="34" height="34" rx="4" fill="#bbecb1" />
+<rect x="154" y="1140" width="34" height="34" rx="4" fill="#eddfb6" />
+<rect x="192" y="1140" width="34" height="34" rx="4" fill="#d2e0f4" />
+<rect x="230" y="1140" width="34" height="34" rx="4" fill="#f2d6f5" />
+<rect x="268" y="1140" width="34" height="34" rx="4" fill="#b6e8ed" />
+<rect x="306" y="1140" width="34" height="34" rx="4" fill="#cccedb" />
+<rect x="344" y="1140" width="34" height="34" rx="4" fill="#b1b4c5" />
+<rect x="382" y="1140" width="34" height="34" rx="4" fill="#f6ddda" />
+<rect x="420" y="1140" width="34" height="34" rx="4" fill="#c2eeb9" />
+<rect x="458" y="1140" width="34" height="34" rx="4" fill="#efe2bd" />
+<rect x="496" y="1140" width="34" height="34" rx="4" fill="#d6e3f5" />
+<rect x="534" y="1140" width="34" height="34" rx="4" fill="#f3daf6" />
+<rect x="572" y="1140" width="34" height="34" rx="4" fill="#bdeaef" />
+<rect x="610" y="1140" width="34" height="34" rx="4" fill="#e9eaf2" />
+<rect x="690" y="994" width="684" height="196" rx="8" fill="#43475c" />
+<rect x="690" y="994" width="684" height="36" rx="8" fill="#313444" />
+<rect x="690" y="1022" width="684" height="8" rx="0" fill="#313444" />
+<text x="982.0" y="1018" fill="#e9eaf2" font-weight="bold" font-size="15">Arquivos</text>
+<rect x="690" y="1030" width="170" height="160" rx="0" fill="#313444" />
+<rect x="698" y="1038" width="154" height="26" rx="6" fill="#c8d5f3" />
+<text x="708" y="1056" fill="#24262c" font-weight="normal" font-size="15">Pasta pessoal</text>
+<text x="708" y="1086" fill="#e9eaf2" font-weight="normal" font-size="15">Documentos</text>
+<text x="708" y="1116" fill="#e9eaf2" font-weight="normal" font-size="15">Downloads</text>
+<text x="708" y="1146" fill="#e9eaf2" font-weight="normal" font-size="15">Imagens</text>
+<rect x="880" y="1042" width="24" height="24" rx="4" fill="#595e75" />
+<text x="914" y="1060" fill="#e9eaf2" font-weight="normal" font-size="15">Cachy</text>
+<rect x="880" y="1076" width="24" height="24" rx="4" fill="#595e75" />
+<text x="914" y="1094" fill="#e9eaf2" font-weight="normal" font-size="15">ORCA</text>
+<rect x="880" y="1110" width="24" height="24" rx="4" fill="#595e75" />
+<text x="914" y="1128" fill="#e9eaf2" font-weight="normal" font-size="15">rice-final.txt</text>
+<rect x="880" y="1144" width="24" height="24" rx="4" fill="#4f5368" />
+<text x="914" y="1162" fill="#b1b4c5" font-weight="normal" font-size="15">oculto</text>
+<rect x="1204" y="1144" width="150" height="32" rx="6" fill="#4f5368" />
+<text x="1234" y="1165" fill="#e9eaf2" font-weight="normal" font-size="15">Botão</text>
+<rect x="1044" y="1144" width="150" height="32" rx="6" fill="#c8d5f3" />
+<text x="1068" y="1165" fill="#24262c" font-weight="bold" font-size="15">Destacado</text>
+<rect x="10" y="1210" width="1380" height="290" rx="10" fill="#16181f" />
+<text x="26" y="1236" fill="#ffffff" font-weight="bold" font-size="17">Frappé −4 (perto do Frappé original #303446)</text>
+<text x="560" y="1236" fill="#cccedb" font-weight="normal" font-size="13">fundo #383b4d  ·  contraste texto/fundo 9.2:1  ·  destaque/fundo 7.5:1</text>
+<rect x="26" y="1250" width="300" height="30" rx="15" fill="#383b4d" />
+<rect x="32" y="1254" width="26" height="22" rx="11" fill="#c8d5f3" />
+<text x="40" y="1270" fill="#24262c" font-weight="bold" font-size="15">1</text>
+<text x="72" y="1270" fill="#c8d5f3" font-weight="bold" font-size="15">2</text>
+<text x="96" y="1270" fill="#c8d5f3" font-weight="bold" font-size="15">3</text>
+<text x="120" y="1270" fill="#c8d5f3" font-weight="bold" font-size="15">4</text>
+<text x="150" y="1270" fill="#c8d5f3" font-weight="bold" font-size="15">kitty</text>
+<rect x="560" y="1250" width="280" height="30" rx="15" fill="#383b4d" />
+<text x="590" y="1270" fill="#c8d5f3" font-weight="bold" font-size="15">qua 02 dez  10:42</text>
+<rect x="1090" y="1250" width="284" height="30" rx="15" fill="#383b4d" />
+<text x="1110" y="1270" fill="#c8d5f3" font-weight="bold" font-size="15">CPU 4%  RAM 31%  VOL 60%</text>
+<rect x="26" y="1294" width="640" height="196" rx="8" fill="#383b4d" stroke="#c8d5f3" stroke-width="2"/>
+<text x="40" y="1320" fill="#bbecb1" font-weight="normal" font-size="15">pio</text>
+<text x="67.15" y="1320" fill="#e9eaf2" font-weight="normal" font-size="15">@</text>
+<text x="76.2" y="1320" fill="#d2e0f4" font-weight="normal" font-size="15">void</text>
+<text x="112.4" y="1320" fill="#e9eaf2" font-weight="normal" font-size="15"> ~/ORCA $ </text>
+<text x="202.9" y="1320" fill="#e9eaf2" font-weight="normal" font-size="15">ls</text>
+<text x="40" y="1342" fill="#d2e0f4" font-weight="normal" font-size="15">Cachy/  </text>
+<text x="112.4" y="1342" fill="#d2e0f4" font-weight="normal" font-size="15">Mult_PC/  </text>
+<text x="202.9" y="1342" fill="#bbecb1" font-weight="normal" font-size="15">build.sh  </text>
+<text x="293.4" y="1342" fill="#e9eaf2" font-weight="normal" font-size="15">notas.md  </text>
+<text x="383.9" y="1342" fill="#f5d9d6" font-weight="normal" font-size="15">erro.log</text>
+<text x="40" y="1364" fill="#b1b4c5" font-weight="normal" font-size="15"># comentário em cor apagada</text>
+<text x="40" y="1386" fill="#eddfb6" font-weight="normal" font-size="15">aviso: </text>
+<text x="103.35000000000001" y="1386" fill="#e9eaf2" font-weight="normal" font-size="15">texto normal de terminal, lido o dia todo</text>
+<rect x="40" y="1402" width="612" height="22" rx="3" fill="#505469" />
+<text x="46" y="1418" fill="#e9eaf2" font-weight="normal" font-size="15">linha selecionada</text>
+<rect x="40" y="1440" width="34" height="34" rx="4" fill="#4e5267" />
+<rect x="78" y="1440" width="34" height="34" rx="4" fill="#f5d9d6" />
+<rect x="116" y="1440" width="34" height="34" rx="4" fill="#bbecb1" />
+<rect x="154" y="1440" width="34" height="34" rx="4" fill="#eddfb6" />
+<rect x="192" y="1440" width="34" height="34" rx="4" fill="#d2e0f4" />
+<rect x="230" y="1440" width="34" height="34" rx="4" fill="#f2d6f5" />
+<rect x="268" y="1440" width="34" height="34" rx="4" fill="#b6e8ed" />
+<rect x="306" y="1440" width="34" height="34" rx="4" fill="#cccedb" />
+<rect x="344" y="1440" width="34" height="34" rx="4" fill="#b1b4c5" />
+<rect x="382" y="1440" width="34" height="34" rx="4" fill="#f6ddda" />
+<rect x="420" y="1440" width="34" height="34" rx="4" fill="#c2eeb9" />
+<rect x="458" y="1440" width="34" height="34" rx="4" fill="#efe2bd" />
+<rect x="496" y="1440" width="34" height="34" rx="4" fill="#d6e3f5" />
+<rect x="534" y="1440" width="34" height="34" rx="4" fill="#f3daf6" />
+<rect x="572" y="1440" width="34" height="34" rx="4" fill="#bdeaef" />
+<rect x="610" y="1440" width="34" height="34" rx="4" fill="#e9eaf2" />
+<rect x="690" y="1294" width="684" height="196" rx="8" fill="#383b4d" />
+<rect x="690" y="1294" width="684" height="36" rx="8" fill="#262935" />
+<rect x="690" y="1322" width="684" height="8" rx="0" fill="#262935" />
+<text x="982.0" y="1318" fill="#e9eaf2" font-weight="bold" font-size="15">Arquivos</text>
+<rect x="690" y="1330" width="170" height="160" rx="0" fill="#262935" />
+<rect x="698" y="1338" width="154" height="26" rx="6" fill="#c8d5f3" />
+<text x="708" y="1356" fill="#24262c" font-weight="normal" font-size="15">Pasta pessoal</text>
+<text x="708" y="1386" fill="#e9eaf2" font-weight="normal" font-size="15">Documentos</text>
+<text x="708" y="1416" fill="#e9eaf2" font-weight="normal" font-size="15">Downloads</text>
+<text x="708" y="1446" fill="#e9eaf2" font-weight="normal" font-size="15">Imagens</text>
+<rect x="880" y="1342" width="24" height="24" rx="4" fill="#4e5267" />
+<text x="914" y="1360" fill="#e9eaf2" font-weight="normal" font-size="15">Cachy</text>
+<rect x="880" y="1376" width="24" height="24" rx="4" fill="#4e5267" />
+<text x="914" y="1394" fill="#e9eaf2" font-weight="normal" font-size="15">ORCA</text>
+<rect x="880" y="1410" width="24" height="24" rx="4" fill="#4e5267" />
+<text x="914" y="1428" fill="#e9eaf2" font-weight="normal" font-size="15">rice-final.txt</text>
+<rect x="880" y="1444" width="24" height="24" rx="4" fill="#444759" />
+<text x="914" y="1462" fill="#b1b4c5" font-weight="normal" font-size="15">oculto</text>
+<rect x="1204" y="1444" width="150" height="32" rx="6" fill="#444759" />
+<text x="1234" y="1465" fill="#e9eaf2" font-weight="normal" font-size="15">Botão</text>
+<rect x="1044" y="1444" width="150" height="32" rx="6" fill="#c8d5f3" />
+<text x="1068" y="1465" fill="#24262c" font-weight="bold" font-size="15">Destacado</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "dusk",
+  "plugin": "stablyai.orca-dusk-ember",
+  "mode": "dark",
+  "bg": "#1b1430",
+  "panel": "#241843",
+  "fg": "#e8e0ff",
+  "dim": "#b9aee0",
+  "accent": "#c38bff",
+  "accent2": "#9f71d1",
+  "border": "#4a3480",
+  "selected": "#3a1f6e",
+  "red": "#ff6b8b",
+  "green": "#7ee0a8",
+  "yellow": "#ffd479",
+  "on_accent": "#1b1430"
+}

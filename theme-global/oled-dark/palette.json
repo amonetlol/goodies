@@ -1,0 +1,17 @@
+{
+  "name": "oled-dark",
+  "plugin": "aamonnaig4.oled-pair",
+  "mode": "dark",
+  "bg": "#000000",
+  "panel": "#0f0f0f",
+  "fg": "#e6e6e6",
+  "dim": "#a3a3a3",
+  "accent": "#e6e6e6",
+  "accent2": "#bcbcbc",
+  "border": "#1f1f1f",
+  "selected": "#3a3a3a",
+  "red": "#ff6b6b",
+  "green": "#5fd38d",
+  "yellow": "#f2c94c",
+  "on_accent": "#000000"
+}

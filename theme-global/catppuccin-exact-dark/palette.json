@@ -1,0 +1,17 @@
+{
+  "name": "catppuccin-exact-dark",
+  "plugin": "esykai.catppuccin-exact",
+  "mode": "dark",
+  "bg": "#1e1e2e",
+  "panel": "#181825",
+  "fg": "#cdd6f4",
+  "dim": "#a6adc8",
+  "accent": "#cba6f7",
+  "accent2": "#a688ca",
+  "border": "#7f849c",
+  "selected": "#181825",
+  "red": "#f38ba8",
+  "green": "#a6e3a1",
+  "yellow": "#fab387",
+  "on_accent": "#1e1e2e"
+}

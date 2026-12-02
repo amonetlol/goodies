@@ -1,0 +1,17 @@
+{
+  "name": "neon-glass-clear-dark",
+  "plugin": "unz47.neon-glass",
+  "mode": "dark",
+  "bg": "#0d0b16",
+  "panel": "#171327",
+  "fg": "#f3eefe",
+  "dim": "#a9a0c8",
+  "accent": "#ff2d95",
+  "accent2": "#d1247a",
+  "border": "#2a1a3e",
+  "selected": "#4a1840",
+  "red": "#ff5c7a",
+  "green": "#5ee8a6",
+  "yellow": "#ffd36b",
+  "on_accent": "#0d0b16"
+}

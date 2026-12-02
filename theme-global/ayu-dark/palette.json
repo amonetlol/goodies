@@ -1,0 +1,17 @@
+{
+  "name": "ayu-dark",
+  "plugin": "stablyai.ayu-theme",
+  "mode": "dark",
+  "bg": "#0d1017",
+  "panel": "#0b0e14",
+  "fg": "#bfbdb6",
+  "dim": "#767e8f",
+  "accent": "#e6b450",
+  "accent2": "#bc9341",
+  "border": "#1b1f29",
+  "selected": "#172e51",
+  "red": "#f06b73",
+  "green": "#70bf56",
+  "yellow": "#fdb04c",
+  "on_accent": "#0d1017"
+}

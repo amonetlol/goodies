@@ -1,0 +1,58 @@
+/* rofi-03 — powermenu Nord horizontal no centro da tela
+ * Fonte: FiraCode Nerd Font (cópia em ./fonts)
+ * Uso: ~/.config/rofi/rofi-03/powermenu.sh
+ */
+configuration {
+    show-icons: false;
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+* {
+    bg:       #3b4252;
+    tile:     #4c566a;
+    green:    #a3be8c;
+    fg:       #d8dee9;
+    muted:    #81a1c1;
+    font:             "FiraCode Nerd Font Propo 26";
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+window {
+    location:         center;
+    anchor:           center;
+    width:            615px;
+    background-color: @bg;
+    border:           0;
+}
+
+mainbox {
+    padding:  15px;
+    children: [ "listview" ];
+}
+
+listview {
+    layout:   vertical;
+    columns:  6;
+    lines:    1;
+    spacing:  15px;
+    cycle:    true;
+    dynamic:  false;
+    fixed-columns: true;
+    scrollbar: false;
+    border:    0;
+}
+
+element {
+    background-color: @tile;
+    padding:  20px 0;
+    cursor:   pointer;
+}
+element selected.normal { background-color: @green; }
+element-text {
+    horizontal-align: 0.5;
+    vertical-align:   0.5;
+    text-color:       inherit;
+}

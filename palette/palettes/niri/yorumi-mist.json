@@ -1,0 +1,38 @@
+{
+ "nome": "Yorumi Mist",
+ "slug": "yorumi-mist",
+ "rice": "niri",
+ "origem": "Gogh: Yorumi Mist",
+ "esquema": "light",
+ "gtk": "Colloid-YorumiMist-Light",
+ "icones": "Colloid-YorumiMist-Light",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#BDBFCB",
+  "bg2": "#A9ABB8",
+  "fg": "#060914",
+  "accent": "#42608A",
+  "accent2": "#478584",
+  "urgent": "#913B3B"
+ },
+ "ansi": [
+  "#060914",
+  "#4E0E0E",
+  "#1C4642",
+  "#543407",
+  "#0D2C4E",
+  "#4C1036",
+  "#104351",
+  "#878996",
+  "#1D202B",
+  "#913B3B",
+  "#697F4D",
+  "#A06A2C",
+  "#42608A",
+  "#8D3F5A",
+  "#478584",
+  "#BDBFCB"
+ ],
+ "gtk_zip": "gtk/Colloid-YorumiMist-Light.zip",
+ "icones_zip": "icons/Colloid-YorumiMist-Light.zip"
+}

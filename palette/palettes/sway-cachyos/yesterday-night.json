@@ -1,0 +1,39 @@
+{
+ "nome": "Yesterday Night",
+ "slug": "yesterday-night",
+ "rice": "sway-cachyos",
+ "origem": "Gogh: Yesterday Night",
+ "esquema": "dark",
+ "gtk": "Colloid-Yesterday-Dark",
+ "icones": "Colloid-Yesterday-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#343D46",
+  "bg2": "#3F4954",
+  "fg": "#DFE1E8",
+  "accent": "#81A2BE",
+  "accent2": "#B294BB",
+  "urgent": "#CC6666"
+ },
+ "ansi": [
+  "#343D46",
+  "#CC6666",
+  "#B5BD68",
+  "#F0C674",
+  "#81A2BE",
+  "#B294BB",
+  "#8ABEB7",
+  "#DFE1E8",
+  "#A7ADBA",
+  "#CC6666",
+  "#B5BD68",
+  "#F0C674",
+  "#81A2BE",
+  "#B294BB",
+  "#8ABEB7",
+  "#FFFFFF"
+ ],
+ "icones_base": "Colloid-Nord-Dark",
+ "gtk_zip": "gtk/Colloid-Yesterday-Dark.zip",
+ "icones_zip": "icons/Colloid-Yesterday-Dark.zip"
+}

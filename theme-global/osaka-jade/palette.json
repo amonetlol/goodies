@@ -1,0 +1,17 @@
+{
+  "name": "osaka-jade",
+  "plugin": "hteariH/Gnomarchy themes/osaka-jade",
+  "mode": "dark",
+  "bg": "#111815",
+  "panel": "#242a27",
+  "fg": "#d3ded8",
+  "dim": "#32443d",
+  "accent": "#48a97c",
+  "accent2": "#3b8a65",
+  "border": "#32443d",
+  "selected": "#32443d",
+  "red": "#e26d75",
+  "green": "#48a97c",
+  "yellow": "#d4b068",
+  "on_accent": "#111815"
+}

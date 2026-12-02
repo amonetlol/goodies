@@ -1,0 +1,17 @@
+{
+  "name": "ascii-snow",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#0f1d31",
+  "panel": "#16283f",
+  "fg": "#eef5fc",
+  "dim": "#adc0d4",
+  "accent": "#ffbf6b",
+  "accent2": "#d19c57",
+  "border": "#36506e",
+  "selected": "#243a56",
+  "red": "#f39a8a",
+  "green": "#9fd8b8",
+  "yellow": "#ffbf6b",
+  "on_accent": "#0f1d31"
+}

@@ -1,0 +1,44 @@
+{
+ "nome": "Tsukiyo",
+ "slug": "tsukiyo",
+ "rice": "mango-cachyos",
+ "origem": "Mango compartilhado, revisão no NixOS",
+ "esquema": "dark",
+ "gtk": "Colloid-Teal-Dark-Nord",
+ "icones": "Colloid-Teal-Nord-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#242932",
+  "bg2": "#2D343E",
+  "bg3": "#37414C",
+  "fg": "#C8C4BB",
+  "muted": "#6A7175",
+  "accent": "#83B9B8",
+  "accent2": "#9BC8C7",
+  "urgent": "#B37A72",
+  "orange": "#B8977A"
+ },
+ "ansi": [
+  "#242932",
+  "#B37A72",
+  "#83B9B8",
+  "#C4B48A",
+  "#83B9B8",
+  "#9C8898",
+  "#7FA3A3",
+  "#C8C4BB",
+  "#4A5A63",
+  "#C08880",
+  "#9BC8C7",
+  "#D0C19A",
+  "#9BC8C7",
+  "#AA97A6",
+  "#8EB0B0",
+  "#D8D4CC"
+ ],
+ "gtk_zip": null,
+ "icones_zip": null,
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

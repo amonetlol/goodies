@@ -1,0 +1,78 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "spacing": 5,
+  "margin-top": 6,
+  "margin-left": 8,
+  "margin-right": 8,
+  "modules-left": [
+    "custom/arch",
+    "hyprland/workspaces",
+    "hyprland/window"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "network#speed",
+    "cpu",
+    "memory",
+    "network#wifi",
+    "bluetooth",
+    "battery",
+    "custom/notification"
+  ],
+  "custom/arch": {
+    "format": "",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-launcher"
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "disable-scroll": false
+  },
+  "hyprland/window": {
+    "format": "{title}",
+    "max-length": 35
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%a %d/%m}"
+  },
+  "network#speed": {
+    "format-wifi": "󰤨 {bandwidthDownBits}",
+    "format-ethernet": "󰈀 {bandwidthDownBits}",
+    "format-disconnected": "󰤭",
+    "interval": 3,
+    "on-click": "/home/pio/.config/hypr/bin/hypr-network"
+  },
+  "cpu": {
+    "format": "󰍛 {usage}%",
+    "interval": 3,
+    "on-click": "/home/pio/.config/hypr/bin/hypr-term -e btop"
+  },
+  "memory": {
+    "format": " {percentage}%",
+    "interval": 5,
+    "on-click": "/home/pio/.config/hypr/bin/hypr-term -e btop"
+  },
+  "network#wifi": {
+    "format-wifi": "󰤨 {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-network"
+  },
+  "bluetooth": {
+    "format": "󰂯",
+    "format-disabled": "󰂲",
+    "on-click": "blueman-manager"
+  },
+  "battery": {
+    "format": "󰁹 {capacity}%"
+  },
+  "custom/notification": {
+    "format": "󰍜",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-powermenu"
+  }
+}

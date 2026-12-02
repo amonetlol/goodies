@@ -1,0 +1,74 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "spacing": 5,
+  "margin-top": 6,
+  "margin-left": 8,
+  "margin-right": 8,
+  "modules-left": [
+    "custom/apps",
+    "clock",
+    "mpris"
+  ],
+  "modules-center": [
+    "hyprland/workspaces",
+    "custom/notification"
+  ],
+  "modules-right": [
+    "tray",
+    "pulseaudio",
+    "network"
+  ],
+  "custom/apps": {
+    "format": "",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-launcher"
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%a %d/%m}"
+  },
+  "mpris": {
+    "format": "{player_icon} {dynamic}",
+    "format-paused": "󰏤 {dynamic}",
+    "max-length": 24,
+    "player-icons": {
+      "default": "󰎆"
+    }
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "disable-scroll": false
+  },
+  "custom/notification": {
+    "format": "󰍜",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-powermenu"
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8,
+    "icons": {
+      "nm-applet": "/home/pio/.config/hypr/assets/network-tray-light.svg"
+    }
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 mudo",
+    "format-icons": {
+      "default": [
+        "󰕿",
+        "󰖀",
+        "󰕾"
+      ]
+    },
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "pwvucontrol"
+  },
+  "network": {
+    "format-wifi": "󰤨 {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-network"
+  }
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Collections Preview</title>
+<style>
+  :root{--bg:#11111b;--card:#1e1e2e;--fg:#cdd6f4;--mut:#9399b2;--acc:#89b4fa;--bd:#313244}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+  header{padding:20px 24px 0}
+  h1{margin:0 0 12px;font-size:20px}
+  nav{display:flex;gap:4px;border-bottom:1px solid var(--bd);padding:0 24px;flex-wrap:wrap}
+  nav button{background:none;border:0;color:var(--mut);padding:10px 16px;cursor:pointer;font:inherit;border-bottom:2px solid transparent}
+  nav button.on{color:var(--acc);border-color:var(--acc)}
+  nav button span{opacity:.6;font-size:12px;margin-left:4px}
+  main{padding:24px;display:grid;grid-template-columns:1fr;gap:20px}
+  .card{background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden}
+  .card .shot{background:#000;padding:16px 0;overflow-x:auto;text-align:center}
+  .card .shot img{display:inline-block;max-width:100%;height:auto;cursor:zoom-in;vertical-align:middle;image-rendering:auto}
+  .card .info{padding:8px 14px}
+  .card h3{margin:0;font-size:15px}
+  .card p{margin:4px 0 0;color:var(--mut);font-size:13px;word-break:break-all}
+  .card code{color:var(--acc)}
+  .card p.uso{color:var(--acc);word-break:normal}
+  .empty{color:var(--mut);grid-column:1/-1;text-align:center;padding:60px 0}
+  #lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:20px}
+  #lb img{max-width:100%;max-height:100%;height:auto;object-fit:contain}
+</style>
+</head>
+<body>
+<header><h1>Collections Preview</h1></header>
+<nav id="tabs"></nav>
+<main id="grid"></main>
+<div id="lb"><img alt=""></div>
+<script>
+/* Cada item: {id:"poly-01", name:"Nome", src:"URL do GitHub", uso:"onde está no rice (opcional)", dir:"polybar/poly-01", img:"assets/poly-01.png"} */
+const DATA = {
+  polybar: [
+    {id:"poly-01", name:"kcirick AO722", src:"https://github.com/kcirick/dotfiles/tree/master/AO722/config/polybar", dir:"polybar/poly-01", img:"assets/poly-01.png"},
+    {id:"poly-02", name:"kcirick Gigabyte", src:"https://github.com/kcirick/dotfiles/tree/master/Gigabyte/config/polybar", dir:"polybar/poly-02", img:"assets/poly-02.png"},
+    {id:"poly-03", name:"Réplica Gentoo/river (Rosé Pine)", src:"polybar/poly-03/reference.png", dir:"polybar/poly-03", img:"assets/poly-03.png"},
+    {id:"poly-04", name:"Réplica oryx@blockz (sépia)", src:"polybar/poly-04/reference.png", dir:"polybar/poly-04", img:"assets/poly-04.png"},
+    {id:"poly-05", name:"Réplica Nord em blocos (topo)", src:"polybar/poly-05/reference.png", dir:"polybar/poly-05", img:"assets/poly-05.png"},
+    {id:"poly-06", name:"Réplica painel Zorin/GNOME (ws 1–5)", src:"polybar/poly-06/reference.png", dir:"polybar/poly-06", img:"assets/poly-06.png"},
+    {id:"poly-07", name:"CachyOS i3wm (solarized)", src:"https://github.com/CachyOS/cachyos-i3wm-settings/tree/develop/etc/skel/.config/polybar", dir:"polybar/poly-07", img:"assets/poly-07.png"},
+    // @@polybar
+  ],
+  waybar: [
+    {id:"waybar-01", name:"kcirick C424", src:"https://github.com/kcirick/dotfiles/tree/master/C424/config/waybar", dir:"waybar/waybar-01", img:"assets/waybar-01.png"},
+    {id:"waybar-02", name:"kcirick Gigabyte", src:"https://github.com/kcirick/dotfiles/tree/master/Gigabyte/config/waybar", dir:"waybar/waybar-02", img:"assets/waybar-02.png"},
+    {id:"waybar-03", name:"kcirick Swift3", src:"https://github.com/kcirick/dotfiles/tree/master/Swift3/config/waybar", dir:"waybar/waybar-03", img:"assets/waybar-03.png"},
+    {id:"waybar-04", name:"Réplica Gentoo/river (Rosé Pine)", src:"waybar/waybar-04/reference.png", uso:"mango V2: waybar-04 (Lavanda) · Sway V2: lavanda-04 (5 workspaces, clima no lugar da temperatura)", dir:"waybar/waybar-04", img:"assets/waybar-04.png"},
+    {id:"waybar-05", name:"Réplica oryx@blockz (sépia)", src:"waybar/waybar-05/reference.png", dir:"waybar/waybar-05", img:"assets/waybar-05.png"},
+    {id:"waybar-06", name:"joaquin_angeles (Nix → JSONC/CSS)", src:"https://codeberg.org/joaquin_angeles/.files/src/branch/main/usr/home/programs/waybar", dir:"waybar/waybar-06", img:"assets/waybar-06.png"},
+    {id:"waybar-07", name:"Réplica Nord em blocos (topo)", src:"waybar/waybar-07/reference.png", dir:"waybar/waybar-07", img:"assets/waybar-07.png"},
+    {id:"waybar-08", name:"Réplica painel Zorin/GNOME (ws 1–5)", src:"waybar/waybar-08/reference.png", dir:"waybar/waybar-08", img:"assets/waybar-08.png"},
+    {id:"waybar-09", name:"Réplica Omarchy — pílula longa", src:"waybar/waybar-09/reference.png", dir:"waybar/waybar-09", img:"assets/waybar-09.png"},
+    {id:"waybar-10", name:"Réplica Omarchy — pílulas nos cantos", src:"waybar/waybar-10/reference.png", dir:"waybar/waybar-10", img:"assets/waybar-10.png"},
+    {id:"waybar-11", name:"Réplica Omarchy — cluster central", src:"waybar/waybar-11/reference.png", dir:"waybar/waybar-11", img:"assets/waybar-11.png"},
+    {id:"waybar-12", name:"Sabiá — mango (HANCORE V1.1)", src:"waybar/waybar-12/README.txt", uso:"mango V2: Sabiá · Sway V2: sabia-12 (5 workspaces, centro \"Ter 01 Dez · hora\", tray nas setas, power, ilhas sem borda)", dir:"waybar/waybar-12", img:"assets/waybar-12.png"},
+    {id:"waybar-13", name:"Arara — mango (HANCORE V1.4b)", src:"waybar/waybar-13/README.txt", dir:"waybar/waybar-13", img:"assets/waybar-13.png"},
+    {id:"waybar-14", name:"Jandaia — mango (HANCORE V2.5)", src:"waybar/waybar-14/README.txt", dir:"waybar/waybar-14", img:"assets/waybar-14.png"},
+    {id:"waybar-15", name:"Saracura — mango (HANCORE V6.d)", src:"waybar/waybar-15/README.txt", uso:"mango V2: Saracura · Sway V2: saracura-15 (workspaces em dots à esquerda, hora · data no centro, tooltip quadrado)", dir:"waybar/waybar-15", img:"assets/waybar-15.png"},
+    {id:"waybar-16", name:"Quero-quero — mango (HANCORE V2.a) [TOP]", src:"waybar/waybar-16/README.txt", dir:"waybar/waybar-16", img:"assets/waybar-16.png"},
+    {id:"waybar-17", name:"Azulão — mango (HANCORE V2.7)", src:"waybar/waybar-17/README.txt", dir:"waybar/waybar-17", img:"assets/waybar-17.png"},
+    {id:"waybar-18", name:"Juriti — mango (HANCORE V2.9d)", src:"waybar/waybar-18/README.txt", dir:"waybar/waybar-18", img:"assets/waybar-18.png"},
+    {id:"waybar-19", name:"Maçarico — mango (HANCORE V7.2b) [MIN]", src:"waybar/waybar-19/README.txt", dir:"waybar/waybar-19", img:"assets/waybar-19.png"},
+    {id:"waybar-20", name:"Vitral — mango (mezutelni) [TOP]", src:"waybar/waybar-20/README.txt", dir:"waybar/waybar-20", img:"assets/waybar-20.png"},
+    {id:"waybar-21", name:"feeeedox — Hyprland (prévia de referência)", src:"https://github.com/feeeedox/dotfiles", dir:"waybar/waybar-21", img:"assets/waybar-21.png"},
+    {id:"waybar-22", name:"ayan — Hyprland (prévia de referência)", src:"https://github.com/ayanrajpoot10/dotfiles", uso:"Sway V2: ayan-22", dir:"waybar/waybar-22", img:"assets/waybar-22.png"},
+    {id:"waybar-23", name:"hakim — Hyprland (prévia de referência)", src:"https://github.com/haikal-hakim/athena", dir:"waybar/waybar-23", img:"assets/waybar-23.png"},
+    {id:"waybar-24", name:"atif1 — Hyprland (prévia de referência)", src:"https://github.com/atif-1402/dotfiles", dir:"waybar/waybar-24", img:"assets/waybar-24.png"},
+    {id:"waybar-25", name:"atif2 — Hyprland (prévia de referência)", src:"https://github.com/atif-1402/dotfiles", dir:"waybar/waybar-25", img:"assets/waybar-25.png"},
+    {id:"waybar-26", name:"tucon — Hyprland (prévia de referência)", src:"https://github.com/tuconnaisyouknow/HyprPunk", dir:"waybar/waybar-26", img:"assets/waybar-26.png"},
+    {id:"waybar-27", name:"rhythm — Hyprland (prévia de referência)", src:"https://github.com/rhythmcreative/hyprland", dir:"waybar/waybar-27", img:"assets/waybar-27.png"},
+    {id:"waybar-28", name:"devel — Hyprland (prévia de referência)", src:"https://github.com/develcooking/hyprland-dotfiles", uso:"Sway V2: devel-28", dir:"waybar/waybar-28", img:"assets/waybar-28.png"},
+    {id:"waybar-29", name:"cherry — Hyprland (prévia ilustrativa)", src:"https://github.com/cherrynoize/dotfiles", dir:"waybar/waybar-29", img:"assets/waybar-29.svg"},
+    {id:"waybar-30", name:"old — Hyprland (prévia de referência)", src:"https://github.com/Frost-Phoenix/nixos-config", dir:"waybar/waybar-30", img:"assets/waybar-30.png"},
+    {id:"waybar-31", name:"hyprmat — Hyprland (prévia de referência)", src:"https://github.com/Grey-007/Hyprmat-dots/blob/main/assets/screenshots/ss1.png", uso:"Sway V2: hyprmat-31 (ícone 07)", dir:"waybar/waybar-31", img:"assets/waybar-31.png"},
+    {id:"waybar-32", name:"bino — Hyprland (prévia de referência)", src:"https://github.com/binoymanoj/dotfiles", dir:"waybar/waybar-32", img:"assets/waybar-32.png"},
+    {id:"waybar-33", name:"jakoo — Hyprland (prévia de referência)", src:"https://github.com/JaKooLit/Hyprland-v3", dir:"waybar/waybar-33", img:"assets/waybar-33.png"},
+    {id:"waybar-34", name:"blueland — Hyprland (prévia de referência)", src:"Cachy/sway/home/.config/sway/waybar/blueland", uso:"Sway V2: blueland (é a mesma barra; o ícone de rede claro da bandeja passou para a blueland)", dir:"waybar/waybar-34", img:"assets/waybar-34.png"},
+    {id:"waybar-35", name:"min — Hyprland (prévia de referência)", src:"Cachy/sway/home/.config/sway/waybar/min", uso:"removida do Sway V2", dir:"waybar/waybar-35", img:"assets/waybar-35.png"},
+    {id:"waybar-36", name:"medium — Hyprland (prévia de referência)", src:"Cachy/sway/home/.config/sway/waybar/medium", uso:"removida do Sway V2", dir:"waybar/waybar-36", img:"assets/waybar-36.png"},
+    {id:"waybar-37", name:"full — Hyprland (prévia de referência)", src:"Cachy/sway/home/.config/sway/waybar/full", uso:"removida do Sway V2", dir:"waybar/waybar-37", img:"assets/waybar-37.png"},
+    {id:"waybar-38", name:"full-min — Hyprland (prévia de referência)", src:"Cachy/sway/home/.config/sway/waybar/full-min", uso:"removida do Sway V2", dir:"waybar/waybar-38", img:"assets/waybar-38.png"},
+    {id:"waybar-39", name:"island — Hyprland (prévia de referência)", src:"Cachy/sway/home/.config/sway/waybar/island", uso:"island antiga (v1) — no Sway V2 foi trocada pela island V2 (waybar-40)", dir:"waybar/waybar-39", img:"assets/waybar-39.png"},
+    {id:"waybar-40", name:"island V2 — niri V2 / Sway V2", src:"Cachy/niri-v2.0/home/.config/niri/waybar/island", uso:"niri V2: island · Sway V2: island (launcher e workspaces sem fundo próprio)", dir:"waybar/waybar-40", img:"assets/waybar-40.png"},
+    {id:"waybar-41", name:"dwm — niri V2 / Sway V2", src:"Cachy/niri-v2.0/home/.config/niri/waybar/dwm", uso:"niri V2: dwm · Sway V2: dwm", dir:"waybar/waybar-41", img:"assets/waybar-41.png"},
+    {id:"waybar-42", name:"dwm classic — Sway V2 (dwm do mango do Void local, cinza)", src:"~/.config/waybar/dwm (Void local)", uso:"Sway V2: dwm-classic", dir:"waybar/waybar-42", img:"assets/waybar-42.png"},
+    {id:"waybar-43", name:"island V2 — Sway V2 (island do mango do Void local)", src:"~/.config/waybar/island (Void local)", uso:"Sway V2: island-v2", dir:"waybar/waybar-43", img:"assets/waybar-43.png"},
+    {id:"waybar-44", name:"neon — Sway V2 (neon do mango do Void local)", src:"~/.config/waybar/neon (Void local)", uso:"Sway V2: neon", dir:"waybar/waybar-44", img:"assets/waybar-44.png"},
+    {id:"waybar-45", name:"tokyo default — Sway V2 (tokyo-2 do mango do Void local)", src:"~/.config/waybar/tokyo-2 (Void local)", uso:"Sway V2: tokyo-default", dir:"waybar/waybar-45", img:"assets/waybar-45.png"},
+    {id:"waybar-46", name:"top — Sway V2 (top do mango do Void local)", src:"~/.config/waybar/top (Void local)", uso:"Sway V2: top", dir:"waybar/waybar-46", img:"assets/waybar-46.png"},
+    // @@waybar
+  ],
+  starship: [
+    {id:"starship-01", name:"Réplica Nord em pílulas (1 linha)", src:"starship/starship-01/reference.png", dir:"starship/starship-01", img:"assets/starship-01.png"},
+    {id:"starship-02", name:"arthur-dnts zorinos (everforest)", src:"https://github.com/arthur-dnts/zorinos-dotfiles/tree/main/.config/starship", dir:"starship/starship-02", img:"assets/starship-02.png"},
+    // @@starship
+  ],
+  rofi: [
+    {id:"rofi-01", name:"joaquin_angeles gruvforest", src:"https://codeberg.org/joaquin_angeles/.files/src/branch/main/etc/rofi", dir:"rofi/rofi-01", img:"assets/rofi-01.png"},
+    {id:"rofi-02", name:"Réplica Nord — launcher lateral (sem imagem)", src:"rofi/rofi-02/reference.png", dir:"rofi/rofi-02", img:"assets/rofi-02.png"},
+    {id:"rofi-03", name:"Réplica Nord — powermenu horizontal", src:"rofi/rofi-03/reference.png", dir:"rofi/rofi-03", img:"assets/rofi-03.png"},
+    {id:"rofi-04", name:"arthur-dnts zorinos (sidebar everforest)", src:"https://github.com/arthur-dnts/zorinos-dotfiles/tree/main/.config/rofi", dir:"rofi/rofi-04", img:"assets/rofi-04.png"},
+    {id:"rofi-05", name:"CachyOS i3wm (solarized_alternate)", src:"https://github.com/CachyOS/cachyos-i3wm-settings/tree/develop/etc/skel/.config/rofi", dir:"rofi/rofi-05", img:"assets/rofi-05.png"},
+    {id:"rofi-06", name:"anufrievroman whale", src:"https://github.com/anufrievroman/whale/tree/main/rofi", dir:"rofi/rofi-06", img:"assets/rofi-06.png"},
+    {id:"rofi-07", name:"emperialx — Rofi Hyprland", src:"rofi/rofi-07/README.txt", uso:"nas 4 DEs: EmperialX (Super+Ctrl+T escolhe, Ctrl+Alt+' alterna)", dir:"rofi/rofi-07", img:"assets/rofi-07.png"},
+    {id:"rofi-08", name:"haque — Rofi Hyprland", src:"rofi/rofi-08/README.txt", uso:"nas 4 DEs: Haque (Super+Ctrl+T escolhe, Ctrl+Alt+' alterna)", dir:"rofi/rofi-08", img:"assets/rofi-08.png"},
+    {id:"rofi-09", name:"sway — Rofi Hyprland", src:"rofi/rofi-09/README.txt", uso:"nas 4 DEs: Sway (Super+Ctrl+T escolhe, Ctrl+Alt+' alterna)", dir:"rofi/rofi-09", img:"assets/rofi-09.png"},
+    {id:"rofi-10", name:"vicinae — StratOS Vicinae", src:"https://github.com/StratOS-Linux/StratOS-vicinae-config", uso:"nas 4 DEs: Vicinae", dir:"rofi/rofi-10", img:"assets/rofi-10.png"},
+    {id:"rofi-11", name:"outtheme — OuterFrog", src:"https://github.com/OuterFrog/outtheme-rofi-theme", uso:"nas 4 DEs: OutTheme (padrão do niri e do mango)", dir:"rofi/rofi-11", img:"assets/rofi-11.png"},
+    {id:"rofi-12", name:"line — HakuSpace (rofi do mango do Void local)", src:"~/.config/rofi/themes/line.rasi (Void local)", uso:"nas 4 DEs: Line", dir:"rofi/rofi-12", img:"assets/rofi-12.png"},
+    // @@rofi
+  ]
+};
+
+const tabs = document.getElementById('tabs'), grid = document.getElementById('grid');
+const lb = document.getElementById('lb'), lbi = lb.querySelector('img');
+let cur = location.hash.slice(1) in DATA ? location.hash.slice(1) : 'polybar';
+
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function render(){
+  tabs.innerHTML = '';
+  for (const k in DATA){
+    const b = document.createElement('button');
+    b.className = k === cur ? 'on' : '';
+    b.innerHTML = k + '<span>' + DATA[k].length + '</span>';
+    b.onclick = () => { cur = k; location.hash = k; render(); };
+    tabs.append(b);
+  }
+  grid.innerHTML = DATA[cur].length ? '' : '<div class="empty">Nenhuma config em ' + cur + ' ainda.</div>';
+  for (const it of DATA[cur]){
+    const c = document.createElement('div');
+    c.className = 'card';
+    c.innerHTML = '<div class="shot"><img loading="lazy" src="' + it.img + '" alt="' + it.id + '"></div><div class="info"><h3 title="' + it.name + ' — ' + it.src + '">' + it.id + '</h3><p>' + esc(it.name) + '</p>' + (it.uso ? '<p class="uso">' + esc(it.uso) + '</p>' : '') + '</div>';
+    c.querySelector('img').onclick = e => { lbi.src = e.target.src; lb.style.display = 'flex'; };
+    grid.append(c);
+  }
+}
+lb.onclick = () => lb.style.display = 'none';
+render();
+</script>
+</body>
+</html>

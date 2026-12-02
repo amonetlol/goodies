@@ -1,0 +1,17 @@
+{
+  "name": "cyberpunk-scarlet",
+  "plugin": "vale-c.cyberpunk",
+  "mode": "dark",
+  "bg": "#101116",
+  "panel": "#0a0b0e",
+  "fg": "#00a2ff",
+  "dim": "#e35783",
+  "accent": "#ff0055",
+  "accent2": "#d10045",
+  "border": "#370e20",
+  "selected": "#390e21",
+  "red": "#ff004c",
+  "green": "#00e676",
+  "yellow": "#ff9100",
+  "on_accent": "#101116"
+}

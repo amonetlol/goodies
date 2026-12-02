@@ -1,0 +1,17 @@
+{
+  "name": "kanagawa",
+  "plugin": "hteariH/Gnomarchy themes/kanagawa",
+  "mode": "dark",
+  "bg": "#1f1f28",
+  "panel": "#090618",
+  "fg": "#dcd7ba",
+  "dim": "#727169",
+  "accent": "#6a9589",
+  "accent2": "#567a70",
+  "border": "#727169",
+  "selected": "#727169",
+  "red": "#c34043",
+  "green": "#76946a",
+  "yellow": "#c0a36e",
+  "on_accent": "#1f1f28"
+}

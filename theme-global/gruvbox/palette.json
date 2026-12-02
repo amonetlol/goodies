@@ -1,0 +1,17 @@
+{
+  "name": "gruvbox",
+  "plugin": "hteariH/Gnomarchy themes/gruvbox",
+  "mode": "dark",
+  "bg": "#282828",
+  "panel": "#393939",
+  "fg": "#ebdbb2",
+  "dim": "#928374",
+  "accent": "#d79921",
+  "accent2": "#b07d1b",
+  "border": "#928374",
+  "selected": "#928374",
+  "red": "#cc241d",
+  "green": "#98971a",
+  "yellow": "#d79921",
+  "on_accent": "#282828"
+}

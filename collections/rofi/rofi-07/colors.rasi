@@ -1,0 +1,6 @@
+* {
+  background: #111318;
+  foreground: #e2e2e9;
+  selected: #abc7ff;
+  selected-text: #111318;
+}

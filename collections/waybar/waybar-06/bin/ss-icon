@@ -1,0 +1,15 @@
+#!/bin/sh
+
+# requer: pipewire (pw-dump) e jq
+
+if pw-dump 2>/dev/null | jq -e '
+    [ .[]
+      | select(.type == "PipeWire:Interface:Node")
+      | select(.info.props["media.class"] == "Stream/Input/Video")
+      | select(.info.state == "running")
+    ] | length > 0
+' >/dev/null; then
+    echo '{"text": "󰹑", "tooltip": "Screen is being shared", "class": "sharing"}'
+else
+    echo '{"text": "", "class": "idle"}'
+fi

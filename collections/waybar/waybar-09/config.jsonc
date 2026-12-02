@@ -1,0 +1,171 @@
+// waybar-09 — réplica de uma barra Omarchy (Hyprland): uma pílula longa centralizada
+// Fontes: CaskaydiaMono Nerd Font + Inter (cópias em ./fonts)
+// Scripts: ./bin → ~/.config/waybar/bin
+// Ajuste margin-left/right para a largura do seu monitor (280 = 1920px; use ~380 em 2560px).
+{
+  "layer": "top",
+  "position": "top",
+  "height": 28,
+  "spacing": 0,
+  "margin-top": 3,
+  "margin-left": 280,
+  "margin-right": 280,
+  "modules-left": [
+    "custom/omarchy",
+    "hyprland/workspaces",
+    "idle_inhibitor",
+    "custom/nightlight",
+    "custom/screenshot",
+    "custom/update",
+    "mpris"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "hyprland/window",
+    "group/tray-expander",
+    "network",
+    "bluetooth",
+    "pulseaudio",
+    "pulseaudio#mic",
+    "power-profiles-daemon",
+    "temperature",
+    "memory",
+    "cpu"
+  ],
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "persistent-workspaces": {
+      "*": 6
+    },
+    "on-click": "activate",
+    "format-icons": {
+      "active": "\udb82\udfaf",
+      "empty": "\udb81\udf66",
+      "default": "\udb81\udf65"
+    }
+  },
+  "custom/nightlight": {
+    "format": "\udb81\udd0e",
+    "tooltip-format": "Luz noturna",
+    "on-click": "pidof hyprsunset && pkill hyprsunset || hyprsunset -t 4000"
+  },
+  "custom/screenshot": {
+    "format": "\udb81\udc89",
+    "tooltip-format": "Captura de regi\u00e3o",
+    "on-click": "grim -g \"$(slurp)\" - | wl-copy"
+  },
+  "mpris": {
+    "format": "\udb80\udecb {artist} - {title}",
+    "format-paused": "\udb80\udecb {artist} - {title}",
+    "max-length": 40,
+    "tooltip-format": "{player}: {artist} - {title}"
+  },
+  "hyprland/window": {
+    "format": "<span size='small' color='#8b8c90'>{class}</span> {title}",
+    "max-length": 50,
+    "separate-outputs": true
+  },
+  "custom/omarchy": {
+    "format": "\uf043",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%d %b %Y}",
+    "tooltip": false
+  },
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "\udb80\udf79",
+      "deactivated": "\udb83\udd90"
+    },
+    "tooltip-format-activated": "Tela sempre ligada",
+    "tooltip-format-deactivated": "Bloqueio por inatividade ativo"
+  },
+  "custom/update": {
+    "exec": "~/.config/waybar/bin/updates.sh",
+    "return-type": "json",
+    "interval": 3600,
+    "format": "{}",
+    "on-click": "foot -e sh -c 'sudo xbps-install -Su; read _'"
+  },
+  "group/tray-expander": {
+    "orientation": "inherit",
+    "drawer": {
+      "transition-duration": 300,
+      "children-class": "tray-group-item"
+    },
+    "modules": [
+      "custom/expand-icon",
+      "tray"
+    ]
+  },
+  "custom/expand-icon": {
+    "format": "\udb80\udd41",
+    "tooltip": false
+  },
+  "tray": {
+    "icon-size": 13,
+    "spacing": 12
+  },
+  "network": {
+    "format-wifi": "\udb81\udda9",
+    "format-ethernet": "\udb80\ude00",
+    "format-disconnected": "\udb81\uddaa",
+    "tooltip-format": "{ifname} \u00b7 {ipaddr}\n{bandwidthDownBytes} \u2193  {bandwidthUpBytes} \u2191",
+    "interval": 3,
+    "on-click": "foot -e nmtui"
+  },
+  "bluetooth": {
+    "format": "\udb80\udcaf",
+    "format-disabled": "\udb80\udcb2",
+    "format-off": "\udb80\udcb2",
+    "format-connected": "\udb80\udcaf",
+    "tooltip-format": "{controller_alias}\n{num_connections} conectado(s)",
+    "on-click": "blueman-manager"
+  },
+  "pulseaudio": {
+    "format": "\udb80\udecb",
+    "format-muted": "\udb81\udf5f",
+    "tooltip-format": "{desc} \u00b7 {volume}%",
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click-right": "pavucontrol",
+    "scroll-step": 5
+  },
+  "pulseaudio#mic": {
+    "format": "{format_source}",
+    "format-source": "\udb80\udf6c",
+    "format-source-muted": "\udb80\udf6d",
+    "tooltip-format": "Microfone \u00b7 {source_volume}%",
+    "on-click": "pactl set-source-mute @DEFAULT_SOURCE@ toggle"
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "format-icons": {
+      "default": "\udb81\uddd1",
+      "performance": "\udb81\udcc5",
+      "balanced": "\udb81\uddd1",
+      "power-saver": "\udb83\udf85"
+    },
+    "tooltip-format": "Perfil: {profile}"
+  },
+  "temperature": {
+    "format": "\udb81\udd0f {temperatureC}\u00b0",
+    "critical-threshold": 85,
+    "interval": 5
+  },
+  "memory": {
+    "format": "\udb80\udf5b{used:0.1f}G",
+    "interval": 5,
+    "tooltip-format": "{used:0.1f} / {total:0.1f} GiB"
+  },
+  "cpu": {
+    "format": "\udb83\udee0{usage}%",
+    "interval": 5,
+    "on-click": "foot -e btop"
+  }
+}

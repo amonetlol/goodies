@@ -1,0 +1,50 @@
+{
+ "nome": "Miasma",
+ "slug": "miasma",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Miasma-Dark",
+ "icones": "Tela-circle-Miasma-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#5C5C3D",
+  "bg2": "#4B4B32",
+  "bg3": "#3D3D28",
+  "fg": "#F2F2E9",
+  "accent": "#CAD742",
+  "accent2": "#A9B240",
+  "muted": "#D1D1C3",
+  "urgent": "#EDBAB6",
+  "borda": "#7A7A5F"
+ },
+ "ansi": [
+  "#7A7A5F",
+  "#EDBAB6",
+  "#82DB70",
+  "#DDC478",
+  "#B1CAEC",
+  "#E8B6ED",
+  "#78D5DD",
+  "#D1D1C3",
+  "#B3B3A1",
+  "#EFC1BD",
+  "#8EDF7E",
+  "#E0CA86",
+  "#B9CFEE",
+  "#EABDEF",
+  "#86D9E0",
+  "#F2F2E9"
+ ],
+ "terminal": {
+  "bg": "#5C5C3D",
+  "fg": "#F2F2E9",
+  "cursor": "#CAD742",
+  "cursor_fg": "#24270C",
+  "selecao_bg": "#7D7D63",
+  "selecao_fg": "#F2F2E9"
+ },
+ "icones_base": "Tela-circle-yellow-dark",
+ "gtk_zip": "gtk/Adwaita-Miasma-Dark.zip",
+ "icones_zip": "icons/Tela-circle-Miasma-Dark.zip"
+}

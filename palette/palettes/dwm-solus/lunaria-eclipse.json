@@ -1,0 +1,47 @@
+{
+ "nome": "Lunaria Eclipse",
+ "slug": "lunaria-eclipse",
+ "rice": "dwm-solus",
+ "origem": "Gogh: Lunaria Eclipse",
+ "esquema": "dark",
+ "gtk": "Colloid-Dark-Nord",
+ "icones": "Colloid-Nord-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#323F46",
+  "fg": "#C9CDD7",
+  "accent": "#7D96B2",
+  "bg2": "#4B565C",
+  "urgent": "#BA9088"
+ },
+ "ansi": [
+  "#323F46",
+  "#83615B",
+  "#7F9781",
+  "#A69875",
+  "#53516F",
+  "#856880",
+  "#7D96B2",
+  "#C9CDD7",
+  "#3D4950",
+  "#BA9088",
+  "#BEDBC1",
+  "#F1DFB4",
+  "#767495",
+  "#BE9CB8",
+  "#BCDBFF",
+  "#DFE2ED"
+ ],
+ "terminal": {
+  "bg": "#323F46",
+  "fg": "#C9CDD7",
+  "cursor": "#C9CDD7",
+  "cursor_fg": "#323F46",
+  "selecao_bg": "#7D96B2",
+  "selecao_fg": "#323F46"
+ },
+ "icones_base": "Breeze",
+ "starship_template": "starship/dwm-solus-lunaria-eclipse.toml",
+ "gtk_zip": null,
+ "icones_zip": null
+}

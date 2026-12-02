@@ -1,0 +1,90 @@
+// waybar-07 — barra Nord em blocos (réplica de uma barra vertical, convertida para o topo)
+// Fonte: FiraCode Nerd Font (cópia em ./fonts)
+// Workspaces: river/tags. Em outro compositor troque por hyprland/workspaces,
+// sway/workspaces, niri/workspaces, dwl/tags... (as classes CSS equivalentes estão no style.css).
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "spacing": 4,
+  "margin": "0",
+
+  "modules-left":   ["custom/launcher", "custom/notification", "river/tags"],
+  "modules-center": ["clock"],
+  "modules-right":  ["battery", "group/audio", "network", "custom/power"],
+
+  "custom/launcher": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+
+  "custom/notification": {
+    // requer swaync; com dunst use "on-click": "dunstctl history-pop"
+    "exec": "swaync-client -swb",
+    "return-type": "json",
+    "format": "{icon}",
+    "format-icons": {
+      "notification": "",
+      "none": "",
+      "dnd-notification": "",
+      "dnd-none": ""
+    },
+    "on-click": "swaync-client -t -sw",
+    "on-click-right": "swaync-client -d -sw",
+    "escape": true
+  },
+
+  "river/tags": {
+    "num-tags": 9,
+    "tag-labels": ["", "", "", "", "", "", "", "", ""],
+    "hide-vacant": false
+  },
+
+  "clock": {
+    "interval": 5,
+    "format": "{:%H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+
+  "battery": {
+    "interval": 10,
+    "states": { "warning": 30, "critical": 15 },
+    "format": "{icon}",
+    "format-charging": "",
+    "format-icons": ["", "", "", "", ""],
+    "tooltip-format": "{capacity}% · {timeTo}"
+  },
+
+  "group/audio": {
+    "orientation": "horizontal",
+    "modules": ["pulseaudio/slider", "pulseaudio"]
+  },
+
+  "pulseaudio/slider": {
+    "min": 0,
+    "max": 100,
+    "orientation": "horizontal"
+  },
+
+  "pulseaudio": {
+    "format": "",
+    "format-muted": "󰋎",
+    "tooltip-format": "{desc} · {volume}%",
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click-right": "pavucontrol"
+  },
+
+  "network": {
+    "format-wifi": "",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰖪",
+    "tooltip-format": "{ifname} · {essid} · {ipaddr}"
+  },
+
+  "custom/power": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "wlogout"
+  }
+}

@@ -1,0 +1,60 @@
+/* waybar-08 — painel estilo Zorin/GNOME: barra transparente, blocos escuros */
+@define-color block  #252b2e;
+@define-color hover  #31393c;
+@define-color fg     #bbc3c8;
+@define-color dim    #5d6569;
+@define-color accent #9ebc8a;
+@define-color red    #ba706f;
+
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: transparent;
+  color: @fg;
+}
+
+/* blocos */
+#custom-dash, #tags, #clock, #status {
+  background: @block;
+}
+
+#custom-dash { padding: 0 22px; }
+#custom-dash:hover { background: @hover; }
+
+/* workspaces 1–5 */
+#tags { padding: 0 6px; }
+#tags button {
+  background: transparent;
+  color: @dim;
+  padding: 0 9px;
+}
+#tags button.occupied { color: @fg; }
+#tags button.focused  { color: @fg; background: @hover; box-shadow: inset 0 -2px @accent; }
+#tags button.urgent   { color: @red; }
+#tags button:hover    { background: @hover; }
+/* hyprland/sway/niri: #workspaces button.active / .focused / .empty */
+
+#clock { padding: 0 13px; }
+
+/* bloco de status à direita */
+#status { padding: 0 6px 0 14px; }
+#custom-layout { font-size: 20px; padding-right: 36px; }
+#network       { font-size: 16px; padding-right: 12px; }
+#pulseaudio    { font-size: 16px; padding-right: 10px; }
+#battery       { padding-right: 18px; }
+#battery       { letter-spacing: 1px; }
+#custom-power  { font-size: 15px; padding-right: 8px; }
+
+#battery.warning:not(.charging)  { color: #d7be7e; }
+#battery.critical:not(.charging) { color: @red; }
+#pulseaudio.muted, #network.disconnected { color: @dim; }
+
+tooltip { background: @block; border: 1px solid @hover; }
+tooltip label { color: @fg; }

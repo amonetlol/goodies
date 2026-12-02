@@ -1,0 +1,17 @@
+{
+  "name": "aura-dark",
+  "plugin": "vale-c.aura",
+  "mode": "dark",
+  "bg": "#15141b",
+  "panel": "#110f18",
+  "fg": "#cdccce",
+  "dim": "#2d2d2d",
+  "accent": "#61ffca",
+  "accent2": "#4fd1a5",
+  "border": "#000000",
+  "selected": "#29253c",
+  "red": "#ff6767",
+  "green": "#61ffca",
+  "yellow": "#ffca85",
+  "on_accent": "#15141b"
+}

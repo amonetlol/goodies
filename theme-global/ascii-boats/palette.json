@@ -1,0 +1,17 @@
+{
+  "name": "ascii-boats",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#0a4958",
+  "panel": "#115a65",
+  "fg": "#effcf9",
+  "dim": "#b8dad8",
+  "accent": "#dcf6e9",
+  "accent2": "#b4c9bf",
+  "border": "#4a888c",
+  "selected": "#246d73",
+  "red": "#ff8f8a",
+  "green": "#a8e6a1",
+  "yellow": "#ffd98a",
+  "on_accent": "#0a4958"
+}

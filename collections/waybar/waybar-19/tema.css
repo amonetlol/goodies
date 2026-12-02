@@ -1,0 +1,31 @@
+/* cores da waybar do mango — GERADO pelo mango-theme-apply (tema Whale). Todos os estilos importam este arquivo. */
+@define-color background #1a1e2a;
+@define-color foreground #eff1f5;
+@define-color accent #5eadfc;
+@define-color accent2 #00fbad;
+@define-color urgent #fa5ead;
+@define-color surface #242d42;
+@define-color surface2 #2e3850;
+@define-color muted #6a6f87;
+@define-color red #fa5ead;
+@define-color green #00fbad;
+@define-color yellow #ffdf5f;
+@define-color blue #5eadfc;
+@define-color purple #fa5ead;
+@define-color cyan #7fd6e8;
+@define-color orange #ffb86c;
+@define-color transparent rgba(0, 0, 0, 0);
+/* nomes da paleta Rosé Pine (alguns estilos HANCORE usam) */
+@define-color base #1a1e2a;
+@define-color overlay #2e3850;
+@define-color subtle #6a6f87;
+@define-color text #eff1f5;
+@define-color love #fa5ead;
+@define-color gold #ffdf5f;
+@define-color rose #ffb86c;
+@define-color pine #5eadfc;
+@define-color foam #7fd6e8;
+@define-color iris #fa5ead;
+@define-color highlightLow #242d42;
+@define-color highlightMed #2e3850;
+@define-color highlightHigh #6a6f87;

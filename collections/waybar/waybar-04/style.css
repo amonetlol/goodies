@@ -1,0 +1,69 @@
+/* waybar-04 — réplica de um rice Gentoo/river (paleta Rosé Pine) */
+@define-color bg     #221f2c;
+@define-color pill   #29263c;
+@define-color accent #c4a7e7;
+@define-color fg     #e0def4;
+@define-color muted  #5c5776;
+@define-color dim    #a990cb;
+@define-color urgent #eb6f92;
+
+* {
+  font-family: "FiraCode Nerd Font Propo", "FiraCode Nerd Font", monospace;
+  font-size: 13px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: @bg;
+  color: @accent;
+}
+
+.modules-left, .modules-center, .modules-right {
+  margin: 4px 3px;
+}
+
+/* pílulas */
+#custom-logo, #tags, #window,
+#temperature, #memory, #clock, #battery {
+  background: @pill;
+  border-radius: 8px;
+  padding: 0 12px;
+  margin: 0 3px;
+}
+
+#custom-logo {
+  font-size: 15px;
+  padding: 0 13px;
+}
+
+/* workspaces */
+#tags {
+  padding: 0 4px;
+}
+#tags button {
+  background: transparent;
+  color: @muted;
+  font-size: 15px;
+  padding: 0 8px;
+  border-radius: 6px;
+}
+#tags button.occupied { color: @fg; }
+#tags button.focused  { background: @accent; color: @bg; }
+#tags button.urgent   { color: @urgent; }
+#tags button:hover    { background: alpha(@accent, 0.25); }
+
+#window { color: @dim; }
+window#waybar.empty #window { background: transparent; }
+
+#temperature.critical,
+#battery.critical:not(.charging) { color: @urgent; }
+
+tooltip {
+  background: @pill;
+  border: 1px solid @accent;
+  border-radius: 8px;
+}
+tooltip label { color: @fg; }

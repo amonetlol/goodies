@@ -1,0 +1,41 @@
+{
+ "nome": "Nova",
+ "slug": "nova",
+ "rice": "i3",
+ "origem": "Gogh (gogh.website): Nova",
+ "esquema": "dark",
+ "gtk": "Colloid-Nova-Dark",
+ "icones": "Colloid-Nord-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3C4C55",
+  "bg2": "#33424A",
+  "bg3": "#556873",
+  "fg": "#C5D4DD",
+  "muted": "#899BA6",
+  "accent": "#7FC1CA",
+  "accent2": "#83AFE5",
+  "urgent": "#DF8C8C",
+  "orange": "#F2C38F"
+ },
+ "ansi": [
+  "#3C4C55",
+  "#83AFE5",
+  "#7FC1CA",
+  "#A8CE93",
+  "#83AFE5",
+  "#9A93E1",
+  "#F2C38F",
+  "#C5D4DD",
+  "#899BA6",
+  "#83AFE5",
+  "#7FC1CA",
+  "#A8CE93",
+  "#83AFE5",
+  "#9A93E1",
+  "#F2C38F",
+  "#556873"
+ ],
+ "gtk_zip": "gtk/Colloid-Nova-Dark.zip",
+ "icones_zip": null
+}

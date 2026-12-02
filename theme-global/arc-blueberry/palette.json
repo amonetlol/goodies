@@ -1,0 +1,17 @@
+{
+  "name": "arc-blueberry",
+  "plugin": "vale-c.arc-blueberry",
+  "mode": "dark",
+  "bg": "#0f121e",
+  "panel": "#1d202b",
+  "fg": "#bcc1dc",
+  "dim": "#7d8296",
+  "accent": "#506284",
+  "accent2": "#41506c",
+  "border": "#07080e",
+  "selected": "#35425a",
+  "red": "#e35535",
+  "green": "#3cec85",
+  "yellow": "#eacd61",
+  "on_accent": "#0f121e"
+}

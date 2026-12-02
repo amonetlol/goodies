@@ -1,0 +1,17 @@
+{
+  "name": "ktrz-monokai",
+  "plugin": "sasagar.ktrz-monokai",
+  "mode": "dark",
+  "bg": "#1e2123",
+  "panel": "#2b2e30",
+  "fg": "#f8f8f8",
+  "dim": "#8b9399",
+  "accent": "#2095f0",
+  "accent2": "#1a7ac4",
+  "border": "#3b3e41",
+  "selected": "#4c4e51",
+  "red": "#f92672",
+  "green": "#a6e22e",
+  "yellow": "#e6db74",
+  "on_accent": "#1e2123"
+}

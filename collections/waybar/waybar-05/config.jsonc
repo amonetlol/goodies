@@ -1,0 +1,76 @@
+// waybar-05 — réplica do rice "oryx@blockz" (Arch/river, tons sépia)
+// Fonte: FiraCode Nerd Font (cópia em ./fonts); o emoji do clima vem do fallback (Noto Color Emoji).
+// Não liste a fonte de emoji no CSS: ela tem glifos de dígitos e estraga os números.
+// Scripts: ./bin/weather.sh → copie para ~/.config/waybar/bin/
+// Feito para o river. Em outro compositor troque river/tags e river/window
+// (hyprland/workspaces, sway/workspaces, niri/workspaces, dwl/tags...).
+{
+  "layer": "top",
+  "position": "top",
+  "height": 28,
+  "spacing": 0,
+
+  "modules-left":   ["river/tags"],
+  "modules-center": ["river/window"],
+  "modules-right":  ["network", "pulseaudio", "pulseaudio#mic", "bluetooth", "battery", "custom/weather", "clock"],
+
+  "river/tags": {
+    "num-tags": 9,
+    "hide-vacant": false
+  },
+
+  "river/window": {
+    "format": "{}",
+    "max-length": 60
+  },
+
+  "network": {
+    "format-wifi": "{essid} ",
+    "format-ethernet": "{ifname} \udb80\ude00",
+    "format-disconnected": "offline \udb81\uddaa",
+    "tooltip-format": "{ifname} · {ipaddr} · {signalStrength}%"
+  },
+
+  "pulseaudio": {
+    "format": " {volume}%",
+    "format-muted": " muted",
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click-right": "pavucontrol"
+  },
+
+  "pulseaudio#mic": {
+    "format": "{format_source}",
+    "format-source": " {volume}%",
+    "format-source-muted": " muted",
+    "on-click": "pactl set-source-mute @DEFAULT_SOURCE@ toggle"
+  },
+
+  "bluetooth": {
+    "format": "{num_connections} ",
+    "format-disabled": "",
+    "tooltip-format-connected": "{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "on-click": "blueman-manager"
+  },
+
+  "battery": {
+    "interval": 10,
+    "states": { "warning": 30, "critical": 15 },
+    "format": "{capacity}% {icon}",
+    "format-charging": "{capacity}% ",
+    "format-plugged": "{capacity}% ",
+    "format-icons": ["", "", "", "", ""]
+  },
+
+  "custom/weather": {
+    "exec": "~/.config/waybar/bin/weather.sh",
+    "interval": 900,
+    "tooltip": false
+  },
+
+  "clock": {
+    "interval": 5,
+    "format": "{:%I:%M %p}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "synthwave-2077",
+  "plugin": "sachabigou.synthwave-2077",
+  "mode": "dark",
+  "bg": "#00060f",
+  "panel": "#08080c",
+  "fg": "#00ca7d",
+  "dim": "#02adf1",
+  "accent": "#00ad6b",
+  "accent2": "#008d57",
+  "border": "#0d3230",
+  "selected": "#251764",
+  "red": "#b95b5b",
+  "green": "#1f6dff",
+  "yellow": "#78786a",
+  "on_accent": "#00060f"
+}

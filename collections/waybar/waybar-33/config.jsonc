@@ -1,0 +1,93 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "spacing": 5,
+  "margin-top": 6,
+  "margin-left": 8,
+  "margin-right": 8,
+  "modules-left": [
+    "hyprland/workspaces",
+    "cpu",
+    "temperature",
+    "memory",
+    "custom/weather"
+  ],
+  "modules-center": [
+    "custom/menu",
+    "clock",
+    "custom/lock"
+  ],
+  "modules-right": [
+    "tray",
+    "battery",
+    "backlight",
+    "pulseaudio",
+    "custom/power"
+  ],
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "disable-scroll": false
+  },
+  "cpu": {
+    "format": "󰍛 {usage}%",
+    "interval": 3,
+    "on-click": "/home/pio/.config/hypr/bin/hypr-term -e btop"
+  },
+  "temperature": {
+    "format": " {temperatureC}°C"
+  },
+  "memory": {
+    "format": " {percentage}%",
+    "interval": 5,
+    "on-click": "/home/pio/.config/hypr/bin/hypr-term -e btop"
+  },
+  "custom/weather": {
+    "exec": "/home/pio/.config/hypr/bin/hypr-clima",
+    "return-type": "json",
+    "interval": 1800
+  },
+  "custom/menu": {
+    "format": "",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-launcher"
+  },
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%a %d/%m}"
+  },
+  "custom/lock": {
+    "format": "󰌾",
+    "on-click": "hyprlock"
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8,
+    "icons": {
+      "nm-applet": "/home/pio/.config/hypr/assets/network-tray-light.svg"
+    }
+  },
+  "battery": {
+    "format": "󰁹 {capacity}%"
+  },
+  "backlight": {
+    "format": "󰃠 {percent}%"
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 mudo",
+    "format-icons": {
+      "default": [
+        "󰕿",
+        "󰖀",
+        "󰕾"
+      ]
+    },
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "pwvucontrol"
+  },
+  "custom/power": {
+    "format": "",
+    "on-click": "/home/pio/.config/hypr/bin/hypr-powermenu"
+  }
+}

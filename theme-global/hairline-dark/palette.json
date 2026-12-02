@@ -1,0 +1,17 @@
+{
+  "name": "hairline-dark",
+  "plugin": "pcauhi.hairline-theme",
+  "mode": "dark",
+  "bg": "#141414",
+  "panel": "#222222",
+  "fg": "#d6d6d6",
+  "dim": "#8c8c8c",
+  "accent": "#e4e4e4",
+  "accent2": "#bababa",
+  "border": "#242424",
+  "selected": "#2f3b4a",
+  "red": "#e5534b",
+  "green": "#3fb27f",
+  "yellow": "#e2c08d",
+  "on_accent": "#141414"
+}

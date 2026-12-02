@@ -1,0 +1,17 @@
+{
+  "name": "retro-82",
+  "plugin": "hteariH/Gnomarchy themes/retro-82",
+  "mode": "dark",
+  "bg": "#110b1e",
+  "panel": "#241e30",
+  "fg": "#f2e8ff",
+  "dim": "#3d2b63",
+  "accent": "#f72585",
+  "accent2": "#ca1e6d",
+  "border": "#3d2b63",
+  "selected": "#3d2b63",
+  "red": "#ff3366",
+  "green": "#00f5d4",
+  "yellow": "#fee440",
+  "on_accent": "#110b1e"
+}

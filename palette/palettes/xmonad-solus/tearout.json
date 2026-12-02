@@ -1,0 +1,37 @@
+{
+ "nome": "Tearout",
+ "slug": "tearout",
+ "rice": "xmonad-solus",
+ "origem": "Gogh: Tearout",
+ "esquema": "dark",
+ "gtk": "Colloid-Tearout-Dark",
+ "icones": "Colloid-Tearout-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#34392D",
+  "fg": "#F4D2AE",
+  "accent": "#D7C483",
+  "bg2": "#75644F",
+  "urgent": "#CC967B"
+ },
+ "ansi": [
+  "#685742",
+  "#CC967B",
+  "#97976D",
+  "#6C9861",
+  "#B5955E",
+  "#C9A554",
+  "#D7C483",
+  "#B5955E",
+  "#75644F",
+  "#CC967B",
+  "#97976D",
+  "#6C9861",
+  "#B5955E",
+  "#C9A554",
+  "#D7C483",
+  "#B5955E"
+ ],
+ "gtk_zip": "gtk/Colloid-Tearout-Dark.zip",
+ "icones_zip": "icons/Colloid-Tearout-Dark.zip"
+}

@@ -1,0 +1,42 @@
+{
+ "nome": "Gruvbox Dark",
+ "slug": "gruvbox-dark",
+ "rice": "mango-cachyos",
+ "origem": "Mango compartilhado, revisão no NixOS",
+ "esquema": "dark",
+ "gtk": "Gruvbox-Dark-Medium-GruvboxDark",
+ "icones": "Gruvbox-Plus-Dark-GruvboxDark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3E3C3A",
+  "bg2": "#504B47",
+  "bg3": "#655D55",
+  "fg": "#EBDBB2",
+  "muted": "#928374",
+  "accent": "#FABD2F",
+  "accent2": "#8EC07C",
+  "urgent": "#FB4934",
+  "orange": "#FE8019"
+ },
+ "ansi": [
+  "#3E3C3A",
+  "#CC241D",
+  "#98971A",
+  "#D79921",
+  "#458588",
+  "#B16286",
+  "#689D6A",
+  "#A89984",
+  "#928374",
+  "#FB4934",
+  "#B8BB26",
+  "#FABD2F",
+  "#83A598",
+  "#D3869B",
+  "#8EC07C",
+  "#EBDBB2"
+ ],
+ "icones_base": "Gruvbox-Plus-Dark",
+ "gtk_zip": "gtk/Gruvbox-Dark-Medium-GruvboxDark.zip",
+ "icones_zip": "icons/Gruvbox-Plus-Dark-GruvboxDark.zip"
+}

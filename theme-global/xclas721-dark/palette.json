@@ -1,0 +1,17 @@
+{
+  "name": "xclas721-dark",
+  "plugin": "xclas721.xclas721-theme",
+  "mode": "dark",
+  "bg": "#002b36",
+  "panel": "#06343f",
+  "fg": "#e6e6e6",
+  "dim": "#b0c4c8",
+  "accent": "#19f9d8",
+  "accent2": "#14ccb1",
+  "border": "#002b36",
+  "selected": "#12616f",
+  "red": "#ff4f84",
+  "green": "#3df2b4",
+  "yellow": "#ffcc95",
+  "on_accent": "#002b36"
+}

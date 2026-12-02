@@ -1,0 +1,48 @@
+// waybar FULL (base shadowofdominance/swaydots) — GERADO pelo niri-theme-apply a partir do config.in.jsonc
+{
+  "layer": "top",
+  "position": "top",
+  "height": 42,
+  "margin-top": 6,
+  "margin-left": 10,
+  "margin-right": 10,
+  "spacing": 0,
+  "modules-left": ["hyprland/workspaces", "hyprland/window"],
+  "modules-center": ["custom/relogio"],
+  "modules-right": ["cpu", "memory", "custom/clima", "network", "tray", "wireplumber", "custom/power"],
+  "custom/clima": {"exec":"@HOME@/.config/hypr/bin/hypr-clima --nerd","return-type":"json","interval":1800},
+  "hyprland/workspaces": { "format": "{name}", "disable-scroll": false, "all-outputs": false },
+  "hyprland/window": { "format": "{title}", "max-length": 40, "tooltip": true },
+  "custom/relogio": {
+    "exec": "@HOME@/.config/hypr/bin/hypr-relogio '  %H:%M  •  %a, %d/%m'",
+    "return-type": "json",
+    "interval": 30,
+    "tooltip": true
+  },
+  "wireplumber": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "  mudo",
+    "format-icons": ["", "", ""],
+    "scroll-step": 5,
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol",
+    "tooltip-format": "{node_name}\nVolume: {volume}%"
+  },
+  "cpu": { "format": "  {usage}%", "interval": 2, "on-click": "@HOME@/.config/hypr/bin/hypr-term -e btop" },
+  "memory": {
+    "format": "  {percentage}%",
+    "tooltip-format": "{used:0.1f} GiB / {total:0.1f} GiB  ({percentage}%)\nSwap: {swapUsed:0.1f} / {swapTotal:0.1f} GiB",
+    "interval": 5,
+    "on-click": "@HOME@/.config/hypr/bin/hypr-term -e btop"
+  },
+  "network": {
+    "format-ethernet": "󰀂  {ipaddr}",
+    "format-wifi": "󰤨  {essid}",
+    "format-disconnected": "󰤮  sem rede",
+    "tooltip-format": "⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "interval": 3,
+    "on-click": "@HOME@/.config/hypr/bin/hypr-network"
+  },
+  "tray": { "icons": { "nm-applet": "@HOME@/.config/hypr/assets/network-tray-light.svg" }, "icon-size": 18, "spacing": 10, "show-passive-items": true },
+  "custom/power": { "format": "⏻", "tooltip-format": "Menu de energia", "on-click": "@HOME@/.config/hypr/bin/hypr-powermenu" }
+}

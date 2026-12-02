@@ -1,0 +1,50 @@
+{
+ "nome": "Ayu Mirage",
+ "slug": "ayu-mirage",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-AyuMirage-Dark",
+ "icones": "Tela-circle-AyuMirage-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D465C",
+  "bg2": "#32394B",
+  "bg3": "#282E3D",
+  "fg": "#E9EBF2",
+  "accent": "#D7B442",
+  "accent2": "#A9934A",
+  "muted": "#C3C7D1",
+  "urgent": "#E39891",
+  "borda": "#5F677A"
+ },
+ "ansi": [
+  "#5F677A",
+  "#E39891",
+  "#5ED147",
+  "#D1AF47",
+  "#89AEE1",
+  "#DB8DE2",
+  "#47C6D1",
+  "#C3C7D1",
+  "#A1A6B3",
+  "#E6A29C",
+  "#6ED659",
+  "#D6B759",
+  "#95B6E4",
+  "#DF98E5",
+  "#59CCD6",
+  "#E9EBF2"
+ ],
+ "terminal": {
+  "bg": "#3D465C",
+  "fg": "#E9EBF2",
+  "cursor": "#D7B442",
+  "cursor_fg": "#27200C",
+  "selecao_bg": "#636A7D",
+  "selecao_fg": "#E9EBF2"
+ },
+ "icones_base": "Tela-circle-yellow-dark",
+ "gtk_zip": "gtk/Adwaita-AyuMirage-Dark.zip",
+ "icones_zip": "icons/Tela-circle-AyuMirage-Dark.zip"
+}

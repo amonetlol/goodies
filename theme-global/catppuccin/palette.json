@@ -1,0 +1,17 @@
+{
+  "name": "catppuccin",
+  "plugin": "hteariH/Gnomarchy themes/catppuccin",
+  "mode": "dark",
+  "bg": "#1e1e2e",
+  "panel": "#45475a",
+  "fg": "#cdd6f4",
+  "dim": "#585b70",
+  "accent": "#cba6f7",
+  "accent2": "#a688ca",
+  "border": "#585b70",
+  "selected": "#585b70",
+  "red": "#f38ba8",
+  "green": "#a6e3a1",
+  "yellow": "#f9e2af",
+  "on_accent": "#1e1e2e"
+}

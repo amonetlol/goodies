@@ -27,3 +27,12 @@
 - [waybar-full-min](waybar-full-min/): waybar em faixa (base atrskv) para niri: workspaces só com número, clima pela cidade do IP (wttr.in), memória, CPU, volume, data "dom, 22/11", rede e energia. Preview: waybar-full-min.png.
 
 - [waybar-island](waybar-island/): a full-min em 3 ilhas (esquerda, centro e direita em cápsulas sobre fundo transparente). Preview: waybar-island.png.
+
+## Coleções e materiais de rice (consolidados em 2026-12-02)
+
+- [collections](collections/): coleção de waybars, rofis, polybars e starships com prévias (`assets/*.png`) e página `index.html` com abas.
+- [palette](palette/): paletas de cores, GTK e ícones recoloridos (zips em `gtk/` e `icons/`), variações de Nord, Frappé e Dracula, gerador de prévias e o guia de nomes (`GUIA-NOMENCLATURA.md`).
+- [rofi](rofi/): rofis do antigo repo rofi (launcher, clipboard/cliphist, wallpaper/wallset, grid). As fontes SF ficaram no repo [fonts](https://github.com/amonetlol/fonts) (`apple-fonts/`).
+- [theme-global](theme-global/): temas globais (mais de 150 esquemas de cor: ascii-*, catppuccin, gruvbox, everforest, github...).
+- [assets](assets/): temas e cursores zipados usados pelos scripts de rice (MacTahoe, Manhattan, Qogir-cursors, catppuccin mocha/frappé), vindos do antigo repo dot.
+- [wlogout-01](wlogout-01/): também instalado pelo `scripts/wlogout.sh` do repo [sh](https://github.com/amonetlol/sh) (cópia em `files/wlogout`).

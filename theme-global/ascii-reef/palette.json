@@ -1,0 +1,17 @@
+{
+  "name": "ascii-reef",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#0a3f5a",
+  "panel": "#0f4d6a",
+  "fg": "#effbff",
+  "dim": "#b5dce8",
+  "accent": "#ff8f9e",
+  "accent2": "#d17581",
+  "border": "#3d8aa2",
+  "selected": "#1d6a84",
+  "red": "#ff8f9e",
+  "green": "#8fe8b0",
+  "yellow": "#ffd23a",
+  "on_accent": "#0a3f5a"
+}

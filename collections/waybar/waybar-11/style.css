@@ -1,0 +1,66 @@
+/* paleta "oxocarbon/omarchy": pílulas pretas com aro claro */
+@define-color pill    #171717;
+@define-color ring    alpha(#ffffff, 0.38);
+@define-color outer   #2a2a2a;
+@define-color fg      #eceef2;
+@define-color dim     #8b8c90;
+@define-color ws-occ  #7b7b7d;
+@define-color ws-emp  #3d3d3e;
+@define-color ws-act  #d3d6d8;
+@define-color red     #ee5396;
+
+* {
+  font-family: "CaskaydiaMono Nerd Font Propo", "CaskaydiaMono Nerd Font", monospace;
+  font-size: 13px;
+  font-weight: bold;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: transparent;
+  color: @fg;
+}
+
+tooltip { background: @pill; border: 1px solid @ring; border-radius: 10px; }
+tooltip label { color: @fg; font-weight: normal; }
+
+#info, #workspaces, #system {
+  background: @pill;
+  border: 1px solid @ring;
+  box-shadow: 0 0 0 1px @outer;
+  border-radius: 999px;
+}
+
+#info   { padding: 0 12px; }
+#system { padding: 0 12px; }
+
+#custom-omarchy { font-size: 14px; padding-right: 14px; }
+#clock          { padding-right: 14px; }
+#custom-weather { padding-right: 14px; }
+#idle_inhibitor { padding-right: 14px; font-size: 14px; }
+#custom-voxtype { padding-right: 12px; font-size: 14px; }
+#custom-voxtype.recording { color: @red; }
+#custom-voxtype.idle { color: @dim; }
+#language { font-size: 12px; }
+
+/* workspaces: pílulas largas, ativa clara */
+#workspaces { padding: 2px; }
+#workspaces button {
+  background: @ws-occ;
+  color: @pill;
+  border-radius: 999px;
+  min-width: 42px;
+  padding: 0 2px;
+  margin: 0 1px;
+  font-size: 12px;
+}
+#workspaces button.empty  { background: @ws-emp; color: #67686b; }
+#workspaces button.active { background: @ws-act; color: @pill; }
+#workspaces button:hover  { background: #a0a0a2; }
+
+#bluetooth, #pulseaudio, #power-profiles-daemon, #network { padding: 0 9px; font-size: 14px; }
+#battery, #cpu { padding: 0 4px; }
+#battery.critical:not(.charging) { color: @red; }

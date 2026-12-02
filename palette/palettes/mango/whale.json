@@ -1,0 +1,52 @@
+{
+ "nome": "Whale",
+ "slug": "whale",
+ "rice": "mango",
+ "origem": "Mango compartilhado, adaptado ao Void local",
+ "esquema": "dark",
+ "gtk": "Colloid-Whale-Dark",
+ "icones": "Tela-circle-Whale-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#292F40",
+  "bg2": "#343E53",
+  "bg3": "#212633",
+  "fg": "#EFF1F5",
+  "accent": "#5EADFC",
+  "accent2": "#4B81BA",
+  "muted": "#CBCED4",
+  "urgent": "#FA5EAD",
+  "borda": "#535E76"
+ },
+ "ansi": [
+  "#292F40",
+  "#FA5EAD",
+  "#5EADFC",
+  "#FFDF5F",
+  "#5EADFC",
+  "#FA5EAD",
+  "#7FD6E8",
+  "#FFFFFF",
+  "#6A6F87",
+  "#FA5EAD",
+  "#8AC7FF",
+  "#FFDF5F",
+  "#5EADFC",
+  "#FA5EAD",
+  "#7FD6E8",
+  "#EFF1F5"
+ ],
+ "icones_base": "Tela-circle-dracula-dark",
+ "gtk_zip": "gtk/Colloid-Whale-Dark.zip",
+ "icones_zip": "icons/Tela-circle-Whale-Dark.zip",
+ "waybar": "whale",
+ "starship_template": "starship-mango-cachyos.toml",
+ "terminal": {
+  "bg": "#292F40",
+  "fg": "#EFF1F5",
+  "cursor": "#EFF1F5",
+  "cursor_fg": "#292F40",
+  "selecao_bg": "#5EADFC",
+  "selecao_fg": "#292F40"
+ }
+}

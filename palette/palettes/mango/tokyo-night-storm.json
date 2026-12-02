@@ -1,0 +1,53 @@
+{
+ "nome": "Tokyo Night Storm",
+ "slug": "tokyo-night-storm",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-TokyoNightStorm-Dark",
+ "icones": "Colloid-TokyoNightStorm-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D435C",
+  "bg2": "#32374B",
+  "bg3": "#282C3D",
+  "fg": "#E9EAF2",
+  "accent": "#B0A7EC",
+  "accent2": "#8E89C1",
+  "muted": "#C3C5D1",
+  "urgent": "#E2948D",
+  "borda": "#5F647A"
+ },
+ "ansi": [
+  "#5F647A",
+  "#E2948D",
+  "#5ED147",
+  "#D1AF47",
+  "#85ABE0",
+  "#DA89E1",
+  "#47C6D1",
+  "#C3C5D1",
+  "#A1A4B3",
+  "#E59F98",
+  "#6ED659",
+  "#D6B759",
+  "#91B3E3",
+  "#DE95E4",
+  "#59CCD6",
+  "#E9EAF2"
+ ],
+ "terminal": {
+  "bg": "#3D435C",
+  "fg": "#E9EAF2",
+  "cursor": "#B0A7EC",
+  "cursor_fg": "#201E2A",
+  "selecao_bg": "#63687D",
+  "selecao_fg": "#E9EAF2"
+ },
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Adwaita-TokyoNightStorm-Dark.zip",
+ "icones_zip": "icons/Colloid-TokyoNightStorm-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

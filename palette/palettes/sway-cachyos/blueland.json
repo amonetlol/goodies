@@ -1,0 +1,39 @@
+{
+ "nome": "Blueland",
+ "slug": "blueland",
+ "rice": "sway-cachyos",
+ "origem": "Gogh: Blueland",
+ "esquema": "dark",
+ "gtk": "catppuccin-mocha-blue-standard+default",
+ "icones": "Shiny-Dark-Icons",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#1e1e2e",
+  "bg2": "#181825",
+  "fg": "#cdd6f4",
+  "accent": "#89b4fa",
+  "accent2": "#b4befe",
+  "urgent": "#f38ba8"
+ },
+ "ansi": [
+  "#45475a",
+  "#f38ba8",
+  "#a6e3a1",
+  "#f9e2af",
+  "#89b4fa",
+  "#f5c2e7",
+  "#94e2d5",
+  "#bac2de",
+  "#585b70",
+  "#f38ba8",
+  "#a6e3a1",
+  "#f9e2af",
+  "#89b4fa",
+  "#f5c2e7",
+  "#94e2d5",
+  "#a6adc8"
+ ],
+ "icones_base": "Breeze e Breeze Dark",
+ "gtk_zip": "gtk/catppuccin-mocha-blue-standard+default.zip",
+ "icones_zip": "icons/Shiny-Dark-Icons.zip"
+}

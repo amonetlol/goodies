@@ -1,0 +1,55 @@
+{
+ "nome": "Hinterlands",
+ "slug": "hinterlands",
+ "rice": "mango",
+ "origem": "Mango compartilhado, adaptado ao Void local",
+ "esquema": "dark",
+ "gtk": "Colloid-Hinterlands-Dark",
+ "icones": "Colloid-Hinterlands-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#303030",
+  "bg2": "#3C3C3C",
+  "bg3": "#262626",
+  "fg": "#FFFFFF",
+  "accent": "#A0A0A0",
+  "accent2": "#797979",
+  "muted": "#DADADA",
+  "urgent": "#FFFFFF",
+  "borda": "#5C5C5C"
+ },
+ "ansi": [
+  "#303030",
+  "#7C7C7C",
+  "#8B8B8B",
+  "#A0A0A0",
+  "#686868",
+  "#747474",
+  "#868686",
+  "#B9B9B9",
+  "#525252",
+  "#7C7C7C",
+  "#8B8B8B",
+  "#A0A0A0",
+  "#686868",
+  "#747474",
+  "#868686",
+  "#FFFFFF"
+ ],
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Colloid-Hinterlands-Dark.zip",
+ "icones_zip": "icons/Colloid-Hinterlands-Dark.zip",
+ "waybar": "hinterlands",
+ "starship_template": "starship-mango-cachyos.toml",
+ "terminal": {
+  "bg": "#303030",
+  "fg": "#FFFFFF",
+  "cursor": "#FFFFFF",
+  "cursor_fg": "#303030",
+  "selecao_bg": "#A0A0A0",
+  "selecao_fg": "#303030"
+ },
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

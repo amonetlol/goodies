@@ -1,0 +1,59 @@
+// waybar FULL-MIN (base atrskv/dotfiles) — GERADO pelo niri-theme-apply a partir do config.in.jsonc
+{
+  "layer": "top",
+  "position": "top",
+  "height": 44,
+  "spacing": 0,
+  "margin-top": 13,
+  "margin-bottom": 0,
+  "margin-left": 13,
+  "margin-right": 13,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["custom/clima", "cpu", "memory"],
+  "modules-right": ["wireplumber", "custom/relogio", "network", "custom/powermenu"],
+  "hyprland/workspaces": {
+    "format": "{name}"
+  },
+  "custom/clima": {
+    "exec": "@HOME@/.config/hypr/bin/hypr-clima",
+    "return-type": "json",
+    "interval": 900,
+    "tooltip": true
+  },
+  "memory": {
+    "interval": 2,
+    "format": "<span foreground='@ACCENT@'>\uefc5</span> <span foreground='@FG@'>{percentage}%</span>",
+    "tooltip-format": "{used:0.1f} GiB / {total:0.1f} GiB ({percentage}%)"
+  },
+  "cpu": {
+    "interval": 2,
+    "format": "<span foreground='@ACCENT@'>\uf2db</span> <span foreground='@FG@'>{usage}%</span>",
+    "tooltip-format": "Carga: {load}\nUso: {usage}%"
+  },
+  "wireplumber": {
+    "format": "{icon} <span foreground='@FG@'>{volume}%</span>",
+    "format-muted": "\udb81\udd81",
+    "on-click": "command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol",
+    "scroll-step": 5,
+    "max-volume": 100,
+    "format-icons": ["\uf026", "\uf027", "\uf028"]
+  },
+  "custom/relogio": {
+    "exec": "@HOME@/.config/hypr/bin/hypr-relogio '%a, %d/%m  %H:%M'",
+    "return-type": "json",
+    "interval": 30,
+    "tooltip": true
+  },
+  "network": {
+    "format-ethernet": "󰀂",
+    "format-wifi": " ",
+    "format-disconnected": "<span foreground='@URGENT@'>󰖪</span>",
+    "tooltip-format": "{ipaddr}",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-network"
+  },
+  "custom/powermenu": {
+    "format": "\u23fb",
+    "on-click": "@HOME@/.config/hypr/bin/hypr-powermenu",
+    "tooltip": false
+  }
+}

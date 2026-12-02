@@ -1,0 +1,260 @@
+// waybar - Arara — mango (ORCA). Origem: HANCORE-linux/waybar-themes V1.4b
+{
+  "reload_style_on_change": true,
+  "exclusive": true,
+  "position": "top",
+  "spacing": 0,
+  "height": 0,
+  "margin-top": 0,
+  "margin-bottom": 0,
+  "margin-right": 0,
+  "maring-left": 0,
+  "modules-left": [
+    "group/left1",
+    "group/left2",
+    "group/left3"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "group/right1",
+    "group/right"
+  ],
+  "group/left1": {
+    "orientation": "inherit",
+    "modules": [
+      "custom/logo"
+    ]
+  },
+  "group/left2": {
+    "orientation": "inherit",
+    "modules": [
+      "mango/workspaces"
+    ]
+  },
+  "group/left3": {
+    "orientation": "inherit",
+    "modules": [
+      "group/tray-expander2"
+    ]
+  },
+  "group/right1": {
+    "orientation": "inherit",
+    "modules": [
+      "group/tray-expander"
+    ]
+  },
+  "group/right": {
+    "orientation": "inherit",
+    "modules": [
+      "pulseaudio",
+      "memory",
+      "cpu",
+      "battery"
+    ]
+  },
+  "mango/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "default": "󰝥",
+      "active": "",
+      "empty": ""
+    },
+    "tag-filter": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "on-click": "activate",
+    "on-click-right": "toggle",
+    "overview-label": "󰕰",
+    "current-only": true
+  },
+  "custom/logo": {
+    "format": "{}",
+    "exec": "cat $HOME/.config/mango/logo",
+    "interval": "once",
+    "tooltip": true,
+    "tooltip-format": "menu de apps · botão direito: energia",
+    "on-click": "$HOME/.config/mango/bin/mango-launcher",
+    "on-click-right": "$HOME/.config/mango/bin/mango-powermenu"
+  },
+  "cpu": {
+    "interval": 5,
+    "format": "cpu {usage}%",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e btop"
+  },
+  "memory": {
+    "interval": 5,
+    "format": "mem {used:0.1f}G",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e btop"
+  },
+  "clock": {
+    "format": "{:L%a %d  󰥔 %H:%M}",
+    "format-alt": "{:L%d %B W%V %Y}",
+    "tooltip-format": "<span>{calendar}</span>",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 3,
+      "on-click-right": "mode",
+      "format": {
+        "month": "<span color='#ffead3'><b>{}</b></span>",
+        "weekdays": "<span color='#ffcc66'><b>{}</b></span>",
+        "today": "<span color='#ff6699'><b>{}</b></span>"
+      }
+    },
+    "locale": "pt_BR.UTF-8",
+    "interval": 60
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+    "tooltip": true,
+    "format-icons": {
+      "performance": "",
+      "balanced": "",
+      "power-saver": ""
+    }
+  },
+  "network": {
+    "format-icons": [
+      "󰤯",
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"
+    ],
+    "format": "{icon}",
+    "format-wifi": "{icon}",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤮",
+    "tooltip-format-wifi": "{essid} ({frequency} GHz)\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-ethernet": "⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-disconnected": "Disconnected",
+    "interval": 3,
+    "spacing": 1,
+    "on-click": "$HOME/.config/mango/bin/mango-network"
+  },
+  "battery": {
+    "format": "bat {capacity}%",
+    "format-discharging": "bat {capacity}%",
+    "format-charging": "bat {capacity}%",
+    "format-plugged": "bat_p {capacity}%",
+    "format-icons": {
+      "charging": [
+        "󰢜",
+        "󰂆",
+        "󰂇",
+        "󰂈",
+        "󰢝",
+        "󰂉",
+        "󰢞",
+        "󰂊",
+        "󰂋",
+        "󰂅"
+      ],
+      "default": [
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ]
+    },
+    "format-full": "bat_f {capacity}%",
+    "tooltip-format-discharging": "{power:>1.0f}W↓ {capacity}%\n {timeTo}",
+    "tooltip-format-charging": "{power:>1.0f}W↑ {capacity}%\n {timeTo}",
+    "interval": 5,
+    "on-click": "$HOME/.config/mango/bin/mango-powermenu",
+    "states": {
+      "warning": 20,
+      "critical": 10
+    }
+  },
+  "bluetooth": {
+    "format": "",
+    "format-disabled": "󰂲",
+    "format-connected": "",
+    "tooltip-format": "Devices connected: {num_connections}",
+    "on-click": "blueman-manager"
+  },
+  "pulseaudio": {
+    "format": "vol {volume}%",
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "tooltip-format": "Playing at {volume}%",
+    "scroll-step": 5,
+    "format-muted": "",
+    "format-icons": {
+      "headphone": "",
+      "headset": "",
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    }
+  },
+  "backlight": {
+    "device": "intel_backlight",
+    "rotate": 0,
+    "format": "{icon}",
+    "tooltip-format": "🌕 {percent}%",
+    "format-icons": [
+      "󰃜",
+      "󰃝",
+      "󰃞",
+      "󰃟",
+      "󰃠"
+    ]
+  },
+  "group/tray-expander": {
+    "orientation": "inherit",
+    "drawer": {
+      "transition-duration": 600,
+      "children-class": "tray-group-item"
+    },
+    "modules": [
+      "custom/expand-icon",
+      "tray"
+    ]
+  },
+  "custom/expand-icon": {
+    "format": "",
+    "tooltip": false
+  },
+  "tray": {
+    "icon-size": 11,
+    "spacing": 5
+  },
+  "group/tray-expander2": {
+    "orientation": "inherit",
+    "drawer": {
+      "transition-duration": 600,
+      "children-class": "tray-group-item",
+      "transition-left-to-right": true
+    },
+    "modules": [
+      "custom/expand-icon2",
+      "backlight",
+      "bluetooth",
+      "power-profiles-daemon",
+      "network"
+    ]
+  },
+  "custom/expand-icon2": {
+    "format": "",
+    "tooltip": false
+  }
+}

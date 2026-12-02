@@ -1,0 +1,41 @@
+{
+ "nome": "Charcoal Light",
+ "slug": "charcoal-light",
+ "rice": "i3",
+ "origem": "Gogh (gogh.website): Charcoal Light",
+ "esquema": "light",
+ "gtk": "Gruvbox-Light",
+ "icones": "Tela-circle-brown-light",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#CABDA0",
+  "bg2": "#BCAD8C",
+  "bg3": "#AE9E7B",
+  "fg": "#382E1B",
+  "muted": "#645538",
+  "accent": "#645538",
+  "accent2": "#251E0F",
+  "urgent": "#9C3D2A",
+  "orange": "#7A5A2A"
+ },
+ "ansi": [
+  "#CABDA0",
+  "#382E1B",
+  "#110E06",
+  "#110E06",
+  "#251E0F",
+  "#382E1B",
+  "#110E06",
+  "#382E1B",
+  "#645538",
+  "#382E1B",
+  "#110E06",
+  "#110E06",
+  "#251E0F",
+  "#382E1B",
+  "#110E06",
+  "#BCAD8C"
+ ],
+ "gtk_zip": null,
+ "icones_zip": "icons/Tela-circle-brown.zip"
+}

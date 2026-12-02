@@ -1,0 +1,17 @@
+{
+  "name": "ascii-moon",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#0b1933",
+  "panel": "#152b49",
+  "fg": "#f0f5fc",
+  "dim": "#b6c9de",
+  "accent": "#c8deef",
+  "accent2": "#a4b6c3",
+  "border": "#455e7e",
+  "selected": "#2b4162",
+  "red": "#ff9aa8",
+  "green": "#a8e6b8",
+  "yellow": "#ffe39a",
+  "on_accent": "#0b1933"
+}

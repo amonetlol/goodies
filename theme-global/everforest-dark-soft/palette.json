@@ -1,0 +1,17 @@
+{
+  "name": "everforest-dark-soft",
+  "plugin": "ivo922.everforest-theme",
+  "mode": "dark",
+  "bg": "#333c43",
+  "panel": "#3a464c",
+  "fg": "#d3c6aa",
+  "dim": "#b8c0bb",
+  "accent": "#a7c080",
+  "accent2": "#889d68",
+  "border": "#555f66",
+  "selected": "#5c3f4f",
+  "red": "#e67e80",
+  "green": "#a7c080",
+  "yellow": "#dbbc7f",
+  "on_accent": "#333c43"
+}

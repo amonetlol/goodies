@@ -1,0 +1,39 @@
+{
+ "nome": "Ayu Mirage",
+ "slug": "ayu-mirage",
+ "rice": "sway-cachyos",
+ "origem": "Gogh: Ayu Mirage",
+ "esquema": "dark",
+ "gtk": "Colloid-AyuMirage-Dark",
+ "icones": "Colloid-AyuMirage-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#1F2430",
+  "bg2": "#2A3040",
+  "fg": "#CCCAC2",
+  "accent": "#73D0FF",
+  "accent2": "#95E6CB",
+  "urgent": "#F28779"
+ },
+ "ansi": [
+  "#171B24",
+  "#ED8274",
+  "#87D96C",
+  "#FACC6E",
+  "#6DCBFA",
+  "#DABAFA",
+  "#90E1C6",
+  "#C7C7C7",
+  "#686868",
+  "#F28779",
+  "#D5FF80",
+  "#FFD173",
+  "#73D0FF",
+  "#DFBFFF",
+  "#95E6CB",
+  "#FFFFFF"
+ ],
+ "icones_base": "Colloid-Teal-Dark",
+ "gtk_zip": "gtk/Colloid-AyuMirage-Dark.zip",
+ "icones_zip": "icons/Colloid-AyuMirage-Dark.zip"
+}

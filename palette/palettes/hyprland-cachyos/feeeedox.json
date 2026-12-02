@@ -1,0 +1,39 @@
+{
+ "nome": "Feeeedox",
+ "slug": "feeeedox",
+ "rice": "hyprland-cachyos",
+ "origem": "Gogh: Feeeedox",
+ "esquema": "dark",
+ "gtk": "Colloid-Feeeedox-Dark",
+ "icones": "Colloid-Feeeedox-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#111318",
+  "bg2": "#2f3036",
+  "fg": "#e2e2e9",
+  "accent": "#abc7ff",
+  "accent2": "#bfc6dc",
+  "urgent": "#ffb4ab"
+ },
+ "ansi": [
+  "#111318",
+  "#ffb4ab",
+  "#a8d5a2",
+  "#e8c97c",
+  "#abc7ff",
+  "#d4bfff",
+  "#8dd5db",
+  "#e2e2e9",
+  "#5d6067",
+  "#ffb4ab",
+  "#a8d5a2",
+  "#e8c97c",
+  "#abc7ff",
+  "#d4bfff",
+  "#8dd5db",
+  "#ffffff"
+ ],
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Colloid-Feeeedox-Dark.zip",
+ "icones_zip": "icons/Colloid-Feeeedox-Dark.zip"
+}

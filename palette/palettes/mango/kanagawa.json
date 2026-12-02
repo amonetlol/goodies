@@ -1,0 +1,49 @@
+{
+ "nome": "Kanagawa",
+ "slug": "kanagawa",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Kanagawa-Dark",
+ "icones": "Papirus-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D3D5C",
+  "bg2": "#32324B",
+  "bg3": "#28283D",
+  "fg": "#E9E9F2",
+  "accent": "#E6C384",
+  "accent2": "#B39B78",
+  "muted": "#C3C3D1",
+  "urgent": "#E08C85",
+  "borda": "#5F5F7A"
+ },
+ "ansi": [
+  "#5F5F7A",
+  "#E08C85",
+  "#5ED147",
+  "#D1AF47",
+  "#7CA5DE",
+  "#D781DF",
+  "#47C6D1",
+  "#C3C3D1",
+  "#A1A1B3",
+  "#E39891",
+  "#6ED659",
+  "#D6B759",
+  "#89AEE1",
+  "#DB8EE2",
+  "#59CCD6",
+  "#E9E9F2"
+ ],
+ "terminal": {
+  "bg": "#3D3D5C",
+  "fg": "#E9E9F2",
+  "cursor": "#E6C384",
+  "cursor_fg": "#292318",
+  "selecao_bg": "#63637D",
+  "selecao_fg": "#E9E9F2"
+ },
+ "gtk_zip": "gtk/Adwaita-Kanagawa-Dark.zip",
+ "icones_zip": null
+}

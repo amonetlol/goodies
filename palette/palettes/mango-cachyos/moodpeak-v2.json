@@ -1,0 +1,45 @@
+{
+ "nome": "Moodpeak V2",
+ "slug": "moodpeak-v2",
+ "rice": "mango-cachyos",
+ "origem": "Mango compartilhado, revisão no NixOS",
+ "esquema": "dark",
+ "gtk": "Colloid-MoodpeakV2-Dark",
+ "icones": "Colloid-MoodpeakV2-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#282D35",
+  "bg2": "#323943",
+  "bg3": "#3C4552",
+  "fg": "#E0E6ED",
+  "muted": "#6B7385",
+  "accent": "#4ECDC4",
+  "accent2": "#B388EB",
+  "urgent": "#FF7B92",
+  "orange": "#FF9EAD"
+ },
+ "ansi": [
+  "#282D35",
+  "#FF7B92",
+  "#4ECDC4",
+  "#82EEFF",
+  "#6A85FF",
+  "#B388EB",
+  "#C9AFF0",
+  "#D1D7E0",
+  "#3D4455",
+  "#FF9EAD",
+  "#82EEFF",
+  "#B388EB",
+  "#96AAFF",
+  "#D1B3FF",
+  "#A5F5FF",
+  "#EFEDF2"
+ ],
+ "icones_base": "Colloid-Teal-Dark",
+ "gtk_zip": "gtk/Colloid-MoodpeakV2-Dark.zip",
+ "icones_zip": "icons/Colloid-MoodpeakV2-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

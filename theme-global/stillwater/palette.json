@@ -1,0 +1,17 @@
+{
+  "name": "stillwater",
+  "plugin": "heath0xff.stillwater",
+  "mode": "dark",
+  "bg": "#1f222e",
+  "panel": "#2b303f",
+  "fg": "#dfe3ed",
+  "dim": "#9da5bf",
+  "accent": "#74cde2",
+  "accent2": "#5fa8b9",
+  "border": "#464d66",
+  "selected": "#464d66",
+  "red": "#ec7368",
+  "green": "#70d689",
+  "yellow": "#eec96e",
+  "on_accent": "#1f222e"
+}

@@ -1,0 +1,41 @@
+{
+ "nome": "Elic",
+ "slug": "elic",
+ "rice": "i3",
+ "origem": "Gogh (gogh.website): Elic",
+ "esquema": "dark",
+ "gtk": "Colloid-Elic-Dark",
+ "icones": "Colloid-Yellow-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#4A453E",
+  "bg2": "#3A3631",
+  "bg3": "#5D5850",
+  "fg": "#F2F2F2",
+  "muted": "#A39C90",
+  "accent": "#FFC005",
+  "accent2": "#2AA7E7",
+  "urgent": "#E1321A",
+  "orange": "#FF361E"
+ },
+ "ansi": [
+  "#303030",
+  "#E1321A",
+  "#6AB017",
+  "#FFC005",
+  "#729FCF",
+  "#EC0048",
+  "#F2F2F2",
+  "#2AA7E7",
+  "#5D5D5D",
+  "#FF361E",
+  "#7BC91F",
+  "#FFD00A",
+  "#0071FF",
+  "#FF1D62",
+  "#4BB8FD",
+  "#A020F0"
+ ],
+ "gtk_zip": "gtk/Colloid-Elic-Dark.zip",
+ "icones_zip": "icons/Colloid-Yellow-Dark.zip"
+}

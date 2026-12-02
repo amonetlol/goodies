@@ -1,0 +1,17 @@
+{
+  "name": "miasma",
+  "plugin": "hteariH/Gnomarchy themes/miasma",
+  "mode": "dark",
+  "bg": "#222222",
+  "panel": "#1c1c1c",
+  "fg": "#c2c2b0",
+  "dim": "#4a4a40",
+  "accent": "#78824b",
+  "accent2": "#626a3d",
+  "border": "#4a4a40",
+  "selected": "#4a4a40",
+  "red": "#b36d43",
+  "green": "#78824b",
+  "yellow": "#bb974c",
+  "on_accent": "#222222"
+}

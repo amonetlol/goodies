@@ -1,0 +1,17 @@
+{
+  "name": "ethereal",
+  "plugin": "hteariH/Gnomarchy themes/ethereal",
+  "mode": "dark",
+  "bg": "#120e1f",
+  "panel": "#181329",
+  "fg": "#e6dcf5",
+  "dim": "#3a2d59",
+  "accent": "#b388ff",
+  "accent2": "#926fd1",
+  "border": "#3a2d59",
+  "selected": "#3a2d59",
+  "red": "#ff6b9d",
+  "green": "#6be5b8",
+  "yellow": "#ffe082",
+  "on_accent": "#120e1f"
+}

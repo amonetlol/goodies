@@ -1,0 +1,45 @@
+{
+ "nome": "Oxocarbon Dark",
+ "slug": "oxocarbon-dark",
+ "rice": "mango-cachyos",
+ "origem": "Mango compartilhado, revisão no NixOS",
+ "esquema": "dark",
+ "gtk": "Colloid-OxocarbonDark-Dark",
+ "icones": "Colloid-OxocarbonDark-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#303030",
+  "bg2": "#404040",
+  "bg3": "#535353",
+  "fg": "#F2F4F8",
+  "muted": "#838486",
+  "accent": "#33B1FF",
+  "accent2": "#BE95FF",
+  "urgent": "#EE5396",
+  "orange": "#78A9FF"
+ },
+ "ansi": [
+  "#303030",
+  "#3DDBD9",
+  "#33B1FF",
+  "#EE5396",
+  "#42BE65",
+  "#BE95FF",
+  "#FF7EB6",
+  "#F2F4F8",
+  "#525252",
+  "#78A9FF",
+  "#FF7EB6",
+  "#BE95FF",
+  "#DDE1E6",
+  "#FFFFFF",
+  "#82CFFF",
+  "#08BDBA"
+ ],
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Colloid-OxocarbonDark-Dark.zip",
+ "icones_zip": "icons/Colloid-OxocarbonDark-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

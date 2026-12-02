@@ -1,0 +1,154 @@
+{
+   "custom/logo": {
+      "format": " \uf785 ",
+      "interval": "once",
+      "tooltip": false
+   },
+   "custom/separator": {
+      "format": "::",
+      "interval": "once",
+      "tooltip": false
+   },
+   "dwl/tags": {
+      "num-tags": 5, 
+      "tag-labels": [ " 1 " , " 2 ", " 3 ", " 4 ", " 5 " ]
+   },
+   "wlr/workspaces": {
+      "format": "{name}",
+      "sort-by-number": true,
+      "on-click": "activate"
+   },
+
+   "clock": {
+      "interval": 60,
+      "format": " {:%a %b %d %H:%M} ",
+      "tooltip-format": "<tt><big>{calendar}</big></tt>",
+      "calendar": {
+         "mode": "month",
+         "format": {
+            "months":   "<span color='#ffead3'>{}</span>",
+            "days":     "<span color='#eeeeee'>{}</span>",
+            "weeks":    "<span color='#99ffdd'><b>W{}</b></span>",
+            "weekdays": "<span color='#ffcc66'><b>{}</b></span>",
+            "today":    "<span color='#ff6699'><b>{}</b></span>"
+         }
+      }
+   },
+   "custom/weather": {
+      "exec": "~/.local/bin/wb-weather3.py",
+      "return-type": "json",
+      "format": " {}",
+      "tooltip": true,
+      "interval": 900
+   },
+
+   "cpu": {
+      "interval": 5,
+      "format": "\uf2db {usage}%",
+      "tooltip": true,
+      "on-click-right": "$TERM -e sh -c 'top'"
+   },
+   "memory": {
+      "format": "\uf538 {}%"
+   },
+   "pulseaudio": {
+      "scroll-steps": 5,
+      "format": "{icon} {volume}%",
+      "format-muted": "\uf6a9 --",
+      "format-bluetooth": "{icon} {volume}% (\uf294)",
+      "format-icons": {
+         "headphone": "\uf025",
+         "phone": "\uf095",
+         "default": [ "\uf026", "\uf027", "\uf028" ]
+      },
+      "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+      "on-click-right": "$TERM -e pulsemixer"
+   },
+   "wireplumber": {
+      "scroll-steps": 5,
+      "format": "{icon} {volume}%",
+      "format-muted": "\uf6a9 --",
+      "format-bluetooth": "{icon} {volume}% (\uf294)",
+      "format-icons": {
+         "headphone": "\uf025",
+         "phone": "\uf095",
+         "default": [ "\uf026", "\uf027", "\uf028" ]
+      },
+      "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+      "on-click-right": "$TERM -e pulsemixer"
+   },
+   "network": {
+      "format-wifi": "\uf1eb {essid}",
+      "format-disconnected": "-no-network-",
+      "tooltip-format-wifi": "{ifname} - ({signalStrength}%)\nIP - {ipaddr}",
+      "on-click-right": "$TERM -e impala"
+   },
+   "bluetooth": {
+      "format": "\uf294 {status}",
+      "format-connected": "\uf294 {num_connections}",
+      "tooltip-format-connected": "connections:\n{device_enumerate}",
+      "tooltip-format-enumerate-connected-battery": "{device_alias} - {device_battery_percentage}%",
+      "on-click-right": "$TERM -e bluetui"
+   },
+   "battery": {
+      "interval": 30,
+      "states": {
+         "warning": 30,
+         "critical": 15
+      },
+      "format": "{icon} {capacity}%",
+      "format-icons": [ "\uf244", "\uf243", "\uf242", "\uf241", "\uf240" ],
+      "format-charging": "\ue55b {capacity}%",
+      "format-full": "\uf1e6 {capacity}%",
+      "tooltip-format": "{timeTo}"
+   },
+   "idle_inhibitor": {
+      "format": "{icon}",
+      "format-icons": {
+         "activated": " \uf06e ",
+         "deactivated": " \uf070 "
+      }
+   },
+   "custom/pkg-updates": {
+      "exec": "~/.local/bin/wb-pkg-updates.sh",
+      "on-click-right": "~/.local/bin/wb-pkg-updates.sh",
+      "interval": 3600,
+      "return-type": "json",
+      "format": "{icon} {0}",
+      "format-icons": {
+         "has-updates": "\uf2f1",
+         "updated": "\uf00c"
+      }
+   },
+   "tray": {
+      "spacing": 10
+   },
+   "group/power-menu": {
+      "orientation": "horizontal",
+      "drawer": {
+         "children-class": "not-logo",
+         "transition-left-to-right": false,
+         "click-to-reveal": false 
+      },
+      "modules": [ "custom/power", "custom/logout", "custom/lock", "custom/suspend"]
+   },
+   "custom/power": {
+      "format": " \uf011 ",
+      "tooltip": false
+   },
+   "custom/logout": {
+      "format": " \uf08b ",
+      "tooltip": false,
+      "on-click": "simplewc-msg --action quit"
+   },
+   "custom/suspend": {
+      "format": " \uf186 ",
+      "tooltip": false,
+      "on-click": "systemctl suspend"
+   },
+   "custom/lock": {
+      "format": " \uf023 ",
+      "tooltip": false,
+      "on-click": "sleep 1 && loginctl lock-session"
+   }
+}

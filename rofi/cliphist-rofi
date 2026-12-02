@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+
+# This script is needed to get the clipboard history from cliphist and display it in rofi with thumbnails for image items. When an item is selected, it is decoded and copied to the clipboard using wl-copy.
+
+thumbnail_dir="${XDG_CACHE_HOME:-$HOME/.cache}/cliphist/thumbnails"
+cliphist_list=$(cliphist list)
+THEME='$HOME/.config/rofi/clipboard.rasi'
+
+if [ -z "$cliphist_list" ]; then
+    exit 0
+fi
+
+[ -d "$thumbnail_dir" ] || mkdir -p "$thumbnail_dir"
+
+read -r -d '' thumbnail <<EOF
+/^[0-9]+\s<meta http-equiv=/ { next }
+match(\$0, /^([0-9]+)\s(\[\[\s)?binary.*(jpg|jpeg|png|bmp)/, grp) {
+    cliphist_item_id=grp[1]
+    ext=grp[3]
+    thumbnail_file=cliphist_item_id"."ext
+    system("[ -f ${thumbnail_dir}/"thumbnail_file" ] || echo " cliphist_item_id "\\\\\t | cliphist decode >${thumbnail_dir}/"thumbnail_file)
+    print \$0"\0icon\x1f${thumbnail_dir}/"thumbnail_file
+    next
+}
+1
+EOF
+
+chosen=$(echo "$cliphist_list" | gawk "$thumbnail" | rofi -dmenu -p "📋 Clipboard" -show-icons -theme "$THEME")
+
+if [ -n "$chosen" ]; then
+    echo "$chosen" | cliphist decode | wl-copy
+fi

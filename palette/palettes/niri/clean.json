@@ -1,0 +1,38 @@
+{
+ "nome": "Clean",
+ "slug": "clean",
+ "rice": "niri",
+ "origem": "emperornyctos/silentsalt-i3 — paleta tipo Tokyo Night",
+ "esquema": "dark",
+ "gtk": "Tokyonight-Dark",
+ "icones": "Colloid-Clean-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#1a1b26",
+  "bg2": "#24283b",
+  "fg": "#c0caf5",
+  "accent": "#565f89",
+  "accent2": "#7dcfff",
+  "urgent": "#f7768e"
+ },
+ "ansi": [
+  "#1a1b26",
+  "#f7768e",
+  "#9ece6a",
+  "#e0af68",
+  "#414868",
+  "#bb9af7",
+  "#7dcfff",
+  "#a9b1d6",
+  "#414868",
+  "#ff0000",
+  "#b9f27c",
+  "#ff9e64",
+  "#565f89",
+  "#bb9af7",
+  "#7dcfff",
+  "#c0caf5"
+ ],
+ "gtk_zip": null,
+ "icones_zip": "icons/Colloid-Clean-Dark.zip"
+}

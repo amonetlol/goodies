@@ -1,0 +1,17 @@
+{
+  "name": "vs-code-dark-modern",
+  "plugin": "stablyai.vscode-default-themes",
+  "mode": "dark",
+  "bg": "#1f1f1f",
+  "panel": "#181818",
+  "fg": "#cccccc",
+  "dim": "#9d9d9d",
+  "accent": "#0078d4",
+  "accent2": "#0062ad",
+  "border": "#2b2b2b",
+  "selected": "#1f1f1f",
+  "red": "#f44747",
+  "green": "#6a9955",
+  "yellow": "#d7ba7d",
+  "on_accent": "#1f1f1f"
+}

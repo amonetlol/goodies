@@ -1,0 +1,45 @@
+{
+ "nome": "Moodpeak V1 Aqua Green",
+ "slug": "moodpeak-v1-aqua-green",
+ "rice": "mango-cachyos",
+ "origem": "Mango compartilhado, revisão no NixOS",
+ "esquema": "dark",
+ "gtk": "Colloid-MoodpeakV1AquaGreen-Dark",
+ "icones": "Colloid-MoodpeakV1AquaGreen-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#2B303A",
+  "bg2": "#353B47",
+  "bg3": "#3F4655",
+  "fg": "#E6D4BD",
+  "muted": "#7A8191",
+  "accent": "#A9E1DD",
+  "accent2": "#9BA7BA",
+  "urgent": "#FFB3A7",
+  "orange": "#E8D5BC"
+ },
+ "ansi": [
+  "#2B303A",
+  "#E8D5BC",
+  "#A9E1DD",
+  "#D5D0C4",
+  "#9BA7BA",
+  "#8FA0B5",
+  "#A4C2C7",
+  "#FDF6E4",
+  "#595F6C",
+  "#FFB3A7",
+  "#A9E1DD",
+  "#FFF2AE",
+  "#A8C7E8",
+  "#C8A7E6",
+  "#A9E1DD",
+  "#F7F9FC"
+ ],
+ "icones_base": "Colloid-Nord-Dark",
+ "gtk_zip": "gtk/Colloid-MoodpeakV1AquaGreen-Dark.zip",
+ "icones_zip": "icons/Colloid-MoodpeakV1AquaGreen-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

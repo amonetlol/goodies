@@ -1,0 +1,37 @@
+{
+ "nome": "Base2Tone Lake",
+ "slug": "base2tone-lake",
+ "rice": "dwm-opensuse",
+ "origem": "Gogh: Base2Tone Lake",
+ "esquema": "dark",
+ "gtk": "Colloid-Base2ToneLake-Dark",
+ "icones": "MacTahoe-dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#192D34",
+  "fg": "#7BA8B7",
+  "accent": "#62B1CB",
+  "bg2": "#35464C",
+  "urgent": "#3E91AC"
+ },
+ "ansi": [
+  "#192D34",
+  "#3E91AC",
+  "#CBBB4D",
+  "#FFEB66",
+  "#499FBC",
+  "#CBBB4D",
+  "#62B1CB",
+  "#7BA8B7",
+  "#3D6876",
+  "#D6C65C",
+  "#223C44",
+  "#335966",
+  "#467686",
+  "#A5D8E9",
+  "#C4B031",
+  "#E1F7FF"
+ ],
+ "gtk_zip": "gtk/Colloid-Base2ToneLake-Dark.zip",
+ "icones_zip": null
+}

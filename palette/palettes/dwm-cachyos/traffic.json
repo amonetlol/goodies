@@ -1,0 +1,38 @@
+{
+ "nome": "Traffic",
+ "slug": "traffic",
+ "rice": "dwm-cachyos",
+ "origem": "Gogh: Traffic",
+ "esquema": "dark",
+ "gtk": "Gruvbox-Dark-Medium",
+ "icones": "Gruvbox-Plus-Dark-Traffic",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#282C30",
+  "fg": "#CBBAAA",
+  "accent": "#C1A088",
+  "bg2": "#434A50",
+  "accent2": "#8A5249",
+  "urgent": "#8A5249"
+ },
+ "ansi": [
+  "#292D31",
+  "#8A5249",
+  "#667269",
+  "#C1A088",
+  "#535E66",
+  "#6E605E",
+  "#606E7C",
+  "#CBBAAA",
+  "#434A50",
+  "#8A5249",
+  "#667270",
+  "#C1A088",
+  "#535E66",
+  "#6E605E",
+  "#606E7C",
+  "#DACFC3"
+ ],
+ "gtk_zip": null,
+ "icones_zip": "icons/Gruvbox-Plus-Dark-Traffic.zip"
+}

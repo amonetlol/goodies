@@ -1,0 +1,75 @@
+// dwm — versão ajustada do niri V2
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "margin-left": 250,
+  "margin-right": 250,
+  "margin-top": 4,
+  "modules-left": [
+    "custom/distro",
+    "sway/workspaces",
+    "sway/window"
+  ],
+  "modules-center": [],
+  "modules-right": [
+    "tray",
+    "custom/bypass",
+    "wireplumber",
+    "custom/sep",
+    "memory",
+    "custom/sep",
+    "cpu",
+    "custom/sep",
+    "clock"
+  ],
+  "custom/distro": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "@HOME@/.config/sway/bin/sway-launcher"
+  },
+  "tray": {
+    "spacing": 4,
+    "icon-size": 16
+  },
+  "custom/bypass": {
+    "exec": "ip link show warp >/dev/null 2>&1 && printf 'AWG: ON' || true",
+    "interval": 3,
+    "tooltip": false
+  },
+  "wireplumber": {
+    "format": "VOL {volume}%",
+    "format-muted": "muted",
+    "on-click": "sh -c 'command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol'",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "memory": {
+    "format": " {percentage}%",
+    "interval": 2,
+    "on-click": "@HOME@/.config/sway/bin/sway-term -e btop"
+  },
+  "cpu": {
+    "format": " {usage}%",
+    "interval": 2,
+    "on-click": "@HOME@/.config/sway/bin/sway-term -e btop"
+  },
+  "custom/sep": {
+    "format": "|",
+    "tooltip": false
+  },
+  "clock": {
+    "format": "{:%H:%M}",
+    "interval": 1,
+    "tooltip-format": "{:%d/%m/%Y}"
+  },
+  "sway/workspaces": {
+    "disable-scroll": false,
+    "all-outputs": true,
+    "format": "{name}",
+    "tooltip": false
+  },
+  "sway/window": {
+    "format": "{app_id}",
+    "max-length": 30
+  }
+}

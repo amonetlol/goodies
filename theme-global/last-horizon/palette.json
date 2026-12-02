@@ -1,0 +1,17 @@
+{
+  "name": "last-horizon",
+  "plugin": "hteariH/Gnomarchy themes/last-horizon",
+  "mode": "dark",
+  "bg": "#171321",
+  "panel": "#292532",
+  "fg": "#e3dbec",
+  "dim": "#403856",
+  "accent": "#e0af68",
+  "accent2": "#b78f55",
+  "border": "#403856",
+  "selected": "#403856",
+  "red": "#f43e5c",
+  "green": "#2be491",
+  "yellow": "#e0af68",
+  "on_accent": "#171321"
+}

@@ -1,0 +1,54 @@
+{
+ "nome": "Tsukiyo",
+ "slug": "tsukiyo",
+ "rice": "mango",
+ "origem": "Mango compartilhado, adaptado ao Void local",
+ "esquema": "dark",
+ "gtk": "Colloid-Teal-Dark-Nord",
+ "icones": "Colloid-Teal-Nord-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#242932",
+  "bg2": "#2D343E",
+  "bg3": "#1D2128",
+  "fg": "#C8C4BB",
+  "accent": "#83B9B8",
+  "accent2": "#628789",
+  "muted": "#AAA8A2",
+  "urgent": "#B37A72",
+  "borda": "#474F58"
+ },
+ "ansi": [
+  "#242932",
+  "#B37A72",
+  "#83B9B8",
+  "#C4B48A",
+  "#83B9B8",
+  "#9C8898",
+  "#7FA3A3",
+  "#C8C4BB",
+  "#4A5A63",
+  "#C08880",
+  "#9BC8C7",
+  "#D0C19A",
+  "#9BC8C7",
+  "#AA97A6",
+  "#8EB0B0",
+  "#D8D4CC"
+ ],
+ "gtk_zip": null,
+ "icones_zip": null,
+ "waybar": "tsukiyo",
+ "starship_template": "starship-mango-cachyos.toml",
+ "terminal": {
+  "bg": "#242932",
+  "fg": "#C8C4BB",
+  "cursor": "#C8C4BB",
+  "cursor_fg": "#242932",
+  "selecao_bg": "#83B9B8",
+  "selecao_fg": "#242932"
+ },
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

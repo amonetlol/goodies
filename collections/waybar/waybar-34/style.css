@@ -1,0 +1,10 @@
+@import "tema.css";
+* { font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", monospace; font-size: 13px; font-weight: bold; min-height: 0; }
+window#waybar { background: transparent; color: @accent; }
+.modules-left, .modules-center, .modules-right { background: @bg; border-radius: 10px; padding: 4px 8px; }
+#workspaces button { color: @fg; background: transparent; border: 0; border-radius: 10px; padding: 0 7px; }
+#workspaces button.focused, #workspaces button.active { color: @accent; background: @bg2; }
+#workspaces button.urgent { color: @urgent; }
+#cpu, #memory, #custom-clima, #clock, #network, #wireplumber, #tray, #custom-power { padding: 0 7px; }
+tooltip { background: @bg; border-radius: 10px; }
+tooltip label { color: @fg; padding: 5px; }

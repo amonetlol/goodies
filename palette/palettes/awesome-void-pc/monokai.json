@@ -1,0 +1,39 @@
+{
+ "nome": "Monokai",
+ "slug": "monokai",
+ "rice": "awesome-void-pc",
+ "origem": "Awesome Void PC",
+ "esquema": "dark",
+ "gtk": "ORCA-Monokai-void-Dark",
+ "icones": "ORCA-Monokai-void-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#272822",
+  "bg2": "#1e1f1c",
+  "fg": "#fdfff1",
+  "accent": "#fd971f",
+  "accent2": "#f92672",
+  "urgent": "#f92672"
+ },
+ "ansi": [
+  "#272822",
+  "#f92672",
+  "#a6e22e",
+  "#e6db74",
+  "#fd971f",
+  "#ae81ff",
+  "#66d9ef",
+  "#fdfff1",
+  "#6e7066",
+  "#f92672",
+  "#a6e22e",
+  "#e6db74",
+  "#fd971f",
+  "#ae81ff",
+  "#66d9ef",
+  "#fdfff1"
+ ],
+ "starship_template": "starship/awesome-void-pc.toml",
+ "gtk_zip": "gtk/awesome-void-pc.zip",
+ "icones_zip": "icons/awesome-void-pc.zip"
+}

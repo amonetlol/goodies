@@ -1,0 +1,17 @@
+{
+  "name": "monokai-vscode",
+  "plugin": "ehart004.monokai-theme",
+  "mode": "dark",
+  "bg": "#272822",
+  "panel": "#1e1f1c",
+  "fg": "#f8f8f2",
+  "dim": "#90908a",
+  "accent": "#75715e",
+  "accent2": "#5f5c4d",
+  "border": "#414339",
+  "selected": "#3e3d32",
+  "red": "#c4265e",
+  "green": "#86b42b",
+  "yellow": "#b3b42b",
+  "on_accent": "#272822"
+}

@@ -1,0 +1,174 @@
+// waybar-10 — réplica de uma barra Omarchy (Hyprland): pílulas separadas nos 3 cantos
+// Fontes: CaskaydiaMono Nerd Font + Inter (cópias em ./fonts)
+// Scripts: ./bin → ~/.config/waybar/bin
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "spacing": 4,
+  "margin-top": 2,
+  "margin-left": 6,
+  "margin-right": 6,
+  "modules-left": [
+    "group/info",
+    "hyprland/window"
+  ],
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+  "modules-right": [
+    "group/system"
+  ],
+  "group/info": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/omarchy",
+      "clock",
+      "custom/weather",
+      "idle_inhibitor",
+      "custom/update"
+    ]
+  },
+  "group/system": {
+    "orientation": "horizontal",
+    "modules": [
+      "group/tray-expander",
+      "bluetooth",
+      "pulseaudio",
+      "pulseaudio#mic",
+      "power-profiles-daemon",
+      "network",
+      "battery",
+      "cpu"
+    ]
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "persistent-workspaces": {
+      "*": 5
+    },
+    "on-click": "activate",
+    "sort-by-number": true
+  },
+  "hyprland/window": {
+    "format": "\udb80\udea0 {title}",
+    "max-length": 40,
+    "rewrite": {
+      "(.*) - fish": "~"
+    }
+  },
+  "custom/omarchy": {
+    "format": "\uf043",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%d %b %Y}",
+    "tooltip": false
+  },
+  "custom/weather": {
+    "exec": "~/.config/waybar/bin/weather.sh",
+    "return-type": "json",
+    "interval": 900,
+    "format": "{}"
+  },
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "\udb80\udf79",
+      "deactivated": "\udb83\udd90"
+    },
+    "tooltip-format-activated": "Tela sempre ligada",
+    "tooltip-format-deactivated": "Bloqueio por inatividade ativo"
+  },
+  "custom/update": {
+    "exec": "~/.config/waybar/bin/updates.sh",
+    "return-type": "json",
+    "interval": 3600,
+    "format": "{}",
+    "on-click": "foot -e sh -c 'sudo xbps-install -Su; read _'"
+  },
+  "group/tray-expander": {
+    "orientation": "inherit",
+    "drawer": {
+      "transition-duration": 300,
+      "children-class": "tray-group-item"
+    },
+    "modules": [
+      "custom/expand-icon",
+      "tray"
+    ]
+  },
+  "custom/expand-icon": {
+    "format": "\udb80\udd41",
+    "tooltip": false
+  },
+  "tray": {
+    "icon-size": 13,
+    "spacing": 12
+  },
+  "bluetooth": {
+    "format": "\udb80\udcaf",
+    "format-disabled": "\udb80\udcb2",
+    "format-off": "\udb80\udcb2",
+    "format-connected": "\udb80\udcaf",
+    "tooltip-format": "{controller_alias}\n{num_connections} conectado(s)",
+    "on-click": "blueman-manager"
+  },
+  "pulseaudio": {
+    "format": "\udb80\udecb",
+    "format-muted": "\udb81\udf5f",
+    "tooltip-format": "{desc} \u00b7 {volume}%",
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click-right": "pavucontrol",
+    "scroll-step": 5
+  },
+  "pulseaudio#mic": {
+    "format": "{format_source}",
+    "format-source": "\udb80\udf6c",
+    "format-source-muted": "\udb80\udf6d",
+    "tooltip-format": "Microfone \u00b7 {source_volume}%",
+    "on-click": "pactl set-source-mute @DEFAULT_SOURCE@ toggle"
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "format-icons": {
+      "default": "\udb81\uddd1",
+      "performance": "\udb81\udcc5",
+      "balanced": "\udb81\uddd1",
+      "power-saver": "\udb83\udf85"
+    },
+    "tooltip-format": "Perfil: {profile}"
+  },
+  "network": {
+    "format-wifi": "\udb81\udda9",
+    "format-ethernet": "\udb80\ude00",
+    "format-disconnected": "\udb81\uddaa",
+    "tooltip-format": "{ifname} \u00b7 {ipaddr}\n{bandwidthDownBytes} \u2193  {bandwidthUpBytes} \u2191",
+    "interval": 3,
+    "on-click": "foot -e nmtui"
+  },
+  "battery": {
+    "format": "{icon}{capacity}%",
+    "format-charging": "\udb80\udc84{capacity}%",
+    "format-icons": [
+      "\udb80\udc8e",
+      "\udb80\udc7b",
+      "\udb80\udc7d",
+      "\udb80\udc7f",
+      "\udb80\udc81",
+      "\udb80\udc79"
+    ],
+    "states": {
+      "warning": 25,
+      "critical": 10
+    },
+    "interval": 10
+  },
+  "cpu": {
+    "format": "\udb83\udee0{usage}%",
+    "interval": 5,
+    "on-click": "foot -e btop"
+  }
+}

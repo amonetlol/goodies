@@ -1,0 +1,17 @@
+{
+  "name": "ristretto",
+  "plugin": "hteariH/Gnomarchy themes/ristretto",
+  "mode": "dark",
+  "bg": "#201b17",
+  "panel": "#312d29",
+  "fg": "#e6ddd8",
+  "dim": "#4d4037",
+  "accent": "#d49b55",
+  "accent2": "#ad7f45",
+  "border": "#4d4037",
+  "selected": "#4d4037",
+  "red": "#e05a47",
+  "green": "#8ea36a",
+  "yellow": "#d49b55",
+  "on_accent": "#201b17"
+}

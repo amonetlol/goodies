@@ -1,0 +1,85 @@
+/* waybar-07 — barra Nord em blocos */
+@define-color bg    #3b4252;
+@define-color tile  #4c566a;
+@define-color green #a3be8c;
+@define-color blue  #81a1c1;
+@define-color white #d8dee9;
+@define-color red   #bf616a;
+
+* {
+  font-family: "FiraCode Nerd Font", monospace;
+  font-size: 16px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: @bg;
+  color: @green;
+}
+
+.modules-left, .modules-center, .modules-right {
+  margin: 4px;
+}
+
+/* blocos */
+#custom-launcher, #custom-notification, #tags, #clock,
+#battery, #audio, #network, #custom-power {
+  background: @tile;
+  border-radius: 3px;
+  padding: 0 14px;
+}
+
+#custom-launcher { background: @green; color: @bg; font-size: 18px; }
+#custom-power    { background: @red;   color: @bg; font-size: 18px; }
+#custom-notification, #battery, #network, #pulseaudio { font-size: 18px; }
+
+#clock { font-weight: bold; padding: 0 18px; }
+
+/* workspaces: pontinhos */
+#tags { padding: 0 6px; }
+#tags button {
+  background: transparent;
+  color: @white;
+  font-size: 8px;
+  padding: 0 7px;
+}
+#tags button.occupied { color: @blue; }
+#tags button.focused  { color: @green; }
+#tags button.urgent   { color: @red; }
+/* hyprland/sway/niri: #workspaces button.active / .focused / .empty */
+
+/* volume: slider horizontal + fone */
+#audio { padding: 0 12px; }
+#pulseaudio-slider { padding: 0; margin-right: 12px; }
+#pulseaudio-slider slider {
+  min-height: 0;
+  min-width: 0;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+#pulseaudio-slider trough {
+  min-height: 18px;
+  min-width: 90px;
+  background: @bg;
+  border-radius: 0;
+}
+#pulseaudio-slider highlight {
+  background: @green;
+  border-radius: 0;
+}
+#pulseaudio { font-family: "FiraCode Nerd Font Propo"; padding-right: 2px; }
+#pulseaudio.muted { color: @red; }
+
+#battery.warning:not(.charging)  { color: #ebcb8b; }
+#battery.critical:not(.charging) { color: @red; }
+#network.disconnected { color: @red; }
+
+tooltip {
+  background: @bg;
+  border: 1px solid @tile;
+}
+tooltip label { color: @white; }

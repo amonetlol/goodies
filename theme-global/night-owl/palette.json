@@ -1,0 +1,17 @@
+{
+  "name": "night-owl",
+  "plugin": "stablyai.night-owl-theme",
+  "mode": "dark",
+  "bg": "#011627",
+  "panel": "#152838",
+  "fg": "#d6deeb",
+  "dim": "#7a8c9c",
+  "accent": "#82aaff",
+  "accent2": "#6a8bd1",
+  "border": "#5f7e97",
+  "selected": "#093b5e",
+  "red": "#ef5350",
+  "green": "#22da6e",
+  "yellow": "#c5e478",
+  "on_accent": "#011627"
+}

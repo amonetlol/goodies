@@ -1,0 +1,39 @@
+{
+ "nome": "Dracula Cyan",
+ "slug": "dracula-cyan",
+ "rice": "awesome-void-pc",
+ "origem": "Awesome Void PC",
+ "esquema": "dark",
+ "gtk": "Colloid-DraculaCyan-Dark",
+ "icones": "Colloid-DraculaCyan-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#282a36",
+  "bg2": "#21222c",
+  "fg": "#f8f8f2",
+  "accent": "#8BE9FD",
+  "accent2": "#8BE9FD",
+  "urgent": "#ff5555"
+ },
+ "ansi": [
+  "#21222c",
+  "#ff5555",
+  "#50fa7b",
+  "#f1fa8c",
+  "#8BE9FD",
+  "#8BE9FD",
+  "#8be9fd",
+  "#f8f8f2",
+  "#6272a4",
+  "#ff6e6e",
+  "#69ff94",
+  "#ffffa5",
+  "#8BE9FD",
+  "#8BE9FD",
+  "#a4ffff",
+  "#ffffff"
+ ],
+ "starship_template": "starship/awesome-void-pc.toml",
+ "gtk_zip": "gtk/awesome-dracula-void.zip",
+ "icones_zip": "icons/awesome-dracula-void.zip"
+}

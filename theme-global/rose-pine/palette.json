@@ -1,0 +1,17 @@
+{
+  "name": "rose-pine",
+  "plugin": "hteariH/Gnomarchy themes/rose-pine",
+  "mode": "dark",
+  "bg": "#191724",
+  "panel": "#26233a",
+  "fg": "#e0def4",
+  "dim": "#6e6a86",
+  "accent": "#c4a7e7",
+  "accent2": "#a088bd",
+  "border": "#6e6a86",
+  "selected": "#6e6a86",
+  "red": "#eb6f92",
+  "green": "#31748f",
+  "yellow": "#f6c177",
+  "on_accent": "#191724"
+}

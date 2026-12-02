@@ -1,0 +1,17 @@
+{
+  "name": "quiet-pastel-moonlit",
+  "plugin": "hadisd.quiet-pastel",
+  "mode": "dark",
+  "bg": "#12141d",
+  "panel": "#11121a",
+  "fg": "#b4bcc2",
+  "dim": "#868ca1",
+  "accent": "#cbaee3",
+  "accent2": "#a68eba",
+  "border": "#353a55",
+  "selected": "#2b2e42",
+  "red": "#f68a9b",
+  "green": "#c8ee98",
+  "yellow": "#cfca7c",
+  "on_accent": "#12141d"
+}

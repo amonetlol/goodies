@@ -1,0 +1,37 @@
+{
+ "nome": "Eva Dim",
+ "slug": "eva-dim",
+ "rice": "xmonad-opensuse",
+ "origem": "Gogh: Eva Dim",
+ "esquema": "dark",
+ "gtk": "Colloid-EvaDim-Dark",
+ "icones": "Colloid-EvaDim-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#2A3B4D",
+  "fg": "#9FA2A6",
+  "accent": "#1AE1DC",
+  "bg2": "#55799C",
+  "urgent": "#C4676C"
+ },
+ "ansi": [
+  "#2A3B4D",
+  "#C4676C",
+  "#5DE561",
+  "#CFD05D",
+  "#1AE1DC",
+  "#9C6CD3",
+  "#4B8F77",
+  "#9FA2A6",
+  "#55799C",
+  "#C4676C",
+  "#5DE561",
+  "#CFD05D",
+  "#1AE1DC",
+  "#9C6CD3",
+  "#4B8F77",
+  "#FFFFFF"
+ ],
+ "gtk_zip": "gtk/Colloid-EvaDim-Dark.zip",
+ "icones_zip": "icons/Colloid-EvaDim-Dark.zip"
+}

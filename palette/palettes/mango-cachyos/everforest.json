@@ -1,0 +1,42 @@
+{
+ "nome": "Everforest",
+ "slug": "everforest",
+ "rice": "mango-cachyos",
+ "origem": "Mango compartilhado, revisão no NixOS",
+ "esquema": "dark",
+ "gtk": "Everforest-Green-Dark-Everforest",
+ "icones": "Gruvbox-Plus-Dark-Everforest",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#394248",
+  "bg2": "#404B50",
+  "bg3": "#49555A",
+  "fg": "#D3C6AA",
+  "muted": "#859289",
+  "accent": "#A7C080",
+  "accent2": "#83C092",
+  "urgent": "#E67E80",
+  "orange": "#E69875"
+ },
+ "ansi": [
+  "#414B50",
+  "#E67E80",
+  "#A7C080",
+  "#DBBC7F",
+  "#7FBBB3",
+  "#D699B6",
+  "#83C092",
+  "#D3C6AA",
+  "#5C6A72",
+  "#E67E80",
+  "#A7C080",
+  "#DBBC7F",
+  "#7FBBB3",
+  "#D699B6",
+  "#83C092",
+  "#D3C6AA"
+ ],
+ "icones_base": "Gruvbox-Plus-Dark",
+ "gtk_zip": "gtk/Everforest-Green-Dark-Everforest.zip",
+ "icones_zip": "icons/Gruvbox-Plus-Dark-Everforest.zip"
+}

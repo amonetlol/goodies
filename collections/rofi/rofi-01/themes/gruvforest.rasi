@@ -1,0 +1,110 @@
+* {
+    font: "Inter, MonaspiceNe Nerd Font Propo 13";
+    black:  #1d2021;
+    grey:   #56595a;
+    white:  #d4be98;
+    green:  #a9b665;
+    cyan:   #89b482;
+    red:    #ea6962;
+    bg:     #1d2021;
+    border-col: #323232;
+    alt-bg: #282828;
+
+    spacing: 10px;
+    padding: 5px;
+}
+
+configuration {
+    display-drun: "󱓟";
+    display-emoji: "󰞅";
+    show-icons: true;
+}
+
+window {
+    transparency: "real";
+    width: 800px;
+    background-color: @black;
+    border: 1px solid;
+    border-color: @border-col;
+    border-radius: 7px;
+}
+
+mainbox {
+    spacing: @spacing;
+    padding: 8px;
+    children: ["inputbar", "listview", "message"];
+}
+
+inputbar {
+    children: ["prompt", "entry"];
+    border: 1px solid;
+    border-radius: 7px;
+    border-color: #7daea340;
+    background-color: #7daea320;
+    padding: @padding;
+}
+
+prompt { text-color: #7daea3; }
+
+entry {
+    text-color: @white;
+    placeholder: "Type to search…";
+    placeholder-color: #7daea365;
+}
+
+listview {
+    columns: 1;
+    lines: 10;
+    fixed-height: true;
+    fixed-columns: true;
+    cycle: false;
+    scrollbar: false;
+    spacing: 6px;
+    border: 0px solid;
+}
+
+element-icon {
+    size: 22px;
+    vertical-align: 0.5;
+}
+
+element-text {
+    vertical-align: 0.5;
+    horizontal-align: 0.0;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color: @white;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: transparent;
+    text-color: @red;
+}
+
+element selected.normal {
+    background-color: @alt-bg;
+    text-color: @white;
+    border: 0px 0px 0px 2px;
+    border-color: @green;
+}
+
+element selected.urgent {
+    background-color: @alt-bg;
+    text-color: @red;
+    border: 0px 0px 0px 2px;
+    border-color: @red;
+}
+
+message {
+    border: 1px solid;
+    border-radius: 7px;
+    border-color: @border-col;
+    background-color: @alt-bg;
+    padding: @padding;
+}
+
+textbox { text-color: @white; }

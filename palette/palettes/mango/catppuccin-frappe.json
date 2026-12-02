@@ -1,0 +1,53 @@
+{
+ "nome": "Catppuccin Frappé",
+ "slug": "catppuccin-frappe",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-CatppuccinFrappe-Dark",
+ "icones": "Colloid-CatppuccinFrappe-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#636988",
+  "bg2": "#515670",
+  "bg3": "#41455A",
+  "fg": "#E9EAF2",
+  "accent": "#C8D5F3",
+  "accent2": "#AAB5D3",
+  "muted": "#CCCEDB",
+  "urgent": "#F5D9D6",
+  "borda": "#7E839D"
+ },
+ "ansi": [
+  "#7E839D",
+  "#F5D9D6",
+  "#BBECB1",
+  "#EDDFB6",
+  "#D2E0F4",
+  "#F2D6F5",
+  "#B6E8ED",
+  "#CCCEDB",
+  "#B1B4C5",
+  "#F6DDDA",
+  "#C2EEB9",
+  "#EFE2BD",
+  "#D6E3F5",
+  "#F3DAF6",
+  "#BDEAEF",
+  "#E9EAF2"
+ ],
+ "terminal": {
+  "bg": "#636988",
+  "fg": "#E9EAF2",
+  "cursor": "#C8D5F3",
+  "cursor_fg": "#24262C",
+  "selecao_bg": "#80859F",
+  "selecao_fg": "#E9EAF2"
+ },
+ "icones_base": "Colloid-Dark",
+ "gtk_zip": "gtk/Adwaita-CatppuccinFrappe-Dark.zip",
+ "icones_zip": "icons/Colloid-CatppuccinFrappe-Dark.zip",
+ "dependencias_void": [
+  "breeze-icons"
+ ]
+}

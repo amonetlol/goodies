@@ -1,0 +1,37 @@
+{
+ "nome": "Sandstone Warm",
+ "slug": "sandstone-warm",
+ "rice": "dwm-slackware",
+ "origem": "Gogh: Sandstone Warm",
+ "esquema": "dark",
+ "gtk": "Colloid-SandstoneWarm-Light",
+ "icones": "Colloid-SandstoneWarm-Light",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#A3A3A3",
+  "fg": "#3E3220",
+  "accent": "#865E00",
+  "bg2": "#DFD8C8",
+  "urgent": "#CF2522"
+ },
+ "ansi": [
+  "#2E2010",
+  "#CF2522",
+  "#5D7B00",
+  "#865E00",
+  "#0D6EB2",
+  "#B52D6E",
+  "#037A71",
+  "#756C51",
+  "#5C4A2A",
+  "#C04010",
+  "#7F6648",
+  "#7D6646",
+  "#5C6F6F",
+  "#5F64B7",
+  "#5F6E6E",
+  "#A3A3A3"
+ ],
+ "gtk_zip": "gtk/Colloid-SandstoneWarm-Light.zip",
+ "icones_zip": "icons/Colloid-SandstoneWarm-Light.zip"
+}

@@ -1,0 +1,39 @@
+{
+ "nome": "Gruvbox Dark Medium Forest",
+ "slug": "gruvbox-dark-medium-forest",
+ "rice": "awesome-void-pc",
+ "origem": "Awesome Void PC",
+ "esquema": "dark",
+ "gtk": "ORCA-GruvboxDarkMediumForest-void-Dark",
+ "icones": "ORCA-GruvboxDarkMediumForest-void-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#282828",
+  "bg2": "#1d2021",
+  "fg": "#d5c4a1",
+  "accent": "#b8bb26",
+  "accent2": "#96bda2",
+  "urgent": "#fb4934"
+ },
+ "ansi": [
+  "#282828",
+  "#fb4934",
+  "#b8bb26",
+  "#fabd2f",
+  "#b8bb26",
+  "#96bda2",
+  "#5f6c1f",
+  "#d5c4a1",
+  "#665c50",
+  "#fb4934",
+  "#b8bb26",
+  "#fabd2f",
+  "#b8bb26",
+  "#96bda2",
+  "#5f6c1f",
+  "#fbf1c7"
+ ],
+ "starship_template": "starship/awesome-void-pc.toml",
+ "gtk_zip": "gtk/awesome-void-pc.zip",
+ "icones_zip": "icons/awesome-void-pc.zip"
+}

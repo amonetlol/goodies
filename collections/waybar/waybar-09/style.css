@@ -1,0 +1,57 @@
+/* paleta "oxocarbon/omarchy": pílulas pretas com aro claro */
+@define-color pill    #171717;
+@define-color ring    alpha(#ffffff, 0.38);
+@define-color outer   #2a2a2a;
+@define-color fg      #eceef2;
+@define-color dim     #8b8c90;
+@define-color ws-occ  #7b7b7d;
+@define-color ws-emp  #3d3d3e;
+@define-color ws-act  #d3d6d8;
+@define-color red     #ee5396;
+
+* {
+  font-family: "CaskaydiaMono Nerd Font Propo", "CaskaydiaMono Nerd Font", monospace;
+  font-size: 12px;
+  font-weight: bold;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+window#waybar {
+  background: transparent;
+  color: @fg;
+}
+
+tooltip { background: @pill; border: 1px solid @ring; border-radius: 10px; }
+tooltip label { color: @fg; font-weight: normal; }
+
+/* a barra inteira é uma pílula só */
+window#waybar > box {
+  background: @pill;
+  border: 1px solid @ring;
+  box-shadow: 0 0 0 1px @outer;
+  border-radius: 999px;
+  padding: 0 14px;
+}
+
+#custom-omarchy { font-size: 15px; padding: 0 14px 0 4px; }
+
+#workspaces button { color: @fg; padding: 0 7px; font-size: 9px; background: transparent; }
+#workspaces button.active { font-size: 16px; }
+#workspaces button.empty  { color: @dim; }
+#workspaces button:hover  { color: #ffffff; }
+
+#idle_inhibitor, #custom-nightlight, #custom-screenshot { padding: 0 9px; font-size: 14px; }
+#custom-update { padding: 0 6px 0 10px; }
+#mpris { color: @dim; font-family: "Inter", sans-serif; padding-left: 4px; }
+
+#clock { font-family: "Inter", sans-serif; padding: 0 30px; }
+
+#window { font-family: "Inter", sans-serif; padding-right: 22px; }
+window#waybar.empty #window { padding: 0; }
+#custom-expand-icon, #network, #bluetooth, #pulseaudio, #power-profiles-daemon { padding: 0 10px; font-size: 14px; }
+#tray { padding: 0 6px; }
+#temperature, #memory, #cpu { font-family: "Inter", "CaskaydiaMono Nerd Font Propo"; padding: 0 5px; }
+#temperature.critical { color: @red; }

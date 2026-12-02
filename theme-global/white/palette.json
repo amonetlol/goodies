@@ -1,0 +1,17 @@
+{
+  "name": "white",
+  "plugin": "hteariH/Gnomarchy themes/white",
+  "mode": "light",
+  "bg": "#ffffff",
+  "panel": "#f0f2f5",
+  "fg": "#1a1d20",
+  "dim": "#6a6c6e",
+  "accent": "#0969da",
+  "accent2": "#0756b2",
+  "border": "#6e7781",
+  "selected": "#e5e5e5",
+  "red": "#cf222e",
+  "green": "#1a7f37",
+  "yellow": "#9a6700",
+  "on_accent": "#ffffff"
+}

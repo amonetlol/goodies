@@ -1,0 +1,17 @@
+{
+  "name": "ascii-honu",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#073e50",
+  "panel": "#0a505d",
+  "fg": "#edfffa",
+  "dim": "#b5dfda",
+  "accent": "#87f9dc",
+  "accent2": "#6eccb4",
+  "border": "#3f8589",
+  "selected": "#176a70",
+  "red": "#ff9a8f",
+  "green": "#87f9a8",
+  "yellow": "#ffe28a",
+  "on_accent": "#073e50"
+}

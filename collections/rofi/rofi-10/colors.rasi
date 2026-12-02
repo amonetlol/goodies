@@ -1,0 +1,11 @@
+* {
+    background: #282A36f2;
+    background-alt: #44475A;
+    foreground: #F8F8F2;
+    selected-background: #6272A4;
+    selected-foreground: #282A36;
+    border-color: #6272A4;
+    accent: #6272A4;
+    comment: #6272A4;
+    red: #FF5555;
+}

@@ -1,0 +1,59 @@
+// waybar-04 — réplica de um rice Gentoo/river (paleta Rosé Pine)
+// Fonte: FiraCode Nerd Font (cópia em ./fonts)
+// Feito para o river (river/tags, river/window). Em outros compositores troque por
+// hyprland/workspaces, sway/workspaces, niri/workspaces, dwl/tags... e o módulo de janela equivalente.
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "spacing": 0,
+
+  "modules-left":   ["custom/logo", "river/tags"],
+  "modules-center": ["river/window"],
+  "modules-right":  ["temperature", "memory", "clock", "battery"],
+
+  "custom/logo": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+
+  "river/tags": {
+    "num-tags": 9,
+    "tag-labels": ["", "", "", "", "", "", "", "", ""],
+    "hide-vacant": false
+  },
+
+  "river/window": {
+    "format": "{}",
+    "max-length": 50
+  },
+
+  "temperature": {
+    // ajuste para o seu sensor: "hwmon-path": "/sys/class/hwmon/hwmonX/temp1_input"
+    "interval": 3,
+    "critical-threshold": 80,
+    "format": " {temperatureC}°C",
+    "tooltip": false
+  },
+
+  "memory": {
+    "interval": 3,
+    "format": "  {used:0.1f}GiB",
+    "tooltip-format": "{used:0.1f} / {total:0.1f} GiB"
+  },
+
+  "clock": {
+    "interval": 5,
+    "format": "  {:%H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+
+  "battery": {
+    "interval": 10,
+    "states": { "warning": 30, "critical": 15 },
+    "format": "{icon} {capacity}%",
+    "format-charging": " {capacity}%",
+    "format-icons": ["", "", "", "", ""]
+  }
+}

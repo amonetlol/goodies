@@ -1,0 +1,38 @@
+{
+ "nome": "Swear",
+ "slug": "swear",
+ "rice": "niri",
+ "origem": "emperornyctos/last-rice-i-sweaer — Bosque Terminal",
+ "esquema": "dark",
+ "gtk": "Everforest-Green-Dark",
+ "icones": "Colloid-ICGreen-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#0D100E",
+  "bg2": "#171C19",
+  "fg": "#D1D5D2",
+  "accent": "#607A6D",
+  "accent2": "#85A394",
+  "urgent": "#7A6663"
+ },
+ "ansi": [
+  "#0D100E",
+  "#7A6663",
+  "#607A6D",
+  "#7A755D",
+  "#5D6A7A",
+  "#6D607A",
+  "#5D7A7A",
+  "#D1D5D2",
+  "#252D28",
+  "#9E8A88",
+  "#85A394",
+  "#A39E85",
+  "#8593A3",
+  "#9385A3",
+  "#85A3A3",
+  "#E1E3DE"
+ ],
+ "gtk_zip": null,
+ "icones_zip": "icons/Colloid-ICGreen-Dark.zip"
+}

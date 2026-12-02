@@ -1,0 +1,17 @@
+{
+  "name": "solitude",
+  "plugin": "hteariH/Gnomarchy themes/solitude",
+  "mode": "dark",
+  "bg": "#181b22",
+  "panel": "#2a2d33",
+  "fg": "#ccd3df",
+  "dim": "#3e4554",
+  "accent": "#6b8eae",
+  "accent2": "#57748e",
+  "border": "#3e4554",
+  "selected": "#3e4554",
+  "red": "#d45353",
+  "green": "#6aa57c",
+  "yellow": "#c99b65",
+  "on_accent": "#181b22"
+}

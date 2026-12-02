@@ -1,0 +1,41 @@
+{
+ "nome": "Juicy",
+ "slug": "juicy",
+ "rice": "xmonad-cachyos",
+ "origem": "Gogh: Juicy",
+ "esquema": "dark",
+ "gtk": "Colloid-Juicy-Dark",
+ "icones": "Colloid-Teal-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#212121",
+  "fg": "#FCFCFC",
+  "accent": "#2BF1FF",
+  "bg2": "#555753",
+  "ativo": "#FF0945",
+  "urgent": "#FFF64A",
+  "muted": "#555753",
+  "borda": "#2E3436",
+  "accent2": "#FF0945"
+ },
+ "ansi": [
+  "#2E3436",
+  "#FF0945",
+  "#1AFF81",
+  "#FFF64A",
+  "#2BF1FF",
+  "#7B68EE",
+  "#98F4FF",
+  "#D3D7CF",
+  "#555753",
+  "#FF0945",
+  "#1AFF81",
+  "#FFF64A",
+  "#2BF1FF",
+  "#7B68EE",
+  "#98F4FF",
+  "#EEEEEC"
+ ],
+ "gtk_zip": "gtk/Colloid-Juicy-Dark.zip",
+ "icones_zip": null
+}

@@ -1,0 +1,39 @@
+{
+ "nome": "Everforest Light",
+ "slug": "everforest-light",
+ "rice": "awesome-void-pc",
+ "origem": "Awesome Void PC",
+ "esquema": "light",
+ "gtk": "ORCA-EverforestLight-void-Light",
+ "icones": "ORCA-EverforestLight-void-Light",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#fdf6e3",
+  "bg2": "#f4f0d9",
+  "fg": "#5c6a72",
+  "accent": "#8da101",
+  "accent2": "#35a77c",
+  "urgent": "#f85552"
+ },
+ "ansi": [
+  "#5c6a72",
+  "#f85552",
+  "#8da101",
+  "#dfa000",
+  "#3a94c5",
+  "#df69ba",
+  "#35a77c",
+  "#e0dcc7",
+  "#5c6a72",
+  "#f85552",
+  "#8da101",
+  "#dfa000",
+  "#3a94c5",
+  "#df69ba",
+  "#35a77c",
+  "#e0dcc7"
+ ],
+ "starship_template": "starship/awesome-void-pc.toml",
+ "gtk_zip": "gtk/awesome-void-pc.zip",
+ "icones_zip": "icons/awesome-void-pc.zip"
+}

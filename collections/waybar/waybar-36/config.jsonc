@@ -1,0 +1,47 @@
+// waybar MEDIUM (base diinki/diinki-retrofuture) — GERADO pelo niri-theme-apply a partir do config.in.jsonc
+{
+  "layer": "top",
+  "spacing": 0,
+  "height": 0,
+  "margin-bottom": 0,
+  "margin-top": 15,
+  "position": "top",
+  "margin-right": 500,
+  "margin-left": 500,
+  "modules-left": ["custom/applauncher", "hyprland/workspaces", "cpu", "memory"],
+  "modules-center": [],
+  "modules-right": ["custom/clima", "network", "wireplumber", "tray", "clock"],
+  "cpu": {"format":"󰍛 {usage}%","interval":3},
+  "memory": {"format":" {percentage}%","interval":5},
+  "custom/clima": {"exec":"/home/pio/.config/hypr/bin/hypr-clima","return-type":"json","interval":1800},
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": false,
+    "format": "{name}",
+    "tooltip": false
+  },
+  "custom/applauncher": {
+    "format": "󰍜",
+    "on-click": "pgrep -x 'rofi|\\.rofi-wrapped' >/dev/null 2>&1 && pkill -x 'rofi|\\.rofi-wrapped' || /home/pio/.config/hypr/bin/hypr-launcher",
+    "tooltip": false
+  },
+  "tray": { "spacing": 10, "icon-size": 18, "tooltip": false, "icons": { "nm-applet": "/home/pio/.config/hypr/assets/network-tray-light.svg" } },
+  "clock": { "format": "󰅐 {:%H:%M}", "tooltip": false },
+  "network": {
+    "format-wifi": "󰤨 {bandwidthDownBits}",
+    "format-ethernet": "󰈀 {bandwidthDownBits}",
+    "format-disconnected": "󰤮 Sem rede",
+    "interval": 5,
+    "tooltip": false,
+    "on-click": "/home/pio/.config/hypr/bin/hypr-network"
+  },
+  "wireplumber": {
+    "scroll-step": 5,
+    "max-volume": 150,
+    "format": "{icon} {volume}%",
+    "format-icons": ["", "", ""],
+    "format-muted": "󰝟 mudo",
+    "on-click": "command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol",
+    "tooltip": false
+  }
+}

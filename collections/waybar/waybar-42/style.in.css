@@ -1,0 +1,67 @@
+/* dwm classic: barra reta estilo dwm (a do mango do Void local).
+   Fundo cinza fixo, não muda com o tema; só a tag ativa usa o accent. */
+@import url("@HOME@/.config/sway/waybar/colors.css");
+
+@define-color bg #343d46;   /* cinza fixo (o fundo da saracura-15 no tema Yesterday Night); antes #6c757d */
+@define-color fg #ffffff;
+@define-color dim #edf1f4;
+@define-color border #3f4954;
+@define-color urgent #d45353;
+
+* {
+    font-family: "CodeNewRoman Nerd Font", "Maple Mono NF CN", "Noto Sans", sans-serif;
+    font-size: 11pt;
+    font-weight: normal;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background-color: @bg;
+    color: @fg;
+}
+
+tooltip {
+    background: @bg;
+    border: 1px solid @border;
+}
+tooltip label { color: @fg; }
+
+/* tags: ativa = accent da paleta */
+#workspaces button {
+    padding: 0 9px;
+    margin: 0;
+    background: transparent;
+    color: @fg;
+}
+#workspaces button.focused {
+    background: @accent;
+    color: #131a1f;
+}
+#workspaces button.urgent {
+    background: @urgent;
+    color: #181b22;
+}
+#workspaces button:hover {
+    background: @border;
+    color: @fg;
+}
+
+#custom-layout { padding: 0 10px; color: @fg; }
+#custom-layout:hover { background: @border; }
+#window { padding: 0 8px; color: @dim; }
+
+#cpu, #memory, #temperature, #custom-brightness, #custom-nightlight,
+#pulseaudio, #network, #clock, #custom-notification, #custom-power {
+    padding: 0 9px;
+    color: @fg;
+}
+#cpu.critical, #memory.critical, #temperature.critical { color: @urgent; }
+#pulseaudio.muted { color: @dim; }
+#network.disconnected { color: @urgent; }
+#custom-power { color: @urgent; }
+#custom-power:hover, #custom-notification:hover { background: @border; }
+

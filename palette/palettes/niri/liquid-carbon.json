@@ -1,0 +1,38 @@
+{
+ "nome": "Liquid Carbon",
+ "slug": "liquid-carbon",
+ "rice": "niri",
+ "origem": "Gogh: Liquid Carbon",
+ "esquema": "dark",
+ "gtk": "Colloid-Dark",
+ "icones": "Colloid-LiquidCarbon-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#303030",
+  "bg2": "#3C3C3C",
+  "fg": "#AFC2C2",
+  "accent": "#0099CC",
+  "accent2": "#7AC4CC",
+  "urgent": "#FF3030"
+ },
+ "ansi": [
+  "#000000",
+  "#FF3030",
+  "#559A70",
+  "#CCAC00",
+  "#0099CC",
+  "#CC69C8",
+  "#7AC4CC",
+  "#BCCCCC",
+  "#000000",
+  "#FF3030",
+  "#559A70",
+  "#CCAC00",
+  "#0099CC",
+  "#CC69C8",
+  "#7AC4CC",
+  "#BCCCCC"
+ ],
+ "gtk_zip": null,
+ "icones_zip": "icons/Colloid-LiquidCarbon-Dark.zip"
+}

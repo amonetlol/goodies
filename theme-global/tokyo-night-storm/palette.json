@@ -1,0 +1,17 @@
+{
+  "name": "tokyo-night-storm",
+  "plugin": "stablyai.tokyo-night-theme",
+  "mode": "dark",
+  "bg": "#1f2335",
+  "panel": "#303445",
+  "fg": "#8089b3",
+  "dim": "#898fa6",
+  "accent": "#7aa2f7",
+  "accent2": "#6484ca",
+  "border": "#1b1e2e",
+  "selected": "#333955",
+  "red": "#f7768e",
+  "green": "#73daca",
+  "yellow": "#e0af68",
+  "on_accent": "#1f2335"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ascii-jelly",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#071a32",
+  "panel": "#102742",
+  "fg": "#eef4ff",
+  "dim": "#b8c8e1",
+  "accent": "#e7a2eb",
+  "accent2": "#bd84c0",
+  "border": "#3e5373",
+  "selected": "#293858",
+  "red": "#ff8fa8",
+  "green": "#9be8b0",
+  "yellow": "#ffd98a",
+  "on_accent": "#071a32"
+}

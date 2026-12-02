@@ -1,0 +1,17 @@
+{
+  "name": "ascii-rain",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#111c28",
+  "panel": "#182635",
+  "fg": "#eaf3fa",
+  "dim": "#a8bccc",
+  "accent": "#8fc8ee",
+  "accent2": "#75a4c3",
+  "border": "#34506a",
+  "selected": "#243a50",
+  "red": "#f08a8a",
+  "green": "#9fd6a8",
+  "yellow": "#ffcf8a",
+  "on_accent": "#111c28"
+}

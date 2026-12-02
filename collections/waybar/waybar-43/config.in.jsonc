@@ -1,0 +1,329 @@
+// island-v2 — a waybar island do mango do Void local, adaptada ao Sway
+{
+  "layer": "top",
+  "position": "top",
+  "margin-bottom": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "spacing": 0,
+  "tooltip": true,
+  "modules-left": [
+    "group/utilities",
+    "group/hworkspaces",
+    "group/musics"
+  ],
+  "modules-center": [
+    "group/clocks"
+  ],
+  "modules-right": [
+    "group/monitors",
+    "group/adjusters",
+    "group/trays",
+    "group/tools"
+  ],
+  "group/musics": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 1000,
+      "transition-left-to-right": true,
+      "click-to-reveal": true
+    },
+    "modules": [
+      "custom/cavaunderbar",
+      "cava",
+      "mpris"
+    ]
+  },
+  "group/clocks": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 1000,
+      "transition-left-to-right": true,
+      "click-to-reveal": true
+    },
+    "modules": [
+      "clock"
+    ]
+  },
+  "group/utilities": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/search",
+      "custom/setting"
+    ]
+  },
+  "group/tools": {
+    "orientation": "horizontal",
+    "modules": [
+      "power-profiles-daemon",
+      "custom/recorder",
+      "custom/recordertime",
+      "custom/power",
+      "custom/notification"
+    ]
+  },
+  "group/trays": {
+    "orientation": "horizontal",
+    "modules": [
+      "tray"
+    ]
+  },
+  "group/adjusters": {
+    "orientation": "horizontal",
+    "modules": [
+      "custom/brightness",
+      "custom/nightlight",
+      "pulseaudio",
+      "battery"
+    ]
+  },
+  "group/monitors": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 1000,
+      "transition-left-to-right": true,
+      "click-to-reveal": true
+    },
+    "modules": [
+      "custom/monitor",
+      "cpu",
+      "memory",
+      "temperature"
+    ]
+  },
+  "clock": {
+    "format": " {:%H:%M:%S, %d %B %Y} ",
+    "format-alt": " {:%A, %d %B %Y} ",
+    "interval": 1,
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 3,
+      "weeks-pos": "right",
+      "on-scroll": 1,
+      "format": {
+        "months": "<span color='#ffead3'><b>{}</b></span>",
+        "days": "<span color='#ecc6d9'><b>{}</b></span>",
+        "weeks": "<span color='#99ffdd'><b>W{}</b></span>",
+        "weekdays": "<span color='#ffcc66'><b>{}</b></span>",
+        "today": "<span color='#ff6699'><b><u>{}</u></b></span>"
+      }
+    },
+    "actions": {
+      "on-click-right": "mode",
+      "on-scroll-up": "shift_up",
+      "on-scroll-down": "shift_down"
+    }
+  },
+  "tray": {
+    "icon-size": 18,
+    "spacing": 10,
+    "show-passive-items": true
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+    "tooltip": true,
+    "format-icons": {
+      "default": "",
+      "performance": "",
+      "balanced": "",
+      "power-saver": ""
+    }
+  },
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 ",
+    "format-icons": {
+      "headphone": "󰋋",
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "on-click-right": "sh -c 'command -v pwvucontrol >/dev/null && exec pwvucontrol || exec pavucontrol'",
+    "tooltip-format": "Volume: {volume}%"
+  },
+  "backlight": {
+    "format": "{icon} {percent}%",
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "on-scroll-up": "brightnessctl set 1%+",
+    "on-scroll-down": "brightnessctl set 1%-",
+    "on-click": "@HOME@/.config/sway/bin/sway-nightlight",
+    "tooltip-format": "Brightness: {percent}%"
+  },
+  "custom/brightness": {
+    "format": " {}%  ",
+    "exec": "wl-gammarelay-rs watch {bp}",
+    "on-scroll-up": "busctl --user -- call rs.wl-gammarelay / rs.wl.gammarelay UpdateBrightness d +0.05",
+    "on-scroll-down": "busctl --user -- call rs.wl-gammarelay / rs.wl.gammarelay UpdateBrightness d -0.05",
+    "on-click": "busctl --user -- set-property rs.wl-gammarelay / rs.wl.gammarelay Brightness d 1",
+    "tooltip-format": "Brilho (software): scroll muda, clique volta a 100%"
+  },
+  "custom/nightlight": {
+    "format": " {}K",
+    "exec": "wl-gammarelay-rs watch {t}",
+    "on-scroll-up": "@HOME@/.config/sway/bin/sway-nightlight +200",
+    "on-scroll-down": "@HOME@/.config/sway/bin/sway-nightlight -200",
+    "on-click": "@HOME@/.config/sway/bin/sway-nightlight",
+    "tooltip-format": "Luz noturna: scroll ajusta, clique alterna 6500K/4000K"
+  },
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "{icon} {capacity}%",
+    "format-icons": {
+      "default": [
+        "󰂎",
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ],
+      "charging": [
+        "󰢟",
+        "󰢜",
+        "󰂆",
+        "󰂇",
+        "󰂈",
+        "󰢝",
+        "󰂉",
+        "󰢞",
+        "󰂊",
+        "󰂋",
+        "󰂅"
+      ],
+      "plugged": [
+        ""
+      ]
+    },
+    "tooltip-format": "Battery: {capacity}%\nPower: {power}W\n{timeTo}",
+    "tooltip": true
+  },
+  "custom/cavaunderbar": {
+    "format": "󰝚",
+    "tooltip-format": "Music Visualizer"
+  },
+  "custom/search": {
+    "format": "",
+    "tooltip-format": "Haku Menu",
+    "on-click": "@HOME@/.config/sway/bin/sway-launcher"
+  },
+  "custom/setting": {
+    "format": "",
+    "tooltip-format": "Setting folder",
+    "on-click": "xdg-open @HOME@"
+  },
+  "custom/power": {
+    "format": "",
+    "tooltip-format": "Power Menu",
+    "on-click": "@HOME@/.config/sway/bin/sway-powermenu"
+  },
+  "custom/recorder": {
+    "format": "",
+    "on-click": "true",
+    "tooltip": true,
+    "tooltip-format": "Start/Stop recording"
+  },
+  "custom/recordertime": {
+    "exec": "if [ -f /tmp/recording_time ]; then cat /tmp/recording_time; fi",
+    "interval": 1,
+    "format": "{text}",
+    "return-type": "plain",
+    "if-file-exists": "/tmp/recording_pid",
+    "hide-empty-text": true,
+    "on-click": "true",
+    "tooltip": true,
+    "tooltip-format": "Stop recording"
+  },
+  "custom/monitor": {
+    "format": " ",
+    "tooltip-format": "Click to show monitor stats",
+    "tooltip": true
+  },
+  "cpu": {
+    "interval": 2,
+    "format": " {usage}%"
+  },
+  "memory": {
+    "interval": 2,
+    "format": " {}%"
+  },
+  "temperature": {
+    "interval": 2,
+    "format": " {temperatureC}°C"
+  },
+  "mpris": {
+    "format": "  / {title} ",
+    "format-paused": "  / <i>{title}</i> ",
+    "title-len": 25
+  },
+  "cava": {
+    "input_delay": 0,
+    "bar_delimiter": 0,
+    "format-icons": [
+      "▁",
+      "▂",
+      "▃",
+      "▄",
+      "▅",
+      "▆",
+      "▇",
+      "█"
+    ],
+    "framerate": 30,
+    "bars": 12,
+    "autosens": 1,
+    "method": "pipewire",
+    "source": "auto",
+    "hide_on_silence": true
+  },
+  "group/hworkspaces": {
+    "orientation": "horizontal",
+    "modules": [
+      "sway/workspaces"
+    ]
+  },
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "format": "{icon}",
+    "format-icons": {
+      "focused": "",
+      "default": ""
+    },
+    "persistent-workspaces": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "custom/notification": {
+    "format": "󰂚",
+    "tooltip-format": "Notificações: clique mostra a última, botão direito fecha todas",
+    "on-click": "makoctl restore",
+    "on-click-right": "makoctl dismiss --all"
+  }
+}

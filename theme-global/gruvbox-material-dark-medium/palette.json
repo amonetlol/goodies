@@ -1,0 +1,17 @@
+{
+  "name": "gruvbox-material-dark-medium",
+  "plugin": "piter75.gruvbox-material-theme",
+  "mode": "dark",
+  "bg": "#282828",
+  "panel": "#343434",
+  "fg": "#d4be98",
+  "dim": "#a89984",
+  "accent": "#d8a657",
+  "accent2": "#b18847",
+  "border": "#45403d",
+  "selected": "#45403d",
+  "red": "#ea6962",
+  "green": "#a9b665",
+  "yellow": "#d8a657",
+  "on_accent": "#282828"
+}

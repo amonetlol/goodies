@@ -1,0 +1,99 @@
+/* rofi-02 — launcher Nord em painel lateral (sem imagem; pesquisa acima da lista)
+ * Fonte: FiraCode Nerd Font (cópia em ./fonts)
+ * Uso: rofi -show drun -theme ~/.config/rofi/rofi-02/launcher.rasi
+ */
+configuration {
+    modi:               "drun,run,filebrowser,window";
+    show-icons:         true;
+    display-drun:       "";
+    display-run:        "";
+    display-filebrowser:"";
+    display-window:     "";
+    drun-display-format:"{name}";
+    hover-select:       true;
+    me-select-entry:    "";
+    me-accept-entry:    "MousePrimary";
+}
+
+* {
+    bg:       #3b4252;
+    tile:     #4c566a;
+    green:    #a3be8c;
+    fg:       #d8dee9;
+    muted:    #81a1c1;
+    font:             "FiraCode Nerd Font 10";
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+window {
+    location:         west;
+    anchor:           west;
+    x-offset:         0;
+    width:            500px;
+    height:           100%;
+    background-color: @bg;
+    border:           0;
+}
+
+mainbox {
+    spacing:  15px;
+    padding:  40px 15px 15px 15px;
+    children: [ "inputbar", "listview", "mode-switcher" ];
+}
+
+/* pesquisa: bloco com a lupa + campo */
+inputbar {
+    spacing:  5px;
+    children: [ "textbox-search", "entry" ];
+}
+textbox-search {
+    expand:           false;
+    str:              "";
+    background-color: @tile;
+    padding:          12px 18px;
+}
+entry {
+    background-color: @tile;
+    padding:          12px 14px;
+    placeholder:      "Search";
+    placeholder-color: #81889a;
+    cursor:           text;
+}
+
+listview {
+    lines:        15;
+    columns:      1;
+    spacing:      10px;
+    cycle:        true;
+    dynamic:      false;
+    scrollbar:    false;
+    fixed-height: true;
+    border:       0;
+}
+
+element {
+    padding:  9px 8px;
+    spacing:  14px;
+    cursor:   pointer;
+}
+element normal.normal, element alternate.normal { background-color: transparent; text-color: @fg; }
+element selected.normal { background-color: @green; text-color: @fg; }
+element normal.urgent, element alternate.urgent, element selected.urgent { text-color: #bf616a; }
+element normal.active, element alternate.active { text-color: @muted; }
+element-icon { size: 24px; vertical-align: 0.5; }
+element-text { vertical-align: 0.5; text-color: inherit; }
+
+/* modos na parte de baixo */
+mode-switcher { spacing: 10px; }
+button {
+    background-color: @tile;
+    text-color:       @fg;
+    padding:          12px;
+    font:             "FiraCode Nerd Font Propo 13";
+    cursor:           pointer;
+}
+button selected { background-color: @green; }
+
+message { background-color: @tile; padding: 10px; }
+textbox { text-color: @fg; }

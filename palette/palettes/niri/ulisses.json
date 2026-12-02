@@ -1,0 +1,38 @@
+{
+ "nome": "Ulisses",
+ "slug": "ulisses",
+ "rice": "niri",
+ "origem": "1ulisses/dot (pywal do Rembrandt)",
+ "esquema": "dark",
+ "gtk": "Colloid-Ulisses-Dark",
+ "icones": "Colloid-Ulisses-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#0e1521",
+  "bg2": "#1a2433",
+  "fg": "#c2c4c7",
+  "accent": "#A48C6D",
+  "accent2": "#C8A171",
+  "urgent": "#88613C"
+ },
+ "ansi": [
+  "#0e1521",
+  "#433C42",
+  "#675549",
+  "#88613C",
+  "#8D7257",
+  "#A48C6D",
+  "#C8A171",
+  "#c2c4c7",
+  "#5d6472",
+  "#433C42",
+  "#675549",
+  "#88613C",
+  "#8D7257",
+  "#A48C6D",
+  "#C8A171",
+  "#c2c4c7"
+ ],
+ "gtk_zip": "gtk/Colloid-Ulisses-Dark.zip",
+ "icones_zip": "icons/Colloid-Ulisses-Dark.zip"
+}

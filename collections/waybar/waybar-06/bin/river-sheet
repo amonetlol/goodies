@@ -1,0 +1,39 @@
+#!/bin/sh
+
+# requer: rofi
+
+cat <<EOF | rofi -no-show-icons -dmenu -p "" \
+    -theme-str '
+        window { width: 425px; }
+        element-text { font: "MonaspiceNe Nerd Font Mono 13"; }
+    '
+ SPC    →  App launcher (rofi)
+ RET    →  Terminal (foot)
+ W      →  Web browser (LibreWolf)
+ E      →  Files (PCManFM)
+ 󰘶 C    →  Close window
+ =      →  Volume +
+ -      →  Volume -
+ 󰘶 M    →  Mute
+ ]      →  Brightness +
+ [      →  Brightness -
+ S      →  Screenshot selection
+ 󰘶 S    →  Screenshot output
+ .      →  Emoji picker
+ V      →  Clipboard history
+ 1–9    →  Switch to tag
+ 󰘶 1–9  →  Send to tag
+ ^ 1–9  →  View multiple tags
+ J      →  Focus next window
+ K      →  Focus prev window
+ H      →  Resize L
+ L      →  Resize R
+ 󰘶 J    →  Move window next
+ 󰘶 K    →  Move window prev
+ F      →  Fullscreen
+ 󰘶 F    →  Float focused window
+ TAB    →  Layout switching
+ B      →  Waybar
+ 󰘶 N    →  Night light
+ 󰘶 Q    →  Power menu
+EOF

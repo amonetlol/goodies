@@ -1,0 +1,17 @@
+{
+  "name": "vantablack",
+  "plugin": "hteariH/Gnomarchy themes/vantablack",
+  "mode": "dark",
+  "bg": "#000000",
+  "panel": "#141414",
+  "fg": "#f0f0f0",
+  "dim": "#333333",
+  "accent": "#4da6ff",
+  "accent2": "#3f88d1",
+  "border": "#333333",
+  "selected": "#333333",
+  "red": "#ff4d4d",
+  "green": "#4dff4d",
+  "yellow": "#ffff4d",
+  "on_accent": "#000000"
+}

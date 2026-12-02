@@ -1,0 +1,17 @@
+{
+  "name": "monokai-pro-ce",
+  "plugin": "cuni0716.monokai-pro-ce-theme",
+  "mode": "dark",
+  "bg": "#2d2a2e",
+  "panel": "#343235",
+  "fg": "#fcfcfa",
+  "dim": "#c1c0c0",
+  "accent": "#ffd866",
+  "accent2": "#d1b153",
+  "border": "#4c4a4d",
+  "selected": "#5b595c",
+  "red": "#ff6188",
+  "green": "#a9dc76",
+  "yellow": "#ffd866",
+  "on_accent": "#2d2a2e"
+}

@@ -1,0 +1,37 @@
+{
+ "nome": "Monokai Pro Octagon",
+ "slug": "monokai-pro-octagon",
+ "rice": "xmonad-debian",
+ "origem": "Gogh: Monokai Pro Octagon",
+ "esquema": "dark",
+ "gtk": "Colloid-MonokaiProOctagon-Dark",
+ "icones": "Colloid-MonokaiProOctagon-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#282A3A",
+  "fg": "#EAF2F1",
+  "accent": "#FF9B5E",
+  "bg2": "#696D77",
+  "urgent": "#FF657A"
+ },
+ "ansi": [
+  "#282A3A",
+  "#FF657A",
+  "#BAD761",
+  "#FFD76D",
+  "#FF9B5E",
+  "#C39AC9",
+  "#9CD1BB",
+  "#EAF2F1",
+  "#696D77",
+  "#FF657A",
+  "#BAD761",
+  "#FFD76D",
+  "#FF9B5E",
+  "#C39AC9",
+  "#9CD1BB",
+  "#EAF2F1"
+ ],
+ "gtk_zip": "gtk/Colloid-MonokaiProOctagon-Dark.zip",
+ "icones_zip": "icons/Colloid-MonokaiProOctagon-Dark.zip"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "everforest",
+  "plugin": "hteariH/Gnomarchy themes/everforest",
+  "mode": "dark",
+  "bg": "#2d353b",
+  "panel": "#475258",
+  "fg": "#d3c6aa",
+  "dim": "#56635f",
+  "accent": "#a7c080",
+  "accent2": "#889d68",
+  "border": "#56635f",
+  "selected": "#56635f",
+  "red": "#e67e80",
+  "green": "#a7c080",
+  "yellow": "#dbbc7f",
+  "on_accent": "#2d353b"
+}

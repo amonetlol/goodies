@@ -1,0 +1,17 @@
+{
+  "name": "quiet-pastel-hush",
+  "plugin": "hadisd.quiet-pastel",
+  "mode": "dark",
+  "bg": "#12141d",
+  "panel": "#11121a",
+  "fg": "#99a3ab",
+  "dim": "#7a8198",
+  "accent": "#a17fbf",
+  "accent2": "#84689c",
+  "border": "#353a55",
+  "selected": "#2b2e42",
+  "red": "#d45c6f",
+  "green": "#a0cb6a",
+  "yellow": "#aaa55c",
+  "on_accent": "#12141d"
+}

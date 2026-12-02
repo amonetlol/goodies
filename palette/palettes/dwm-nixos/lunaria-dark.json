@@ -1,0 +1,37 @@
+{
+ "nome": "Lunaria Dark",
+ "slug": "lunaria-dark",
+ "rice": "dwm-nixos",
+ "origem": "Gogh: Lunaria Dark",
+ "esquema": "dark",
+ "gtk": "Colloid-LunariaDark-Dark",
+ "icones": "Colloid-LunariaDark-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#36464E",
+  "fg": "#CACED8",
+  "accent": "#7E98B4",
+  "bg2": "#4E5C63",
+  "urgent": "#846560"
+ },
+ "ansi": [
+  "#36464E",
+  "#846560",
+  "#809984",
+  "#A79A79",
+  "#555673",
+  "#866C83",
+  "#7E98B4",
+  "#CACED8",
+  "#404F56",
+  "#BB928B",
+  "#BFDCC2",
+  "#F1DFB6",
+  "#777798",
+  "#BF9DB9",
+  "#BDDCFF",
+  "#DFE2ED"
+ ],
+ "gtk_zip": "gtk/Colloid-LunariaDark-Dark.zip",
+ "icones_zip": "icons/Colloid-LunariaDark-Dark.zip"
+}

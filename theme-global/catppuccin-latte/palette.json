@@ -1,0 +1,17 @@
+{
+  "name": "catppuccin-latte",
+  "plugin": "hteariH/Gnomarchy themes/catppuccin-latte",
+  "mode": "light",
+  "bg": "#eff1f5",
+  "panel": "#e5e7eb",
+  "fg": "#4c4f69",
+  "dim": "#9597a6",
+  "accent": "#1e66f5",
+  "accent2": "#1853c8",
+  "border": "#6c6f85",
+  "selected": "#d7d8dc",
+  "red": "#d20f39",
+  "green": "#40a02b",
+  "yellow": "#df8e1d",
+  "on_accent": "#eff1f5"
+}

@@ -1,0 +1,49 @@
+{
+ "nome": "Foco Dark",
+ "slug": "foco-dark",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Graphite-Foco-Dark",
+ "icones": "Tela-circle-grey-dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#495057",
+  "bg2": "#3F464D",
+  "bg3": "#363D43",
+  "fg": "#CCD3DF",
+  "accent": "#999999",
+  "accent2": "#727375",
+  "muted": "#A4ABB5",
+  "urgent": "#D45353",
+  "borda": "#565E66"
+ },
+ "ansi": [
+  "#3E4554",
+  "#D45353",
+  "#5ED147",
+  "#D1AF47",
+  "#4781D1",
+  "#C647D1",
+  "#47C6D1",
+  "#A4ABB5",
+  "#8C95A6",
+  "#D86464",
+  "#6ED659",
+  "#D6B759",
+  "#598ED6",
+  "#CC59D6",
+  "#59CCD6",
+  "#CCD3DF"
+ ],
+ "terminal": {
+  "bg": "#495057",
+  "fg": "#CCD3DF",
+  "cursor": "#999999",
+  "cursor_fg": "#1C1C1C",
+  "selecao_bg": "#40434C",
+  "selecao_fg": "#CCD3DF"
+ },
+ "gtk_zip": "gtk/Graphite-Foco-Dark.zip",
+ "icones_zip": null
+}

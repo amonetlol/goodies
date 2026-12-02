@@ -1,0 +1,50 @@
+{
+ "nome": "Osaka Jade",
+ "slug": "osaka-jade",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-OsakaJade-Dark",
+ "icones": "Tela-circle-OsakaJade-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#3D5C4F",
+  "bg2": "#324B41",
+  "bg3": "#283D34",
+  "fg": "#E9F2EE",
+  "accent": "#5BDC9C",
+  "accent2": "#52B685",
+  "muted": "#C3D1CB",
+  "urgent": "#EBB3AD",
+  "borda": "#5F7A6F"
+ },
+ "ansi": [
+  "#5F7A6F",
+  "#EBB3AD",
+  "#70D65C",
+  "#D9BD68",
+  "#A5C1E9",
+  "#E6ADEB",
+  "#64CFD8",
+  "#C3D1CB",
+  "#A1B3AB",
+  "#EDBBB5",
+  "#7EDA6C",
+  "#DDC477",
+  "#AEC7EB",
+  "#E8B5ED",
+  "#74D4DC",
+  "#E9F2EE"
+ ],
+ "terminal": {
+  "bg": "#3D5C4F",
+  "fg": "#E9F2EE",
+  "cursor": "#5BDC9C",
+  "cursor_fg": "#10281C",
+  "selecao_bg": "#637D72",
+  "selecao_fg": "#E9F2EE"
+ },
+ "icones_base": "Tela-circle-green-dark",
+ "gtk_zip": "gtk/Adwaita-OsakaJade-Dark.zip",
+ "icones_zip": "icons/Tela-circle-OsakaJade-Dark.zip"
+}

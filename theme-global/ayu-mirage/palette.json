@@ -1,0 +1,17 @@
+{
+  "name": "ayu-mirage",
+  "plugin": "stablyai.ayu-theme",
+  "mode": "dark",
+  "bg": "#1f2430",
+  "panel": "#1d222d",
+  "fg": "#cccac2",
+  "dim": "#8891a0",
+  "accent": "#ffcc66",
+  "accent2": "#d1a753",
+  "border": "#171b24",
+  "selected": "#274364",
+  "red": "#f28273",
+  "green": "#87d96c",
+  "yellow": "#fcca60",
+  "on_accent": "#1f2430"
+}

@@ -1,0 +1,49 @@
+{
+ "nome": "Ristretto",
+ "slug": "ristretto",
+ "rice": "mango",
+ "origem": "Mango no Void local",
+ "esquema": "dark",
+ "gtk": "Adwaita-Ristretto-Dark",
+ "icones": "Papirus-Dark",
+ "cursor": "Vimix-cursors",
+ "ui": {
+  "bg": "#5C4A3D",
+  "bg2": "#4B3D32",
+  "bg3": "#3D3128",
+  "fg": "#F2ECE9",
+  "accent": "#F2C28F",
+  "accent2": "#C59E76",
+  "muted": "#D1C8C3",
+  "urgent": "#E7A39D",
+  "borda": "#7A6A5F"
+ },
+ "ansi": [
+  "#7A6A5F",
+  "#E7A39D",
+  "#5ED147",
+  "#D2B04B",
+  "#95B6E4",
+  "#E09DE7",
+  "#47C6D1",
+  "#D1C8C3",
+  "#B3A8A1",
+  "#E9ACA7",
+  "#6ED659",
+  "#D6B85D",
+  "#A0BDE7",
+  "#E3A7E9",
+  "#59CCD6",
+  "#F2ECE9"
+ ],
+ "terminal": {
+  "bg": "#5C4A3D",
+  "fg": "#F2ECE9",
+  "cursor": "#F2C28F",
+  "cursor_fg": "#2C231A",
+  "selecao_bg": "#7D6E63",
+  "selecao_fg": "#F2ECE9"
+ },
+ "gtk_zip": "gtk/Adwaita-Ristretto-Dark.zip",
+ "icones_zip": null
+}

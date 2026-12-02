@@ -1,0 +1,17 @@
+{
+  "name": "lumon",
+  "plugin": "hteariH/Gnomarchy themes/lumon",
+  "mode": "dark",
+  "bg": "#0f181c",
+  "panel": "#222a2e",
+  "fg": "#cce3e8",
+  "dim": "#314852",
+  "accent": "#4ec9b0",
+  "accent2": "#3fa490",
+  "border": "#314852",
+  "selected": "#314852",
+  "red": "#e05561",
+  "green": "#4ec9b0",
+  "yellow": "#dbc074",
+  "on_accent": "#0f181c"
+}

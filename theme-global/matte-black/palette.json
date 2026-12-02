@@ -1,0 +1,17 @@
+{
+  "name": "matte-black",
+  "plugin": "hteariH/Gnomarchy themes/matte-black",
+  "mode": "dark",
+  "bg": "#121212",
+  "panel": "#1e1e1e",
+  "fg": "#e0e0e0",
+  "dim": "#424242",
+  "accent": "#64b5f6",
+  "accent2": "#5294c9",
+  "border": "#424242",
+  "selected": "#424242",
+  "red": "#cf6679",
+  "green": "#03dac6",
+  "yellow": "#ffb74d",
+  "on_accent": "#121212"
+}

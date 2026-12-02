@@ -1,0 +1,193 @@
+// waybar - Juriti — mango (ORCA). Origem: HANCORE-linux/waybar-themes V2.9d
+{
+  "exclusive": true,
+  "reload_style_on_change": true,
+  "position": "top",
+  "margin-top": 2,
+  "margin-left": 5,
+  "margin-bottom": 3,
+  "margin-right": 5,
+  "modules-left": [
+    "group/l1",
+    "group/l2"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "group/r1"
+  ],
+  "group/l1": {
+    "orientation": "inherit",
+    "modules": [
+      "custom/logo",
+      "mango/workspaces"
+    ]
+  },
+  "group/l2": {
+    "orientation": "inherit",
+    "modules": [
+      "tray"
+    ]
+  },
+  "group/r1": {
+    "orientation": "inherit",
+    "modules": [
+      "bluetooth",
+      "backlight",
+      "battery",
+      "power-profiles-daemon",
+      "network",
+      "pulseaudio#output",
+      "memory",
+      "cpu"
+    ]
+  },
+  "mango/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "9+"
+    },
+    "on-click": "activate",
+    "on-click-right": "toggle",
+    "overview-label": "󰕰",
+    "current-only": true
+  },
+  "custom/logo": {
+    "format": "{}",
+    "exec": "cat $HOME/.config/mango/logo",
+    "interval": "once",
+    "tooltip": true,
+    "tooltip-format": "menu de apps · botão direito: energia",
+    "on-click": "$HOME/.config/mango/bin/mango-launcher",
+    "on-click-right": "$HOME/.config/mango/bin/mango-powermenu"
+  },
+  "power-profiles-daemon": {
+    "format": "{icon}",
+    "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+    "tooltip": true,
+    "format-icons": {
+      "performance": "",
+      "balanced": " ",
+      "power-saver": ""
+    }
+  },
+  "cpu": {
+    "interval": 10,
+    "format": " {usage:02}%",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e btop",
+    "states": {
+      "warning": 50,
+      "critical": 80
+    }
+  },
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon}  {percent}%",
+    "format-alt": "{percent}% {icon}",
+    "format-alt-click": "click-right",
+    "format-icons": [
+      "",
+      ""
+    ],
+    "on-scroll-down": "brightnessctl s 5%-",
+    "on-scroll-up": "brightnessctl s +5%"
+  },
+  "memory": {
+    "interval": 2,
+    "format": " {percentage:02}%",
+    "on-click": "$HOME/.config/mango/bin/mango-term -e btop",
+    "states": {
+      "warning": 50,
+      "critical": 80
+    }
+  },
+  "clock": {
+    "tooltip": false,
+    "locale": "pt_BR.UTF-8",
+    "format": "{:L%H:%M}",
+    "tooltip-format": "<tt><small>{calendar}</small></tt>",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 3
+    },
+    "interval": 60
+  },
+  "network": {
+    "format-icons": [
+      "󰤯",
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"
+    ],
+    "format": "{icon}",
+    "format-wifi": "{icon}",
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤮",
+    "tooltip-format-wifi": "{essid} ({frequency} GHz)\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-ethernet": "⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-disconnected": "Disconnected",
+    "interval": 3,
+    "spacing": 1,
+    "on-click": "$HOME/.config/mango/bin/mango-network"
+  },
+  "battery": {
+    "format": "{capacity}% {icon}",
+    "format-charging": " {capacity}% {icon}",
+    "format-plugged": " {capacity}%",
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "format-full": "󱊦 {capacity}%",
+    "tooltip-format-discharging": "{timeTo}",
+    "tooltip-format-charging": "{timeTo}",
+    "interval": 5,
+    "on-click": "$HOME/.config/mango/bin/mango-powermenu",
+    "states": {
+      "warning": 30,
+      "critical": 15
+    }
+  },
+  "bluetooth": {
+    "format": " {num_connections}",
+    "format-disabled": "󰂲 {status}",
+    "format-connected": "󰂱 {num_connections}",
+    "tooltip-format": "Devices connected: {num_connections}",
+    "on-click": "blueman-manager"
+  },
+  "pulseaudio#output": {
+    "format": "<span>{icon}</span>  {volume}%",
+    "tooltip-format": "{icon}  {volume}%",
+    "format-muted": "",
+    "format-icons": {
+      "default": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "max-volume": 100,
+    "scroll-step": 2,
+    "smooth-scrolling-threshold": 1,
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "tray": {
+    "icon-size": 14,
+    "spacing": 4
+  }
+}

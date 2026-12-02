@@ -1,0 +1,17 @@
+{
+  "name": "github-dark-default",
+  "plugin": "stablyai.github-vscode-theme",
+  "mode": "dark",
+  "bg": "#010409",
+  "panel": "#15181c",
+  "fg": "#e6edf3",
+  "dim": "#7d8590",
+  "accent": "#1f6feb",
+  "accent2": "#195bc0",
+  "border": "#30363d",
+  "selected": "#484f58",
+  "red": "#ff7b72",
+  "green": "#3fb950",
+  "yellow": "#d29922",
+  "on_accent": "#010409"
+}

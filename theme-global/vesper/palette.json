@@ -1,0 +1,17 @@
+{
+  "name": "vesper",
+  "plugin": "renanleonel.vesper-theme",
+  "mode": "dark",
+  "bg": "#101010",
+  "panel": "#161616",
+  "fg": "#ffffff",
+  "dim": "#a0a0a0",
+  "accent": "#ffc799",
+  "accent2": "#d1a37d",
+  "border": "#282828",
+  "selected": "#3a3a3a",
+  "red": "#f5a191",
+  "green": "#90b99f",
+  "yellow": "#e6b99d",
+  "on_accent": "#101010"
+}

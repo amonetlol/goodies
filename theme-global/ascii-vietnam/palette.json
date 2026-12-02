@@ -1,0 +1,17 @@
+{
+  "name": "ascii-vietnam",
+  "plugin": "dohaidang/orca-theme-plugin",
+  "mode": "dark",
+  "bg": "#0f2f4d",
+  "panel": "#143a5c",
+  "fg": "#f7efe4",
+  "dim": "#a9c4d8",
+  "accent": "#ffd34a",
+  "accent2": "#d1ad3c",
+  "border": "#2f6a93",
+  "selected": "#1f4e78",
+  "red": "#ff6b5f",
+  "green": "#7fe0a8",
+  "yellow": "#ffd34a",
+  "on_accent": "#0f2f4d"
+}

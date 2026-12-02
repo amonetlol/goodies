@@ -1,0 +1,97 @@
+# starship-01 — prompt Nord em pílulas (réplica), em UMA linha
+# Fonte: FiraCode Nerd Font (cópia em ./fonts)
+# Uso: cp starship.toml ~/.config/starship.toml
+#
+#  ( SO )▶(  ~ )▶ ❯                                  ◀( ✔ )
+#   branco  azul                                       status à direita
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+
+format = """
+[\ue0b6](fg:#e5e9f0)\
+$os\
+[\ue0b0](fg:#e5e9f0 bg:#81a1c1)\
+$directory\
+[\ue0b0](fg:#81a1c1)\
+ $character"""
+
+right_format = """
+$cmd_duration\
+[\ue0b2](fg:#3b4252)\
+$status\
+[\ue0b4](fg:#3b4252)"""
+
+palette = "nord"
+
+[palettes.nord]
+polar0 = "#2e3440"
+polar1 = "#3b4252"
+snow   = "#e5e9f0"
+frost1 = "#81a1c1"
+frost2 = "#5e81ac"
+green  = "#a3be8c"
+red    = "#bf616a"
+yellow = "#ebcb8b"
+
+[os]
+disabled = false
+style = "fg:polar0 bg:snow"
+format = "[ $symbol ]($style)"
+
+[os.symbols]
+Arch = "\uf303"
+Debian = "\uf306"
+Fedora = "\uf30a"
+Gentoo = "\uf30d"
+Linux = "\uf31a"
+Macos = "\uf302"
+NixOS = "\uf313"
+openSUSE = "\uf314"
+Ubuntu = "\uf31b"
+Void = "\uf32e"
+Alpine = "\uf300"
+EndeavourOS = "\uf322"
+Manjaro = "\uf312"
+Mint = "󰣭"
+Pop = "\uf32a"
+
+[directory]
+style = "fg:snow bg:frost1"
+format = "[ \uf015 $path ]($style)"
+home_symbol = "~"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " 󰌾"
+read_only_style = "fg:red bg:frost1"
+
+[git_branch]
+symbol = "\ue725"
+style = "fg:snow bg:frost2"
+format = "[ $symbol $branch ]($style)"
+
+[git_status]
+style = "fg:snow bg:frost2"
+format = "[($all_status$ahead_behind )]($style)"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+[status]
+disabled = false
+success_symbol = "✔"
+symbol = "✘"
+not_executable_symbol = "\uf05e"
+not_found_symbol = "\uf002"
+style = "fg:green bg:polar1"
+success_style = "fg:green bg:polar1"
+failure_style = "fg:red bg:polar1"
+format = "[ $symbol ]($style)"
+map_symbol = false
+
+[cmd_duration]
+min_time = 2000
+style = "fg:yellow"
+format = "[ $duration ]($style)"

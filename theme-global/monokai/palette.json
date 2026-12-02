@@ -1,0 +1,17 @@
+{
+  "name": "monokai",
+  "plugin": "ehart004.monokai-theme",
+  "mode": "dark",
+  "bg": "#272822",
+  "panel": "#1e1f1c",
+  "fg": "#f8f8f2",
+  "dim": "#90908a",
+  "accent": "#a6e22e",
+  "accent2": "#88b925",
+  "border": "#414339",
+  "selected": "#3e3d32",
+  "red": "#f92672",
+  "green": "#a6e22e",
+  "yellow": "#f4bf75",
+  "on_accent": "#272822"
+}
